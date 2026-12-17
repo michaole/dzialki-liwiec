@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:20:30+00:00",
+ "generated": "2026-12-17T23:21:08+00:00",
  "listings": [
   {
    "id": "gratka_50031543",
@@ -11,7 +11,7 @@
     ]
    ],
    "zrodlo": "Gratka",
-   "tytul": "Działka na sprzedaż, 1507 m², Wyszków Kamieńczyk",
+   "tytul": "Działka z WZ i domem letniskowym",
    "miejscowosc": "Kamieńczyk",
    "odcinek": "Ujście",
    "url": "https://gratka.pl/nieruchomosci/dzialka-wyszkowski-wyszkow-radosna/ob/50031543",
@@ -19,8 +19,8 @@
    "powierzchnia_m2": 1507.0,
    "cena_za_m2": 392.0,
    "data_dodania": "2026-12-14",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "olx_1099536930",
@@ -422,8 +422,8 @@
    "powierzchnia_m2": 1145.0,
    "cena_za_m2": 92.0,
    "data_dodania": "2026-10-29",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_49466803",
@@ -443,8 +443,8 @@
    "powierzchnia_m2": 1518.0,
    "cena_za_m2": 88.0,
    "data_dodania": "2026-10-29",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_49466801",
@@ -464,8 +464,8 @@
    "powierzchnia_m2": 1033.0,
    "cena_za_m2": 96.0,
    "data_dodania": "2026-10-29",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_49466799",
@@ -485,8 +485,8 @@
    "powierzchnia_m2": 1103.0,
    "cena_za_m2": 90.0,
    "data_dodania": "2026-10-29",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "adresowo_4296994",
@@ -535,8 +535,8 @@
    "powierzchnia_m2": 839.0,
    "cena_za_m2": 119.0,
    "data_dodania": "2026-10-04",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_48648017",
@@ -560,8 +560,8 @@
    "powierzchnia_m2": 1800.0,
    "cena_za_m2": 153.0,
    "data_dodania": "2026-08-17",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_48367871",
@@ -581,8 +581,8 @@
    "powierzchnia_m2": 1271.0,
    "cena_za_m2": 118.0,
    "data_dodania": "2026-07-24",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "adresowo_4286456",
@@ -644,8 +644,8 @@
    "powierzchnia_m2": 9800.0,
    "cena_za_m2": 32.0,
    "data_dodania": "2026-09-04",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_46397241",
@@ -707,8 +707,8 @@
    "powierzchnia_m2": 907.0,
    "cena_za_m2": 154.0,
    "data_dodania": "2025-09-16",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_43289367",
@@ -728,8 +728,8 @@
    "powierzchnia_m2": 12500.0,
    "cena_za_m2": 96.0,
    "data_dodania": "2025-08-08",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "adresowo_4260960",
@@ -1202,8 +1202,8 @@
    "powierzchnia_m2": 410.0,
    "cena_za_m2": 561.0,
    "data_dodania": "2026-08-23",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "68321853",
@@ -1286,8 +1286,8 @@
    "powierzchnia_m2": 8000.0,
    "cena_za_m2": 6.0,
    "data_dodania": "2026-07-20",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "68163860",
@@ -1328,8 +1328,8 @@
    "powierzchnia_m2": 2600.0,
    "cena_za_m2": 267.0,
    "data_dodania": "2026-05-29",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "68058315",
@@ -1370,8 +1370,8 @@
    "powierzchnia_m2": 2010.0,
    "cena_za_m2": 184.0,
    "data_dodania": "2026-05-11",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "gratka_47056225",
@@ -1391,8 +1391,8 @@
    "powierzchnia_m2": 7886.0,
    "cena_za_m2": 42.0,
    "data_dodania": "2026-04-24",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "67941834",
@@ -1479,8 +1479,8 @@
    "powierzchnia_m2": 10585.0,
    "cena_za_m2": 94.0,
    "data_dodania": "2025-11-21",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "67388484",
@@ -1626,8 +1626,8 @@
    "powierzchnia_m2": 1144.0,
    "cena_za_m2": 92.0,
    "data_dodania": "2024-07-11",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "65662899",
@@ -1668,8 +1668,8 @@
    "powierzchnia_m2": 819.0,
    "cena_za_m2": 65.0,
    "data_dodania": "2024-07-03",
-   "last_seen": "2026-12-16",
-   "active": false
+   "last_seen": "2026-12-17",
+   "active": true
   },
   {
    "id": "65629030",
