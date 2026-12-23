@@ -1,6 +1,279 @@
 {
- "generated": "2026-12-23T00:10:10+00:00",
+ "generated": "2026-12-23T19:26:49+00:00",
  "listings": [
+  {
+   "id": "adresowo_4155418",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     150000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-rod-wyszkow-kamienczyk-500-m2-k6p6d5",
+   "cena_pln": 150000.0,
+   "powierzchnia_m2": 500.0,
+   "cena_za_m2": 300.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_4072856",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     230000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-rod-wyszkow-kamienczyk-417-m2-t1b6t9",
+   "cena_pln": 230000.0,
+   "powierzchnia_m2": 417.0,
+   "cena_za_m2": 552.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_3647140",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     230000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-rod-wyszkow-kamienczyk-500-m2-f5t6o3",
+   "cena_pln": 230000.0,
+   "powierzchnia_m2": 500.0,
+   "cena_za_m2": 460.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_3427074",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     160000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Starowola Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Starowola",
+   "odcinek": "Dolny bieg",
+   "url": "https://adresowo.pl/o/dzialka-rekreacyjna-jadow-starowola-2-000-m2-x8r4c7",
+   "cena_pln": 160000.0,
+   "powierzchnia_m2": 2000.0,
+   "cena_za_m2": 80.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_2971904",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     170000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Brańszczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Brańszczyk",
+   "odcinek": "Dolny bieg",
+   "url": "https://adresowo.pl/o/dzialka-budowlana-branszczyk-1-100-m2-b7j6c3",
+   "cena_pln": 170000.0,
+   "powierzchnia_m2": 1100.0,
+   "cena_za_m2": 155.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_2487718",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     450000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Starowola Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Starowola",
+   "odcinek": "Dolny bieg",
+   "url": "https://adresowo.pl/o/dzialka-rekreacyjna-jadow-starowola-2-305-m2-i0b0z0",
+   "cena_pln": 450000.0,
+   "powierzchnia_m2": 2305.0,
+   "cena_za_m2": 195.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_2420852",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     186000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Starowola Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Starowola",
+   "odcinek": "Dolny bieg",
+   "url": "https://adresowo.pl/o/dzialka-lesna-jadow-starowola-3-000-m2-s0u1x3",
+   "cena_pln": 186000.0,
+   "powierzchnia_m2": 3000.0,
+   "cena_za_m2": 62.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_2388760",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     115000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-budowlana-wyszkow-kamienczyk-1-000-m2-a1r1j0",
+   "cena_pln": 115000.0,
+   "powierzchnia_m2": 1000.0,
+   "cena_za_m2": 115.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_1642891",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     160000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-rekreacyjna-wyszkow-kamienczyk-500-m2-j5s8m7",
+   "cena_pln": 160000.0,
+   "powierzchnia_m2": 500.0,
+   "cena_za_m2": 320.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "68735613",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     590000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Działka z WZ i domem letniskowym",
+   "miejscowosc": "Świniotop",
+   "odcinek": "Dolny bieg",
+   "url": "https://www.otodom.pl/pl/oferta/dzialka-z-wz-i-domem-letniskowym-ID4EpgW",
+   "cena_pln": 590000.0,
+   "powierzchnia_m2": 1507.0,
+   "cena_za_m2": 391.51,
+   "data_dodania": "2026-12-14",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "68387750",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-23",
+     990000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Działka rolno-budowlana z dojazdem asfaltowym przy samej rzece Liwiec.",
+   "miejscowosc": "Nadkole",
+   "odcinek": "Dolny bieg",
+   "url": "https://www.otodom.pl/pl/oferta/dzialka-rolno-budowlana-z-dojazdem-asfaltowym-przy-samej-rzece-liwiec-ID4CVMe",
+   "cena_pln": 990000.0,
+   "powierzchnia_m2": 18661.0,
+   "cena_za_m2": 53.05,
+   "data_dodania": "2026-09-06",
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_3971518",
+   "first_seen": "2026-12-22",
+   "prices": [
+    [
+     "2026-12-23",
+     174000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-budowlana-wyszkow-kamienczyk-1-090-m2-u2f0m1",
+   "cena_pln": 174000.0,
+   "powierzchnia_m2": 1090.0,
+   "cena_za_m2": 160.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
+  {
+   "id": "adresowo_2659224",
+   "first_seen": "2026-12-22",
+   "prices": [
+    [
+     "2026-12-23",
+     350000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk ul. Poziomkowa Działka na sprzedaż bez pośredników",
+   "miejscowosc": "Kamieńczyk",
+   "odcinek": "Ujście",
+   "url": "https://adresowo.pl/o/dzialka-budowlana-wyszkow-kamienczyk-ul-poziomkowa-z1w1l1",
+   "cena_pln": 350000.0,
+   "powierzchnia_m2": 2700.0,
+   "cena_za_m2": 130.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-23",
+   "active": true
+  },
   {
    "id": "gratka_50031543",
    "first_seen": "2026-12-15",
@@ -37,8 +310,8 @@
    "odcinek": "Dolny bieg",
    "url": "https://www.olx.pl/d/oferta/dzialka-budowlana-w-branszczyku-ul-chopina-1032m2-bez-prowizji-CID3-ID1cpxMC.html",
    "cena_pln": 189000.0,
-   "powierzchnia_m2": null,
-   "cena_za_m2": null,
+   "powierzchnia_m2": 1032.0,
+   "cena_za_m2": 183.0,
    "data_dodania": "2026-09-20",
    "last_seen": "2026-12-23",
    "active": true
@@ -100,8 +373,8 @@
    "odcinek": "Dolny bieg",
    "url": "https://www.olx.pl/d/oferta/dzialka-branszczyk-CID3-ID1du1z2.html",
    "cena_pln": 990000.0,
-   "powierzchnia_m2": null,
-   "cena_za_m2": null,
+   "powierzchnia_m2": 10585.0,
+   "cena_za_m2": 94.0,
    "data_dodania": "2026-11-28",
    "last_seen": "2026-12-23",
    "active": true
@@ -184,8 +457,8 @@
    "odcinek": "Dolny bieg",
    "url": "https://www.olx.pl/d/oferta/dzialka-budowlana-1957-m2-media-branszczyk-CID3-ID1danRv.html",
    "cena_pln": 320000.0,
-   "powierzchnia_m2": null,
-   "cena_za_m2": null,
+   "powierzchnia_m2": 1957.0,
+   "cena_za_m2": 164.0,
    "data_dodania": "2026-11-08",
    "last_seen": "2026-12-23",
    "active": true
@@ -297,7 +570,8 @@
    "cena_za_m2": null,
    "data_dodania": "2026-09-06",
    "last_seen": "2026-12-23",
-   "active": true
+   "active": true,
+   "missed": 1
   },
   {
    "id": "adresowo_4345858",
@@ -338,8 +612,8 @@
    "powierzchnia_m2": 1499.0,
    "cena_za_m2": 60.0,
    "data_dodania": null,
-   "last_seen": "2026-12-03",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "adresowo_4336424",
@@ -401,8 +675,8 @@
    "powierzchnia_m2": 10400.0,
    "cena_za_m2": 7.0,
    "data_dodania": null,
-   "last_seen": "2026-11-01",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "gratka_49466815",
@@ -816,8 +1090,8 @@
    "powierzchnia_m2": 3800.0,
    "cena_za_m2": 92.0,
    "data_dodania": null,
-   "last_seen": "2026-11-13",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "adresowo_3117098",
@@ -837,8 +1111,8 @@
    "powierzchnia_m2": 2495.0,
    "cena_za_m2": 60.0,
    "data_dodania": null,
-   "last_seen": "2026-11-08",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "adresowo_4127324",
@@ -876,6 +1150,10 @@
     [
      "2026-10-03",
      38000.0
+    ],
+    [
+     "2026-12-23",
+     30000.0
     ]
    ],
    "zrodlo": "Adresowo",
@@ -883,12 +1161,12 @@
    "miejscowosc": "Brańszczyk",
    "odcinek": "Dolny bieg",
    "url": "https://adresowo.pl/o/dzialka-rolna-branszczyk-1-ha-i1m4x2",
-   "cena_pln": 38000.0,
+   "cena_pln": 30000.0,
    "powierzchnia_m2": 10700.0,
-   "cena_za_m2": 4.0,
+   "cena_za_m2": 3.0,
    "data_dodania": null,
-   "last_seen": "2026-11-05",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "adresowo_4092940",
@@ -1160,8 +1438,8 @@
    "powierzchnia_m2": 7252.0,
    "cena_za_m2": 149.59,
    "data_dodania": "2026-09-10",
-   "last_seen": "2026-10-03",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "68381713",
@@ -1642,13 +1920,13 @@
    "tytul": "Ładna, zalesiona działka pod zabudowę rekreacyjną",
    "miejscowosc": "Brańszczyk",
    "odcinek": "Dolny bieg",
-   "url": "https://www.otodom.pl/pl/oferta/ladna-zalesiona-dzialka-pod-zabudowerekreacyjna-ID4rwW1",
+   "url": "https://www.otodom.pl/pl/oferta/ladna-zalesiona-dzialka-pod-zabudowe-rekreacyjna-ID4rwW1",
    "cena_pln": 105000.0,
    "powierzchnia_m2": 1144.0,
    "cena_za_m2": 91.78,
    "data_dodania": "2024-07-11",
-   "last_seen": "2026-10-03",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "gratka_35087147",
@@ -1689,8 +1967,8 @@
    "powierzchnia_m2": 819.0,
    "cena_za_m2": 65.0,
    "data_dodania": "2024-07-03",
-   "last_seen": "2026-10-03",
-   "active": false
+   "last_seen": "2026-12-23",
+   "active": true
   },
   {
    "id": "65317872",
