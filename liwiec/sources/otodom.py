@@ -47,15 +47,12 @@ def parse_page(html: str | None) -> tuple[list[dict], int]:
 
 def _parse_item(item: dict) -> dict:
     location = item.get("location") or {}
-    city_node = (location.get("address") or {}).get("city", {})
-    city = city_node.get("name", "") if isinstance(city_node, dict) else str(city_node)
-
-    county = next(
-        (loc.get("name", "")
-         for loc in (location.get("reverseGeocoding") or {}).get("locations", [])
-         if loc.get("locationLevel") == "county"),
-        "",
-    )
+    levels = {loc.get("locationLevel"): loc.get("name") or ""
+              for loc in (location.get("reverseGeocoding") or {}).get("locations") or []}
+    # address.city has been null since October 2026; the village is now only in
+    # reverseGeocoding. The old field stays as a fallback.
+    city = (levels.get("city_or_village")
+            or ((location.get("address") or {}).get("city") or {}).get("name") or "")
     slug = item.get("slug", "")
     return {
         "id": str(item.get("id", "")),
@@ -65,7 +62,7 @@ def _parse_item(item: dict) -> dict:
         "cena_za_m2": to_float((item.get("pricePerSquareMeter") or {}).get("value")),
         "powierzchnia_m2": to_float(item.get("areaInSquareMeters")),
         "miejscowosc": city,
-        "powiat": county,
+        "powiat": levels.get("county", ""),
         "url": f"https://www.otodom.pl/pl/oferta/{slug}" if slug else "",
         "typ": item.get("estate", ""),
         "data_dodania": (item.get("dateCreated") or "")[:10],

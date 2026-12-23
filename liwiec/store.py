@@ -14,6 +14,10 @@ import pandas as pd
 
 LISTINGS_FILE = Path(__file__).resolve().parent.parent / "data" / "listings.json"
 
+# A listing is gone only after this many scrapes in a row without it: portals
+# sometimes return just part of their results for a night.
+GONE_AFTER = 2
+
 _FIELDS = ["zrodlo", "tytul", "miejscowosc", "odcinek", "url",
            "cena_pln", "powierzchnia_m2", "cena_za_m2", "data_dodania"]
 
@@ -55,8 +59,8 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
            today: str | None = None, known_ids: set[str] = frozenset()) -> dict[str, dict]:
     """
     Merge one scrape into the history (in place) and return it.
-    Listings of `scraped_sources` missing from `df` become inactive; listings
-    of portals that returned nothing this run are left as they were.
+    Listings of `scraped_sources` missing from `df` GONE_AFTER times in a row
+    become inactive; listings of other portals are left as they were.
     """
     today = today or date.today().isoformat()
     current = set()
@@ -70,11 +74,17 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
                 "id": lid, "first_seen": _first_seen(fields, today, lid in known_ids), "prices": [],
             }
         rec.update(fields, last_seen=today, active=True)
+        rec.pop("missed", None)
+        rec.pop("gone_on", None)
         price = fields["cena_pln"]
         if price is not None and (not rec["prices"] or abs(rec["prices"][-1][1] - price) > 0.5):
             rec["prices"].append([today, price])
 
     for lid, rec in listings.items():
-        if lid not in current and rec["zrodlo"] in scraped_sources:
-            rec["active"] = False
+        if rec["active"] and lid not in current and rec["zrodlo"] in scraped_sources:
+            rec["missed"] = rec.get("missed", 0) + 1
+            if rec["missed"] >= GONE_AFTER:
+                rec["active"] = False
+                rec["gone_on"] = today
+                del rec["missed"]
     return listings

@@ -12,8 +12,11 @@ def test_otodom_parses_next_data():
             "totalPrice": {"value": 150000}, "pricePerSquareMeter": {"value": 150},
             "areaInSquareMeters": 1000, "estate": "TERRAIN", "dateCreated": "2026-09-30 10:00:00",
             "location": {
-                "address": {"city": {"name": "Kamieńczyk"}},
-                "reverseGeocoding": {"locations": [{"locationLevel": "county", "name": "wyszkowski"}]},
+                "address": {"city": None},
+                "reverseGeocoding": {"locations": [
+                    {"locationLevel": "county", "name": "wyszkowski"},
+                    {"locationLevel": "commune", "name": "Wyszków"},
+                    {"locationLevel": "city_or_village", "name": "Kamieńczyk"}]},
             },
         }],
     }}}}}
@@ -40,7 +43,7 @@ def test_olx_parses_double_encoded_state():
     state = {"listing": {"listing": {"totalPages": 2, "ads": [{
         "id": 987, "title": "Działka rekreacyjna", "url": "https://www.olx.pl/d/oferta/x.html",
         "price": {"regularPrice": {"value": 99000, "negotiable": True}},
-        "params": [{"key": "m", "value": "1 200"}, {"key": "type", "value": "rekreacyjna"}],
+        "params": [{"key": "m", "value": "1 200 m²", "normalizedValue": "1200"}, {"key": "type", "value": "rekreacyjna"}],
         "location": {"cityName": "Brańszczyk"},
         "map": {"lat": 52.62, "lon": 21.58, "radius": 0},
         "createdTime": "2026-09-01T12:00:00+02:00",

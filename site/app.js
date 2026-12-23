@@ -75,7 +75,8 @@ function enrich(raw, generatedDay, baseline) {
       listed,
       days: daysBetween(listed, end),
       state: isGone ? "gone" : isNew ? "new" : isCheaper ? "cheaper" : "",
-      goneRecently: isGone && r.last_seen >= since,
+      // gone_on is the scrape that gave up on it; older records only have last_seen
+      goneRecently: isGone && (r.gone_on ? r.gone_on > since : r.last_seen >= since),
       drop: isCheaper ? before[1] - last[1] : 0,
       wasPrice: isCheaper ? before[1] : null,
       title: displayTitle(r.tytul, r.miejscowosc),

@@ -9,6 +9,8 @@ Requires env vars:
 """
 import os
 import smtplib
+import sys
+import time
 from html import escape
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -18,10 +20,47 @@ import pandas as pd
 
 def _get_cfg():
     return {
-        "user":     os.environ.get("GMAIL_USER", ""),
-        "password": os.environ.get("GMAIL_APP_PASSWORD", ""),
-        "to":       os.environ.get("NOTIFY_EMAIL", ""),
+        "user":     os.environ.get("GMAIL_USER", "").strip(),
+        "password": os.environ.get("GMAIL_APP_PASSWORD", "").strip(),
+        "to":       os.environ.get("NOTIFY_EMAIL", "").strip(),
     }
+
+
+def _connect_ssl() -> smtplib.SMTP:
+    return smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30)
+
+
+def _connect_starttls() -> smtplib.SMTP:
+    smtp = smtplib.SMTP("smtp.gmail.com", 587, timeout=30)
+    smtp.starttls()
+    return smtp
+
+
+def _with_gmail(cfg: dict, action=None) -> bool:
+    """Log in to Gmail and run action(smtp), trying both ports before giving up."""
+    for attempt, connect in enumerate((_connect_ssl, _connect_starttls, _connect_ssl)):
+        if attempt:
+            time.sleep(5 * attempt)
+        stage = "połączenie"
+        try:
+            with connect() as smtp:
+                stage = "logowanie"
+                smtp.login(cfg["user"], cfg["password"])
+                if action:
+                    stage = "wysyłka"
+                    action(smtp)
+                    stage = "zakończenie"
+            return True
+        except smtplib.SMTPAuthenticationError as e:
+            print(f"Email error ({stage}): Gmail odrzucił hasło aplikacji, kod {e.smtp_code}")
+            return False
+        except Exception as e:
+            print(f"Email error ({stage}): {type(e).__name__}: {e}")
+            if stage == "zakończenie":     # already accepted, do not send twice
+                return True
+    if stage == "logowanie":
+        print("Gmail zrywa połączenie przy logowaniu. Sprawdź GMAIL_USER i wygeneruj nowe hasło aplikacji.")
+    return False
 
 
 def _build_html(new_df: pd.DataFrame) -> str:
@@ -96,16 +135,15 @@ def send_new_listings(new_df: pd.DataFrame) -> bool:
     msg["To"]      = ", ".join(recipients)
     msg.attach(MIMEText(_build_html(new_df), "html", "utf-8"))
 
-    try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
-            smtp.login(cfg["user"], cfg["password"])
-            smtp.sendmail(cfg["user"], recipients, msg.as_string())
-        return True
-    except Exception as e:
-        print(f"Email error: {e}")
-        return False
+    return _with_gmail(cfg, lambda smtp: smtp.sendmail(cfg["user"], recipients, msg.as_string()))
 
 
 def email_configured() -> bool:
     cfg = _get_cfg()
     return all(cfg.values())
+
+
+if __name__ == "__main__":      # python -m liwiec.notifier: check the login, send nothing
+    ok = email_configured() and _with_gmail(_get_cfg())
+    print("✓ Logowanie do Gmaila działa." if ok else "✗ Logowanie do Gmaila nie działa.")
+    sys.exit(not ok)
