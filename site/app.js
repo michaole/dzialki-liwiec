@@ -1,3 +1,5 @@
+import { rateListings } from "./rating.js";
+
 const DATA_URL = "listings.json";
 const PORTALS = ["Otodom", "OLX", "Gratka", "Adresowo"];
 const DAY = 86_400_000;
@@ -61,7 +63,9 @@ function daysBetween(a, b) {
 function enrich(raw, generatedDay, baseline) {
   // Without a previous visit, "new" means first seen in the latest scrape
   const since = baseline ?? new Date(Date.parse(generatedDay) - DAY).toISOString().slice(0, 10);
+  const ratings = rateListings(raw, generatedDay);
   return raw.map((r) => {
+    const rating = ratings.get(r.id) ?? null;
     const prices = r.prices ?? [];
     const last = prices.at(-1);
     const before = prices.at(-2);
@@ -79,6 +83,9 @@ function enrich(raw, generatedDay, baseline) {
       goneRecently: isGone && (r.gone_on ? r.gone_on > since : r.last_seen >= since),
       drop: isCheaper ? before[1] - last[1] : 0,
       wasPrice: isCheaper ? before[1] : null,
+      rating,
+      // suspiciously cheap plots are not ranked among the deals
+      ratingPct: rating && rating.level !== "check" ? rating.pct ?? null : null,
       title: displayTitle(r.tytul, r.miejscowosc),
       search: `${r.miejscowosc} ${r.tytul} ${r.odcinek} ${r.zrodlo}`.toLocaleLowerCase("pl"),
     };
@@ -119,6 +126,50 @@ function ageCell(days) {
     el("span", { class: "age__days" }, daysLabel(days)));
 }
 
+const RATING_LABEL = { deal: "okazja", below: "taniej", typical: "typowo", above: "drożej", check: "sprawdź" };
+const RATING_MISSING = {
+  built: ["z domem", "Cena obejmuje dom, więc nie da się jej porównać z cenami samych działek."],
+  few: ["mało danych", "Za mało podobnych działek, żeby ocenić cenę."],
+  "no-data": ["brak", "W ogłoszeniu brakuje ceny albo powierzchni."],
+};
+const signed = (pct) => `${pct < 0 ? "−" : pct > 0 ? "+" : ""}${Math.abs(pct)}%`;
+
+function ratingCell(rating) {
+  if (!rating) return null;     // gone listings are not rated
+  if (rating.level === "none") {
+    const [label, why] = RATING_MISSING[rating.reason];
+    return el("span", { class: "missing", title: why }, label);
+  }
+  return el("span", { class: `rating rating--${rating.level}`, title: "Cena za m² na tle podobnych działek" },
+    el("span", { class: "num" }, signed(rating.pct)),
+    el("span", { class: "rating__label" }, RATING_LABEL[rating.level]));
+}
+
+function ratingDetail(p) {
+  const { rating } = p;
+  if (!rating) return null;
+  const box = el("div", {}, el("h3", { class: "detail__label" }, "Ocena ceny"));
+  if (rating.level === "none") {
+    box.append(el("p", { class: "missing" }, RATING_MISSING[rating.reason][1]));
+    return box;
+  }
+  const n = rating.similar.length;
+  const where = rating.scope === "village" ? "z tej samej miejscowości" : "ze wszystkich miejscowości, bo w tej jest ich za mało";
+  box.append(el("p", { class: "rating-why" },
+    el("b", {}, `${fmt.format(p.cena_pln / p.powierzchnia_m2)} zł/m²`),
+    ` wobec typowych ${fmt.format(rating.typical)} zł/m². Porównano z ${n} ${plural(n, "podobną działką", "podobnymi działkami", "podobnymi działkami")} ${where}.`));
+  if (rating.level === "check") {
+    box.append(el("p", { class: "rating-why" }, "Cena jest podejrzanie niska. To może być grunt rolny albo leśny bez prawa zabudowy, sprawdź przeznaczenie."));
+  }
+  box.append(
+    el("p", { class: "meta-line" }, "Najbliższe wielkością:"),
+    el("ul", { class: "history" }, ...rating.similar.slice(0, 5).map((s) => el("li", {},
+      el("b", {}, `${fmt.format(s.cena_pln / s.powierzchnia_m2)} zł/m²`),
+      el("a", { href: s.url, target: "_blank", rel: "noopener" }, `${s.miejscowosc}, ${fmt.format(s.powierzchnia_m2)} m²`),
+      s.active ? null : el("span", { class: "up" }, "zniknęła")))));
+  return box;
+}
+
 function money(value, unit) {
   return value == null
     ? el("span", { class: "missing" }, "brak")
@@ -133,7 +184,7 @@ function row(p, i, openId) {
   const noteBtn = el("button", {
     type: "button", class: "icon-btn note-btn", "data-note": p.id,
     "aria-expanded": String(openId === p.id), "aria-controls": `detail-${p.id}`,
-    "aria-label": `Notatka i historia ceny: ${p.miejscowosc}`,
+    "aria-label": `Notatka, ocena i historia ceny: ${p.miejscowosc}`,
   }, icon("note"));
 
   const tr = el("tr", { class: `row${p.state === "gone" ? " is-gone" : ""}`, "data-id": p.id },
@@ -145,6 +196,7 @@ function row(p, i, openId) {
       el("span", { class: "source" }, p.zrodlo)),
     el("td", { class: "c-num c-price" }, el("span", { class: "price" }, ...[money(p.cena_pln, "zł")].flat())),
     el("td", { class: "c-num" }, el("span", { class: "num" }, ...[money(p.cena_za_m2, "zł")].flat())),
+    el("td", { class: "c-num c-rating" }, ratingCell(p.rating)),
     el("td", { class: "c-num" }, el("span", { class: "num" }, ...[money(p.powierzchnia_m2, "m²")].flat())),
     el("td", { class: "c-age" }, ageCell(p.days)),
     el("td", { class: "c-note" }, el("div", { class: "note-cell" }, el("span", { class: "note-text" }, notes[p.id] ?? ""), noteBtn)),
@@ -167,7 +219,7 @@ function detailRow(p) {
     ? `Na rynku od ${shortDate.format(new Date(p.listed))}`
     : `Widziane ${shortDate.format(new Date(p.first_seen))} – ${shortDate.format(new Date(p.last_seen))}`;
   return el("tr", { class: "detail", id: `detail-${p.id}` },
-    el("td", { colspan: "9" },
+    el("td", { colspan: "10" },
       el("div", { class: "detail__grid" },
         el("div", {},
           el("label", { for: `note-${p.id}` }, "Twoja notatka"),
@@ -176,7 +228,8 @@ function detailRow(p) {
         el("div", {},
           el("label", {}, "Historia ceny"),
           (p.prices ?? []).length ? history : el("p", { class: "missing" }, "Brak ceny w ogłoszeniu."),
-          el("p", { class: "meta-line" }, `${seen} · ${p.zrodlo}`)))));
+          el("p", { class: "meta-line" }, `${seen} · ${p.zrodlo}`)),
+        ratingDetail(p))));
 }
 
 // ── filtering & sorting ──────────────────────────────────────────────────
@@ -186,10 +239,11 @@ const SORTS = {
   place: (a, b) => a.miejscowosc.localeCompare(b.miejscowosc, "pl"),
   price: (a, b) => a.cena_pln - b.cena_pln,
   ppm: (a, b) => a.cena_za_m2 - b.cena_za_m2,
+  rating: (a, b) => a.ratingPct - b.ratingPct,
   area: (a, b) => a.powierzchnia_m2 - b.powierzchnia_m2,
   age: (a, b) => a.days - b.days,
 };
-const NUMERIC = new Set(["price", "ppm", "area"]);
+const NUMERIC = new Set(["price", "ppm", "rating", "area"]);
 
 function readFilters(form) {
   const f = new FormData(form);
@@ -200,6 +254,7 @@ function readFilters(form) {
     maxPrice: Number(f.get("maxPrice")) || 0,
     minArea: Number(f.get("minArea")) || 0,
     onlyStarred: f.has("onlyStarred"),
+    onlyDeals: f.has("onlyDeals"),
     showGone: f.has("showGone"),
   };
 }
@@ -214,6 +269,7 @@ function applyFilters(plots, f, quick) {
     if (f.odcinek && p.odcinek !== f.odcinek) return false;
     if (f.maxPrice && p.cena_pln != null && p.cena_pln > f.maxPrice) return false;
     if (f.minArea && p.powierzchnia_m2 != null && p.powierzchnia_m2 < f.minArea) return false;
+    if (f.onlyDeals && p.rating?.level !== "deal") return false;
     if (f.onlyStarred && !stars.has(p.id)) return false;
     if (f.q && !p.search.includes(f.q) && !(notes[p.id] ?? "").toLocaleLowerCase("pl").includes(f.q)) return false;
     return true;
@@ -226,7 +282,7 @@ function sortPlots(plots, { key, dir }) {
   return [...plots].sort((a, b) => {
     // missing numbers always sink to the bottom, whatever the direction
     if (NUMERIC.has(key)) {
-      const field = { price: "cena_pln", ppm: "cena_za_m2", area: "powierzchnia_m2" }[key];
+      const field = { price: "cena_pln", ppm: "cena_za_m2", rating: "ratingPct", area: "powierzchnia_m2" }[key];
       if (a[field] == null || b[field] == null) return (a[field] == null) - (b[field] == null);
     }
     return sign * cmp(a, b) || SORTS.state(a, b);
@@ -246,7 +302,7 @@ async function main() {
     data = await res.json();
   } catch (err) {
     $("#meta").textContent = "Nie udało się wczytać danych.";
-    tbody.replaceChildren(el("tr", {}, el("td", { colspan: "9", class: "status" },
+    tbody.replaceChildren(el("tr", {}, el("td", { colspan: "10", class: "status" },
       `Nie udało się wczytać listy działek (${err.message}). Odśwież stronę za chwilę.`)));
     return;
   }
@@ -306,7 +362,7 @@ async function main() {
     store.set("filters", {
       q: f.get("q"), source: f.getAll("source"), odcinek: f.get("odcinek"),
       maxPrice: f.get("maxPrice"), minArea: f.get("minArea"),
-      onlyStarred: f.has("onlyStarred"), showGone: f.has("showGone"),
+      onlyStarred: f.has("onlyStarred"), onlyDeals: f.has("onlyDeals"), showGone: f.has("showGone"),
     });
   }
 

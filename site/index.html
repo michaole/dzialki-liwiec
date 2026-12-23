@@ -49,6 +49,7 @@
       <span class="field__label">Pokaż</span>
       <div class="toggles">
         <label class="toggle"><input type="checkbox" name="onlyStarred"><span>tylko ulubione</span></label>
+        <label class="toggle"><input type="checkbox" name="onlyDeals"><span>tylko okazje</span></label>
         <label class="toggle"><input type="checkbox" name="showGone"><span>zniknięte</span></label>
       </div>
     </div>
@@ -62,7 +63,7 @@
         <caption class="visually-hidden">Działki na sprzedaż nad Liwcem</caption>
         <colgroup>
           <col class="w-star"><col class="w-state"><col class="w-place"><col class="w-title">
-          <col class="w-price"><col class="w-ppm"><col class="w-area"><col class="w-age"><col class="w-note">
+          <col class="w-price"><col class="w-ppm"><col class="w-rating"><col class="w-area"><col class="w-age"><col class="w-note">
         </colgroup>
         <thead>
           <tr>
@@ -72,6 +73,7 @@
             <th scope="col" class="c-title">Ogłoszenie</th>
             <th scope="col" class="c-num c-price"><button type="button" data-sort="price">Cena</button></th>
             <th scope="col" class="c-num"><button type="button" data-sort="ppm">zł/m²</button></th>
+            <th scope="col" class="c-num" title="Cena za m² na tle podobnych działek"><button type="button" data-sort="rating">Ocena</button></th>
             <th scope="col" class="c-num"><button type="button" data-sort="area">Pow.</button></th>
             <th scope="col" class="c-age"><button type="button" data-sort="age">Na rynku</button></th>
             <th scope="col" class="c-note">Notatka</th>
@@ -88,6 +90,7 @@
 
   <footer class="foot">
     <p>Dane: Otodom, OLX, Gratka, Adresowo — pobierane co noc dla miejscowości z listy nad Liwcem. Ulubione i notatki zapisują się w tej przeglądarce.</p>
+    <p>Ocena porównuje cenę za m² z medianą podobnych działek: ta sama miejscowość, ten sam rodzaj gruntu, od połowy do dwukrotności powierzchni. Okazja to co najmniej 25% taniej. Ocena nie uwzględnia mediów, dojazdu ani odległości od rzeki.</p>
   </footer>
 
   <template id="icon-star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.6L12 16.5l-5.1 2.7 1-5.6-4.1-4 5.7-.8z"/></svg></template>
