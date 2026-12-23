@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:26:49+00:00",
+ "generated": "2026-12-23T23:58:53+00:00",
  "listings": [
   {
    "id": "adresowo_4155418",
@@ -570,8 +570,8 @@
    "cena_za_m2": null,
    "data_dodania": "2026-09-06",
    "last_seen": "2026-12-23",
-   "active": true,
-   "missed": 1
+   "active": false,
+   "gone_on": "2026-12-23"
   },
   {
    "id": "adresowo_4345858",
