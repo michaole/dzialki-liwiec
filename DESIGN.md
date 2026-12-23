@@ -231,7 +231,7 @@ One fixed scale, assigned in script, never re-tuned per view: up to 7 days `#a9c
 
 Full-width, three horizontal bands: the ink header bar, the kraft filter row (a wrapping flex row aligned to the bottom of each field), and the list band holding a one-line summary and the table. Side padding is 24px (s5) on desktop and 16px (s4) under 860px.
 
-The table uses fixed layout with fixed column widths: star 44px, change 132px, village 140px, price 136px, PLN/m² 84px, area 104px, days on market 124px, note 150px; the listing title takes the remainder. The header row is sticky. Rows are 9px/12px padded and divided by a 1px rule.
+The table uses fixed layout with fixed column widths: star 44px, change 132px, village 140px, price 136px, PLN/m² 84px, rating 92px, area 104px, days on market 124px, note 150px; the listing title takes the remainder. The header row is sticky. Rows are 9px/12px padded and divided by a 1px rule.
 
 Spacing runs on a 4px base: 4 / 8 / 12 / 16 / 24 / 32. Control height is 34px throughout the filter row.
 
@@ -279,13 +279,14 @@ Table paper inside a 1px Rule frame with 6px corners. Sticky kraft-board header 
 - **Village cell:** village name 600, river section beneath in Meta.
 - **Title cell:** 500-weight link with a 13px outbound icon, source name beneath in Meta.
 - **Price / Number cells:** right-aligned condensed figures; missing values read "brak" in Ink 3 sans.
+- **Rating:** percent against the median of similar plots (Number style) over a one-word label. Weight carries it, not colour: a deal is ink with an ink-filled label, everything else recedes to Ink 3.
 - **Days on market:** a 6px rounded bar on a Rule track, filled from the fixed ramp, with the day count right-aligned.
 
 ### Icon Buttons
 30px square, transparent, Ink 3; hover to ink on Concrete Ground. The favourite star, when pressed, fills lime with an ink stroke. The note button shows an expanded state with the same ground wash.
 
 ### Detail Row
-Opens under a row on kraft board, indented 52px to clear the star column. Two columns: a note textarea (white, Strong Rule border, 6px radius, saved status in Meta beneath) and the price history list, where prices are condensed 800 in ink, drops are bold Drop Red-Orange, rises are Ink 3.
+Opens under a row on kraft board, indented 52px to clear the star column. Three columns: a note textarea (white, Strong Rule border, 6px radius, saved status in Meta beneath) and the price history list, where prices are condensed 800 in ink, drops are bold Drop Red-Orange, rises are Ink 3; then the rating explained, with the closest similar plots linked.
 
 ### Focus
 One ring everywhere: 2px ink outline at 2px offset plus a 5px lime halo, 3px radius. Inside the ink header the ring is a lime outline alone.

@@ -167,7 +167,7 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 .plots { width: 100%; border-collapse: collapse; table-layout: fixed; }
 /* columns never move: fixed widths, the title column takes the rest */
 .w-star { width: 44px; } .w-state { width: 132px; } .w-place { width: 140px; }
-.w-price { width: 136px; } .w-ppm { width: 84px; } .w-area { width: 104px; }
+.w-price { width: 136px; } .w-ppm { width: 84px; } .w-rating { width: 92px; } .w-area { width: 104px; }
 .w-age { width: 124px; } .w-note { width: 150px; }
 .plots th {
   position: sticky; top: 0; z-index: 2;
@@ -223,6 +223,13 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 .num { font: 800 1.05rem/1 var(--face-price); font-variant-numeric: tabular-nums; color: var(--ink-2); }
 .missing { color: var(--ink-3); font: 400 .85rem var(--face-ui); }
 
+/* deal rating: ink weight, not colour — fluorescent stays with changes */
+.rating { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.rating__label { font-size: .78rem; line-height: 1.2; color: var(--ink-3); }
+.rating--typical .num, .rating--above .num, .rating--check .num { color: var(--ink-3); }
+.rating--deal .num { color: var(--ink); }
+.rating--deal .rating__label { padding: 2px 6px; border-radius: 2px; background: var(--ink); color: #f1f3ee; font-weight: 600; }
+
 /* days on market: one fixed ramp, 0 → 90+ days */
 .age { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; }
 .age__bar { height: 6px; border-radius: 3px; background: var(--rule); overflow: hidden; }
@@ -255,8 +262,8 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 
 /* detail row: note editor + price history */
 .detail td { background: var(--kraft-board); padding: var(--s4) var(--s3) var(--s4) 52px; }
-.detail__grid { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: var(--s5); align-items: start; }
-.detail label { display: block; font-size: .75rem; font-weight: 600; color: var(--ink-2); margin-bottom: 5px; }
+.detail__grid { display: grid; grid-template-columns: minmax(240px, 420px) 1fr 1.3fr; gap: var(--s5); align-items: start; }
+.detail label, .detail__label { display: block; margin-top: 0; font-size: .75rem; font-weight: 600; color: var(--ink-2); margin-bottom: 5px; }
 .detail textarea {
   width: 100%; min-height: 76px; padding: 8px 10px; resize: vertical;
   font: inherit; color: var(--ink);
@@ -269,6 +276,7 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 .history b { font: 800 1rem var(--face-price); color: var(--ink); }
 .history .down { color: #b23c00; font-weight: 600; }
 .history .up { color: var(--ink-3); }
+.rating-why { margin: 0 0 var(--s1); font-size: .85rem; color: var(--ink-2); max-width: 52ch; }
 .meta-line { font-size: .8rem; color: var(--ink-3); margin-top: var(--s3); }
 
 .empty { padding: var(--s6) var(--s5); text-align: center; color: var(--ink-2); background: var(--surface); border: 1px solid var(--rule); border-top: 0; border-radius: 0 0 var(--radius) var(--radius); }
@@ -298,7 +306,7 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
       "star place place price"
       "note title title title"
       ".    state ppm   area"
-      ".    age   age   age";
+      ".    age   rating rating";
     gap: 4px var(--s3);
     padding: var(--s3);
     border-bottom: 1px solid var(--rule);
@@ -310,10 +318,12 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
   .plots tr.row td:nth-child(4) { grid-area: title; }
   .plots tr.row td:nth-child(5) { grid-area: price; }
   .plots tr.row td:nth-child(6) { grid-area: ppm; align-self: center; }
-  .plots tr.row td:nth-child(7) { grid-area: area; align-self: center; }
-  .plots tr.row td:nth-child(8) { grid-area: age; }
+  .plots tr.row td:nth-child(7) { grid-area: rating; }
+  .plots tr.row .rating { flex-direction: row; align-items: baseline; gap: 6px; }
+  .plots tr.row td:nth-child(8) { grid-area: area; align-self: center; }
+  .plots tr.row td:nth-child(9) { grid-area: age; align-self: center; }
   .plots tr.row .age { max-width: 220px; }
-  .plots tr.row td:nth-child(9) { grid-area: note; align-self: start; }
+  .plots tr.row td:nth-child(10) { grid-area: note; align-self: start; }
   .plots tr.row .note-text { display: none; }
   .plots colgroup { display: none; }
   .plots tr.detail { display: block; }
