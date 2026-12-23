@@ -75,6 +75,7 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
             }
         rec.update(fields, last_seen=today, active=True)
         rec.pop("missed", None)
+        rec.pop("gone_on", None)
         price = fields["cena_pln"]
         if price is not None and (not rec["prices"] or abs(rec["prices"][-1][1] - price) > 0.5):
             rec["prices"].append([today, price])
@@ -84,5 +85,6 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
             rec["missed"] = rec.get("missed", 0) + 1
             if rec["missed"] >= GONE_AFTER:
                 rec["active"] = False
+                rec["gone_on"] = today
                 del rec["missed"]
     return listings

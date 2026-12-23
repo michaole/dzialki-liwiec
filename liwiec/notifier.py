@@ -58,6 +58,8 @@ def _with_gmail(cfg: dict, action=None) -> bool:
             print(f"Email error ({stage}): {type(e).__name__}: {e}")
             if stage == "zakończenie":     # already accepted, do not send twice
                 return True
+    if stage == "logowanie":
+        print("Gmail zrywa połączenie przy logowaniu. Sprawdź GMAIL_USER i wygeneruj nowe hasło aplikacji.")
     return False
 
 

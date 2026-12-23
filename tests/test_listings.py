@@ -95,4 +95,5 @@ def test_store_tracks_first_seen_price_history_and_gone():
     assert h["a"]["active"]
     store.update(h, df(("b", "OLX", 70.0), ("k", "Otodom", 45.0)), {"OLX", "Otodom"}, today="2026-10-03")
     assert not h["a"]["active"] and h["b"]["active"]
+    assert h["a"]["gone_on"] == "2026-10-03" and "missed" not in h["a"]
     assert h["k"]["prices"][-1] == ["2026-10-02", 45.0]  # unchanged price not repeated
