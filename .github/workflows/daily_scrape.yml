@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 20 * * *'   # 22:00 czasu polskiego (CEST UTC+2)
   workflow_dispatch:        # możliwość ręcznego uruchomienia
+    inputs:
+      tylko_test_maila:
+        description: Tylko sprawdź logowanie do Gmaila (nic nie zbiera i nie wysyła)
+        type: boolean
+        default: false
 
 jobs:
   scrape:
@@ -24,7 +29,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Test logowania do Gmaila
+        if: inputs.tylko_test_maila
+        env:
+          GMAIL_USER:         ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NOTIFY_EMAIL:       ${{ secrets.NOTIFY_EMAIL }}
+        run: python -m liwiec.notifier
+
       - name: Run scraper job
+        id: scrape
+        if: ${{ !inputs.tylko_test_maila }}
         env:
           GMAIL_USER:         ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -32,7 +47,17 @@ jobs:
         run: python scraper_job.py
 
       - name: Commit updated data
+        if: ${{ !inputs.tylko_test_maila }}
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "bot: aktualizacja seen_ids i listings [skip ci]"
           file_pattern: data/seen_ids.json data/listings.json
+
+      # Dane są już zapisane; czerwony przebieg sprawia, że GitHub wyśle powiadomienie
+      - name: Zgłoś problemy
+        if: steps.scrape.outputs.problems != ''
+        env:
+          PROBLEMS: ${{ steps.scrape.outputs.problems }}
+        run: |
+          echo "::error::$PROBLEMS"
+          exit 1

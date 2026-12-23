@@ -48,19 +48,26 @@ def test_to_dataframe_empty_has_schema():
 
 
 def test_pipeline_merges_and_dedupes_cross_posted_listings(monkeypatch):
+    def plot(id, price, area):
+        return {"id": id, "tytul": "Działka", "miejscowosc": "Loretto", "url": "",
+                "cena_pln": price, "powierzchnia_m2": area}
+
     def fake(name, rows):
         return lambda progress_callback=None: to_dataframe(rows, name)
 
     monkeypatch.setattr(pipeline, "SCRAPERS", {
-        "A": fake("A", [{"id": "a1", "tytul": "Działka", "miejscowosc": "Loretto", "url": ""}]),
-        "B": fake("B", [{"id": "b1", "tytul": "Działka", "miejscowosc": "Loretto", "url": ""},
-                        {"id": "b2", "tytul": "Inna", "miejscowosc": "Loretto", "url": ""}]),
+        "A": fake("A", [plot("a1", 100.0, 1000.0), plot("a2", 200.0, 1000.0)]),
+        "B": fake("B", [plot("b1", 100.0, 1000.0),      # same plot as a1
+                        plot("b2", 100.0, 1500.0),      # same title, different plot
+                        plot("b3", 100.0, None)]),      # not comparable
         "C": fake("C", []),
     })
 
     df = pipeline.scrape_portals()
 
-    assert sorted(df["id"]) == ["a1", "b2"]
+    assert sorted(df["id"]) == ["a1", "a2", "b2", "b3"]
+    # the copy already on the watch-list wins, so it does not look sold
+    assert sorted(pipeline.scrape_portals(known_ids={"b1"})["id"]) == ["a2", "b1", "b2", "b3"]
     assert pipeline.scrape_portals(["C"]).empty
 
 
@@ -83,7 +90,9 @@ def test_store_tracks_first_seen_price_history_and_gone():
     assert h["a"]["active"]                              # not scraped → untouched
     assert h["k"]["prices"] == [["2026-10-01", 50.0], ["2026-10-02", 45.0]]
 
-    # OLX back without "a": now it is gone
+    # OLX back without "a": gone only when it is missing a second time
+    store.update(h, df(("b", "OLX", 70.0), ("k", "Otodom", 45.0)), {"OLX", "Otodom"}, today="2026-10-03")
+    assert h["a"]["active"]
     store.update(h, df(("b", "OLX", 70.0), ("k", "Otodom", 45.0)), {"OLX", "Otodom"}, today="2026-10-03")
     assert not h["a"]["active"] and h["b"]["active"]
     assert h["k"]["prices"][-1] == ["2026-10-02", 45.0]  # unchanged price not repeated

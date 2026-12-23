@@ -63,7 +63,8 @@ def _parse_ad(ad: dict) -> dict:
     area, plot_type = None, ""
     for p in ad.get("params") or []:
         if p.get("key") == "m":
-            area = to_float(p.get("value", ""))
+            # value is display text ("1 957 m²"), normalizedValue the bare number
+            area = to_float(p.get("normalizedValue") or p.get("value"))
         elif p.get("key") == "type":
             plot_type = p.get("value", "")
 

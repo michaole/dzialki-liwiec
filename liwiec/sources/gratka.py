@@ -23,7 +23,7 @@ SEARCH_REGIONS = [
     "mazowieckie/wolominski",    # Starowola
 ]
 PAGE_SIZE = 35
-MAX_PAGES = 8
+MAX_PAGES = 25   # powiat wołomiński alone has ~17
 
 _NUXT_RE = re.compile(r'<script[^>]+id="__NUXT_DATA__"[^>]*>([\s\S]*?)</script>')
 
