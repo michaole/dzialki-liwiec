@@ -27,7 +27,7 @@ set in `liwiec/houses.py`; `miejscowosci_domy.csv` maps OLX villages to gminy.
 ## User and situation
 
 One person (the owner), on a laptop, doing sit-down research while looking
-for a plot to buy. A nightly email announces new listings; the site is where
+for a plot to buy. A nightly email announces new listings and price drops; the site is where
 they are reviewed and compared.
 
 ## What decides a closer look

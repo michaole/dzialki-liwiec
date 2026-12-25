@@ -3,7 +3,8 @@ Listing history kept in data/listings.json, committed by the nightly job and
 published with the static site.
 
 Per listing: current fields, first/last seen dates, whether it is still on
-the market, and its price history as [[date, price], ...].
+the market, and its price history as [[date, price], ...]. `drop_from` is the
+price before a drop that has not been emailed yet.
 """
 import json
 import math
@@ -94,3 +95,32 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
                 rec["gone_on"] = today
                 del rec["missed"]
     return listings
+
+
+def last_prices(listings: dict[str, dict]) -> dict[str, float]:
+    return {lid: r["prices"][-1][1] for lid, r in listings.items() if r["prices"]}
+
+
+def mark_drops(listings: dict[str, dict], before: dict[str, float], announced_ids: set[str]) -> None:
+    """
+    Set `drop_from` on listings now cheaper than `before` (last_prices from
+    before the update). It stays until clear_drops, so a drop whose email
+    failed is kept, and goes away if the price returns to where it was.
+    Listings not announced yet are skipped: they will be emailed as new.
+    """
+    for lid, now in last_prices(listings).items():
+        rec = listings[lid]
+        was = rec.pop("drop_from", before.get(lid))
+        if lid in announced_ids and was is not None and was - now > 0.5:
+            rec["drop_from"] = was
+
+
+def pending_drops(listings: dict[str, dict]) -> list[dict]:
+    """Listings on the market with a drop to announce, the deepest first."""
+    drops = [r for r in listings.values() if r["active"] and "drop_from" in r]
+    return sorted(drops, key=lambda r: r["prices"][-1][1] / r["drop_from"])
+
+
+def clear_drops(listings: dict[str, dict]) -> None:
+    for rec in listings.values():
+        rec.pop("drop_from", None)
