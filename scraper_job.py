@@ -2,7 +2,7 @@
 Standalone scraper job for GitHub Actions daily cron.
 
 Runs all portal scrapers, detects new listings vs data/seen_ids.json,
-sends email digest, and updates the seen_ids file and the listing history
+sends an email digest of them and of price drops, and updates the seen_ids file and the listing history
 (data/listings.json) that the static site is built from.
 
 Usage:
@@ -15,9 +15,11 @@ import json
 import os
 from pathlib import Path
 
+import pandas as pd
+
 from liwiec import store
-from liwiec.notifier import email_configured, send_new_listings
-from liwiec.pipeline import scrape_portals
+from liwiec.notifier import email_configured, send_digest
+from liwiec.pipeline import drop_cross_posts, scrape_portals
 from liwiec.rating import rate_listings
 from liwiec.sources import SCRAPERS
 
@@ -81,25 +83,32 @@ def main():
     print(f"▶ Nowych: {len(new_df)}")
 
     # before the email, which rates the new plots against the whole history
+    before = store.last_prices(history)
     store.update(history, on_liwiec, set(SCRAPERS) - set(broken), known_ids=seen)
+    store.mark_drops(history, before, announced_ids=seen)
+    drops_df = pd.DataFrame(store.pending_drops(history))
+    if not drops_df.empty:      # a plot that got cheaper on two portals is one drop
+        drops_df = drop_cross_posts(drops_df)
+    print(f"▶ Obniżek cen: {len(drops_df)}")
 
     announced = True
-    if new_df.empty:
-        print("✓ Brak nowych ogłoszeń – email nie wysłany.")
+    if new_df.empty and drops_df.empty:
+        print("✓ Brak nowych ogłoszeń i obniżek – email nie wysłany.")
     elif not email_configured():
         print("⚠ Email nie skonfigurowany (brak GMAIL_USER/GMAIL_APP_PASSWORD/NOTIFY_EMAIL).")
     else:
         ratings = rate_listings(history)
         if ratings is None:
             problems.append("Nie udało się policzyć ocen, email jest bez nich")
-        if send_new_listings(new_df, ratings):
+        if send_digest(new_df, drops_df, ratings):
             print("✓ Email wysłany.")
         else:
             announced = False
-            problems.append("Email nie wyszedł, nowe ogłoszenia zostaną wysłane następnym razem")
+            problems.append("Email nie wyszedł, nowe ogłoszenia i obniżki zostaną wysłane następnym razem")
 
-    if announced:       # otherwise they stay new and go into the next email
+    if announced:       # otherwise they stay pending and go into the next email
         _save_seen(seen | current_ids)
+        store.clear_drops(history)
         print("✓ seen_ids.json zaktualizowany.")
 
     store.save(history)

@@ -16,6 +16,7 @@ def listing(id, zrodlo, na_liwcu=True):
 
 ALL_PORTALS = [listing(n, n) for n in scraper_job.SCRAPERS]
 
+NONE = pd.DataFrame()
 mailed = {}      # what the last email was given
 
 
@@ -32,9 +33,11 @@ def job(tmp_path, monkeypatch):
 
     def run(rows, mail_ok=True):
         output.write_text("")
+        mailed.clear()
         monkeypatch.setattr(scraper_job, "scrape_portals", lambda **kw: pd.DataFrame(rows))
-        monkeypatch.setattr(scraper_job, "send_new_listings",
-                            lambda df, ratings: mailed.update(ratings=ratings) or mail_ok)
+        monkeypatch.setattr(scraper_job, "send_digest",
+                            lambda new, drops, ratings: mailed.update(
+                                new=new, drops=drops, ratings=ratings) or mail_ok)
         scraper_job.main()
         seen = scraper_job.SEEN_IDS_FILE
         return set(json.loads(seen.read_text())) if seen.exists() else set(), history, output.read_text()
@@ -75,9 +78,9 @@ def test_email_rates_new_plots_against_the_whole_history(job):
     job(old + [plot(9, 60_000.0)])
     assert mailed["ratings"]["p9"] == {"level": "deal", "pct": "−40%", "label": "okazja"}
 
-    html = notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]), mailed["ratings"])
+    html = notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]), NONE, mailed["ratings"])
     assert "−40%" in html and "okazja" in html
-    assert "Ocena" not in notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]))
+    assert "Ocena" not in notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]), NONE)
 
 
 def test_email_goes_out_without_ratings_when_rating_fails(job, monkeypatch, tmp_path):
@@ -85,6 +88,75 @@ def test_email_goes_out_without_ratings_when_rating_fails(job, monkeypatch, tmp_
     seen, _, problems = job(ALL_PORTALS)
     assert mailed["ratings"] is None and seen == set(scraper_job.SCRAPERS)
     assert "Nie udało się policzyć ocen" in problems
+
+
+def at_price(price, id="OLX"):
+    """All portals, with one plot at the given price"""
+    return [{**r, "cena_pln": price} if r["id"] == id else r for r in ALL_PORTALS]
+
+
+def dropped():
+    """[(id, price before, price now)] in the last email"""
+    df = mailed.get("drops", NONE)
+    return [] if df.empty else list(df[["id", "drop_from", "cena_pln"]].itertuples(index=False, name=None))
+
+
+def test_price_drop_is_emailed_once(job):
+    job(at_price(200.0))
+    assert dropped() == []
+    _, history, _ = job(at_price(150.0))
+    assert mailed["new"].empty and dropped() == [("OLX", 200.0, 150.0)]
+    assert "drop_from" not in history["OLX"]
+    job(at_price(150.0))
+    assert mailed == {}
+    job(at_price(180.0))        # a rise is not news
+    assert mailed == {}
+
+
+def test_price_drop_waits_for_the_email_to_go_out(job):
+    job(at_price(200.0))
+    job(at_price(150.0), mail_ok=False)
+    job(at_price(140.0), mail_ok=False)
+    job(at_price(140.0))
+    assert dropped() == [("OLX", 200.0, 140.0)]
+
+    job(at_price(120.0), mail_ok=False)
+    job(at_price(140.0))        # back where it was: nothing to announce
+    assert mailed == {}
+
+
+def test_plot_not_announced_yet_is_emailed_as_new_only(job):
+    job(at_price(200.0), mail_ok=False)
+    job(at_price(150.0))
+    assert "OLX" in set(mailed["new"]["id"]) and dropped() == []
+
+
+def test_drop_on_two_portals_is_one_row(job):
+    def both(price):
+        return at_price(price) + [{**listing("g2", "Gratka"), "cena_pln": price}]
+
+    job(both(200.0))
+    _, history, _ = job(both(150.0))
+    assert len(dropped()) == 1
+    assert not any("drop_from" in r for r in history.values())
+
+
+def test_email_shows_old_price_and_drop():
+    drop = pd.DataFrame([{**listing("a", "OLX"), "cena_pln": 100_000.0, "drop_from": 110_000.0}])
+    html = notifier._build_html(NONE, drop)
+    assert "110 000 PLN</s>" in html and "−10 000 PLN (−9%)" in html
+    assert "Obniżki cen" in html and "Nowe działki" not in html
+    assert "Obniżki cen" not in notifier._build_html(pd.DataFrame(ALL_PORTALS), NONE)
+
+
+@pytest.mark.parametrize("new, drops, subject", [
+    (1, 0, "🌊 1 nowa działka nad Liwcem"),
+    (3, 1, "🌊 3 nowe działki i 1 obniżka ceny nad Liwcem"),
+    (12, 5, "🌊 12 nowych działek i 5 obniżek cen nad Liwcem"),
+    (0, 22, "📉 22 obniżki cen nad Liwcem"),
+])
+def test_subject(new, drops, subject):
+    assert notifier._subject(new, drops) == subject
 
 
 class FakeSMTP:
@@ -114,10 +186,10 @@ def test_email_falls_back_to_the_other_port_and_never_sends_twice(monkeypatch):
     ssl, tls = FakeSMTP("login"), FakeSMTP()
     monkeypatch.setattr(notifier, "_connect_ssl", lambda: ssl)
     monkeypatch.setattr(notifier, "_connect_starttls", lambda: tls)
-    assert notifier.send_new_listings(df) and (ssl.sent, tls.sent) == (0, 1)
+    assert notifier.send_digest(df, NONE) and (ssl.sent, tls.sent) == (0, 1)
 
     ssl.fail_at = "quit"
-    assert notifier.send_new_listings(df) and (ssl.sent, tls.sent) == (1, 1)
+    assert notifier.send_digest(df, NONE) and (ssl.sent, tls.sent) == (1, 1)
 
     ssl.fail_at = tls.fail_at = "login"
-    assert not notifier.send_new_listings(df)
+    assert not notifier.send_digest(df, NONE)
