@@ -22,6 +22,11 @@ _FIELDS = ["zrodlo", "tytul", "miejscowosc", "odcinek", "url",
            "cena_pln", "powierzchnia_m2", "cena_za_m2", "data_dodania"]
 
 
+# Houses (data/houses.json) have a gmina instead of a river section
+HOUSE_FIELDS = ["zrodlo", "tytul", "miejscowosc", "gmina", "url", "cena_pln", "powierzchnia_m2",
+                "cena_za_m2", "dzialka_m2", "pokoje", "data_dodania"]
+
+
 def load(path: Path = LISTINGS_FILE) -> dict[str, dict]:
     try:
         return {r["id"]: r for r in json.loads(path.read_text())["listings"]}
@@ -56,7 +61,8 @@ def _first_seen(row: dict, today: str, known: bool) -> str:
 
 
 def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str],
-           today: str | None = None, known_ids: set[str] = frozenset()) -> dict[str, dict]:
+           today: str | None = None, known_ids: set[str] = frozenset(),
+           fields_kept: list[str] = _FIELDS) -> dict[str, dict]:
     """
     Merge one scrape into the history (in place) and return it.
     Listings of `scraped_sources` missing from `df` GONE_AFTER times in a row
@@ -67,7 +73,7 @@ def update(listings: dict[str, dict], df: pd.DataFrame, scraped_sources: set[str
     for row in df.to_dict("records"):
         lid = str(row["id"])
         current.add(lid)
-        fields = {k: _clean(row.get(k)) for k in _FIELDS}
+        fields = {k: _clean(row.get(k)) for k in fields_kept}
         rec = listings.get(lid)
         if rec is None:
             rec = listings[lid] = {

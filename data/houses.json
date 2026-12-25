@@ -1,0 +1,4416 @@
+{
+ "generated": "2026-12-25T08:59:17+00:00",
+ "listings": [
+  {
+   "id": "adresowo_501613",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1200000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Twarogi Dom na sprzedaż",
+   "miejscowosc": "Twarogi",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-twarogi-160-m2-u1h8z5",
+   "cena_pln": 1200000.0,
+   "powierzchnia_m2": 160.0,
+   "cena_za_m2": 7500.0,
+   "dzialka_m2": 3500.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4339822",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     315000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Budziska Dom na sprzedaż",
+   "miejscowosc": "Budziska",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-budziska-110-m2-s1t9t1",
+   "cena_pln": 315000.0,
+   "powierzchnia_m2": 110.0,
+   "cena_za_m2": 2864.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4309058",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     660000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Popowo-Parcele Dom na sprzedaż",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-popowo-parcele-51-m2-v2k2f9",
+   "cena_pln": 660000.0,
+   "powierzchnia_m2": 51.0,
+   "cena_za_m2": 12941.0,
+   "dzialka_m2": 1040.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4306646",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     399000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Poręba-Kocęby Dom na sprzedaż",
+   "miejscowosc": "Poręba-Kocęby",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-poreba-koceby-75-m2-e1g8q7",
+   "cena_pln": 399000.0,
+   "powierzchnia_m2": 75.0,
+   "cena_za_m2": 5320.0,
+   "dzialka_m2": 3200.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4304566",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     659000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Lucynów Dom na sprzedaż",
+   "miejscowosc": "Lucynów",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-lucynow-87-m2-a4o5l2",
+   "cena_pln": 659000.0,
+   "powierzchnia_m2": 87.0,
+   "cena_za_m2": 7575.0,
+   "dzialka_m2": 767.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4296868",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     2599000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Brańszczyk Dom na sprzedaż",
+   "miejscowosc": "Brańszczyk",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-288-m2-n7c5m8",
+   "cena_pln": 2599000.0,
+   "powierzchnia_m2": 288.0,
+   "cena_za_m2": 9024.0,
+   "dzialka_m2": 4850.0,
+   "pokoje": 6.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4295478",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     469000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Młynarze ul. Wydry Dom na sprzedaż",
+   "miejscowosc": "Młynarze",
+   "gmina": "Zabrodzie",
+   "url": "https://adresowo.pl/o/dom-zabrodzie-mlynarze-ul-wydry-d4i6y9",
+   "cena_pln": 469000.0,
+   "powierzchnia_m2": 65.0,
+   "cena_za_m2": 7215.0,
+   "dzialka_m2": 906.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4283934",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     500000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Nowy Brańszczyk Dom na sprzedaż",
+   "miejscowosc": "Nowy Brańszczyk",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-nowy-branszczyk-89-m2-n4x2h4",
+   "cena_pln": 500000.0,
+   "powierzchnia_m2": 89.0,
+   "cena_za_m2": 5618.0,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4280870",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     890000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków ul. Leszczynowa Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-leszczynowa-c3o5r1",
+   "cena_pln": 890000.0,
+   "powierzchnia_m2": 95.0,
+   "cena_za_m2": 9368.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4265882",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     2390000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Komorowo Dom na sprzedaż",
+   "miejscowosc": "Komorowo",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-komorowo-270-m2-n7g6r0",
+   "cena_pln": 2390000.0,
+   "powierzchnia_m2": 270.0,
+   "cena_za_m2": 8852.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4215314",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     975000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Rząśnik ul. Jesionowa Dom na sprzedaż",
+   "miejscowosc": "Rząśnik",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-ul-jesionowa-g4h8c8",
+   "cena_pln": 975000.0,
+   "powierzchnia_m2": 156.0,
+   "cena_za_m2": 6250.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4207266",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1070000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków ul. Rumiankowa Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-rumiankowa-s8o7r5",
+   "cena_pln": 1070000.0,
+   "powierzchnia_m2": 350.0,
+   "cena_za_m2": 3057.0,
+   "dzialka_m2": null,
+   "pokoje": 8.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4200446",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     550000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Białebłoto-Kurza Dom na sprzedaż",
+   "miejscowosc": "Białebłoto-Kurza",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-bialebloto-kurza-85-m2-b2x1c2",
+   "cena_pln": 550000.0,
+   "powierzchnia_m2": 85.0,
+   "cena_za_m2": 6471.0,
+   "dzialka_m2": 3000.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4195562",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     850000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Rybienko Stare ul. Opalowa Dom na sprzedaż",
+   "miejscowosc": "Rybienko Stare",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-rybienko-stare-ul-opalowa-i5n2i0",
+   "cena_pln": 850000.0,
+   "powierzchnia_m2": 150.0,
+   "cena_za_m2": 5667.0,
+   "dzialka_m2": 500.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4194228",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     689000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Puste Łąki Dom na sprzedaż",
+   "miejscowosc": "Puste Łąki",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-puste-laki-197-m2-u4n6a3",
+   "cena_pln": 689000.0,
+   "powierzchnia_m2": 197.0,
+   "cena_za_m2": 3497.0,
+   "dzialka_m2": 2100.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4193706",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1630000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Kamieńczyk Dom na sprzedaż",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-kamienczyk-175-m2-l1v7z5",
+   "cena_pln": 1630000.0,
+   "powierzchnia_m2": 175.0,
+   "cena_za_m2": 9314.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4181322",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     780000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Ochudno Dom na sprzedaż",
+   "miejscowosc": "Ochudno",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-ochudno-147-m2-y0i8z2",
+   "cena_pln": 780000.0,
+   "powierzchnia_m2": 147.0,
+   "cena_za_m2": 5306.0,
+   "dzialka_m2": 7370.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4158444",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     480000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Barcice Dom na sprzedaż",
+   "miejscowosc": "Barcice",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-barcice-115-m2-r2h7w5",
+   "cena_pln": 480000.0,
+   "powierzchnia_m2": 115.0,
+   "cena_za_m2": 4174.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4158138",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     420000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Brzuza Dom na sprzedaż",
+   "miejscowosc": "Brzuza",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-brzuza-80-m2-p5f6b5",
+   "cena_pln": 420000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 5250.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4157910",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     990000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Samotrzask Dom na sprzedaż",
+   "miejscowosc": "Samotrzask",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-samotrzask-140-m2-f9n8o3",
+   "cena_pln": 990000.0,
+   "powierzchnia_m2": 140.0,
+   "cena_za_m2": 7071.0,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4120146",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1149000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Łochów ul. Żytnia Dom na sprzedaż",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-ul-zytnia-e0n6g9",
+   "cena_pln": 1149000.0,
+   "powierzchnia_m2": 178.0,
+   "cena_za_m2": 6455.0,
+   "dzialka_m2": 993.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4107526",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1900000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Urle ul. Stanisława Augusta Poniatowskiego Dom na sprzedaż",
+   "miejscowosc": "Urle",
+   "gmina": "Jadów",
+   "url": "https://adresowo.pl/o/dom-jadow-urle-ul-stanislawa-augusta-poniatowskiego-c5m7j3",
+   "cena_pln": 1900000.0,
+   "powierzchnia_m2": 500.0,
+   "cena_za_m2": 3800.0,
+   "dzialka_m2": null,
+   "pokoje": 15.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4105940",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1399000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Centrum ul. Prosta Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-prosta-j3g9j4",
+   "cena_pln": 1399000.0,
+   "powierzchnia_m2": 450.0,
+   "cena_za_m2": 3109.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4076460",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     745000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Łochów ul. Żytnia Dom na sprzedaż",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-ul-zytnia-m6h6b0",
+   "cena_pln": 745000.0,
+   "powierzchnia_m2": 142.0,
+   "cena_za_m2": 5246.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4065024",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Popowo-Letnisko ul. Orla Dom na sprzedaż",
+   "miejscowosc": "Popowo-Letnisko",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-popowo-letnisko-ul-orla-x6j4v0",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 65.0,
+   "cena_za_m2": 10000.0,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4045360",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     849000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Sulejów ul. Sosnowa Dom na sprzedaż",
+   "miejscowosc": "Sulejów",
+   "gmina": "Jadów",
+   "url": "https://adresowo.pl/o/dom-jadow-sulejow-ul-sosnowa-c6e1p0",
+   "cena_pln": 849000.0,
+   "powierzchnia_m2": 175.0,
+   "cena_za_m2": 4851.0,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4043612",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     475000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Jerzyska ul. Poprzeczna Dom na sprzedaż",
+   "miejscowosc": "Jerzyska",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-jerzyska-ul-poprzeczna-o8c7a1",
+   "cena_pln": 475000.0,
+   "powierzchnia_m2": 67.0,
+   "cena_za_m2": 7090.0,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4042186",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     590000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-280-m2-u8b2g5",
+   "cena_pln": 590000.0,
+   "powierzchnia_m2": 280.0,
+   "cena_za_m2": 2107.0,
+   "dzialka_m2": 475.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4025010",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     780000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Leszczydół-Nowiny Dom na sprzedaż",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-leszczydol-nowiny-139-m2-e7x8h7",
+   "cena_pln": 780000.0,
+   "powierzchnia_m2": 139.0,
+   "cena_za_m2": 5612.0,
+   "dzialka_m2": 600.0,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4020786",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     475000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Gwizdały ul. Lipowa Dom na sprzedaż",
+   "miejscowosc": "Gwizdały",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-gwizdaly-ul-lipowa-j7j0c5",
+   "cena_pln": 475000.0,
+   "powierzchnia_m2": 60.0,
+   "cena_za_m2": 7917.0,
+   "dzialka_m2": 723.0,
+   "pokoje": 3.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4010842",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Popowo-Parcele ul. Widokowa Dom na sprzedaż",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-popowo-parcele-ul-widokowa-h6v8f0",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 130.0,
+   "cena_za_m2": 5000.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_4008266",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     950000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Popowo-Parcele Dom na sprzedaż",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-popowo-parcele-147-m2-t1z7u4",
+   "cena_pln": 950000.0,
+   "powierzchnia_m2": 147.0,
+   "cena_za_m2": 6463.0,
+   "dzialka_m2": 885.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3954248",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     820000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Rybienko Stare ul. Bajkowa Dom na sprzedaż",
+   "miejscowosc": "Rybienko Stare",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-rybienko-stare-ul-bajkowa-h4i0r0",
+   "cena_pln": 820000.0,
+   "powierzchnia_m2": 126.0,
+   "cena_za_m2": 6508.0,
+   "dzialka_m2": 522.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3951716",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1300000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Gulczewo ul. Jagodowa Dom na sprzedaż",
+   "miejscowosc": "Gulczewo",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-gulczewo-ul-jagodowa-a5u1b7",
+   "cena_pln": 1300000.0,
+   "powierzchnia_m2": 166.0,
+   "cena_za_m2": 7831.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3879976",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     900000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Myszadła Dom na sprzedaż",
+   "miejscowosc": "Myszadła",
+   "gmina": "Jadów",
+   "url": "https://adresowo.pl/o/dom-jadow-myszadla-100-m2-o3n2a4",
+   "cena_pln": 900000.0,
+   "powierzchnia_m2": 100.0,
+   "cena_za_m2": 9000.0,
+   "dzialka_m2": 100000.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3862014",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     849000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Niegów Dom na sprzedaż",
+   "miejscowosc": "Niegów",
+   "gmina": "Zabrodzie",
+   "url": "https://adresowo.pl/o/dom-zabrodzie-niegow-160-m2-e4e8t4",
+   "cena_pln": 849000.0,
+   "powierzchnia_m2": 160.0,
+   "cena_za_m2": 5306.0,
+   "dzialka_m2": 996.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3853824",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     720000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Bielino Dom na sprzedaż",
+   "miejscowosc": "Bielino",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-bielino-190-m2-k0t2h5",
+   "cena_pln": 720000.0,
+   "powierzchnia_m2": 190.0,
+   "cena_za_m2": 3789.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3785460",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     950000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków ul. Mała Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-mala-h9d0q0",
+   "cena_pln": 950000.0,
+   "powierzchnia_m2": 111.0,
+   "cena_za_m2": 8559.0,
+   "dzialka_m2": 388.0,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3763186",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     300000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Choszczowe Dom na sprzedaż",
+   "miejscowosc": "Choszczowe",
+   "gmina": "Zabrodzie",
+   "url": "https://adresowo.pl/o/dom-zabrodzie-choszczowe-80-m2-g4m5g8",
+   "cena_pln": 300000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 3750.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3758678",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1090000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-150-m2-q5e6u9",
+   "cena_pln": 1090000.0,
+   "powierzchnia_m2": 150.0,
+   "cena_za_m2": 7267.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3751060",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     340000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Basinów Dom na sprzedaż",
+   "miejscowosc": "Basinów",
+   "gmina": "Zabrodzie",
+   "url": "https://adresowo.pl/o/dom-zabrodzie-basinow-70-m2-d8k3w9",
+   "cena_pln": 340000.0,
+   "powierzchnia_m2": 70.0,
+   "cena_za_m2": 4857.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3744654",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     600000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Dudowizna Dom na sprzedaż",
+   "miejscowosc": "Dudowizna",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-dudowizna-58-m2-n7u6t0",
+   "cena_pln": 600000.0,
+   "powierzchnia_m2": 58.0,
+   "cena_za_m2": 10345.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3647098",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     250000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Zagrodniki Dom na sprzedaż",
+   "miejscowosc": "Zagrodniki",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-zagrodniki-70-m2-o2z6h3",
+   "cena_pln": 250000.0,
+   "powierzchnia_m2": 70.0,
+   "cena_za_m2": 3571.0,
+   "dzialka_m2": 7600.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3626534",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1700000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Rybienko Leśne al. Aleja Wolności Dom na sprzedaż",
+   "miejscowosc": "Rybienko Leśne",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-al-aleja-wolnosci-q4o5d2",
+   "cena_pln": 1700000.0,
+   "powierzchnia_m2": 200.0,
+   "cena_za_m2": 8500.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3552794",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     950000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Deskurów ul. Pogodna Dom na sprzedaż",
+   "miejscowosc": "Deskurów",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-deskurow-ul-pogodna-c2e3a2",
+   "cena_pln": 950000.0,
+   "powierzchnia_m2": 220.0,
+   "cena_za_m2": 4318.0,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3521898",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Przyjmy Dom na sprzedaż",
+   "miejscowosc": "Przyjmy",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-przyjmy-70-m2-u5e9r1",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 70.0,
+   "cena_za_m2": 9286.0,
+   "dzialka_m2": 10681.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3444958",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     3500000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-220-m2-z5w2b9",
+   "cena_pln": 3500000.0,
+   "powierzchnia_m2": 220.0,
+   "cena_za_m2": 15909.0,
+   "dzialka_m2": 1800.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3405264",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     390000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Trzcianka Dom na sprzedaż",
+   "miejscowosc": "Trzcianka",
+   "gmina": "Brańszczyk",
+   "url": "https://adresowo.pl/o/dom-branszczyk-trzcianka-133-m2-d9l3o4",
+   "cena_pln": 390000.0,
+   "powierzchnia_m2": 133.0,
+   "cena_za_m2": 2932.0,
+   "dzialka_m2": 1800.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3266004",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     620000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Rząśnik ul. Mikołaja Kopernika Dom na sprzedaż",
+   "miejscowosc": "Rząśnik",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-ul-mikolaja-kopernika-s4p4l7",
+   "cena_pln": 620000.0,
+   "powierzchnia_m2": 136.0,
+   "cena_za_m2": 4559.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3076114",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     290000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Pogorzelec Dom na sprzedaż",
+   "miejscowosc": "Pogorzelec",
+   "gmina": "Łochów",
+   "url": "https://adresowo.pl/o/dom-lochow-pogorzelec-40-m2-l1m1u5",
+   "cena_pln": 290000.0,
+   "powierzchnia_m2": 40.0,
+   "cena_za_m2": 7250.0,
+   "dzialka_m2": 22000.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_3050534",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1200000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Jadów ul. 11 Listopada Dom na sprzedaż",
+   "miejscowosc": "Jadów",
+   "gmina": "Jadów",
+   "url": "https://adresowo.pl/o/dom-jadow-ul-11-listopada-s1u9y2",
+   "cena_pln": 1200000.0,
+   "powierzchnia_m2": 120.0,
+   "cena_za_m2": 10000.0,
+   "dzialka_m2": 10000.0,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2936596",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     499000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Rogóźno Dom na sprzedaż",
+   "miejscowosc": "Rogóźno",
+   "gmina": "Rząśnik",
+   "url": "https://adresowo.pl/o/dom-rzasnik-rogozno-80-m2-c2x7m5",
+   "cena_pln": 499000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 6238.0,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2780698",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     1150000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Centrum ul. Geodetów Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-geodetow-o2o2n0",
+   "cena_pln": 1150000.0,
+   "powierzchnia_m2": 300.0,
+   "cena_za_m2": 3833.0,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2684120",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Obrąb Dom na sprzedaż",
+   "miejscowosc": "Obrąb",
+   "gmina": "Zabrodzie",
+   "url": "https://adresowo.pl/o/dom-zabrodzie-obrab-180-m2-h2r6k3",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 180.0,
+   "cena_za_m2": 3611.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2664132",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     820000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Popowo-Parcele ul. Upojna Dom na sprzedaż",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://adresowo.pl/o/dom-somianka-popowo-parcele-ul-upojna-o9p5w2",
+   "cena_pln": 820000.0,
+   "powierzchnia_m2": 148.0,
+   "cena_za_m2": 5541.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2578136",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     790000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Centrum Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-190-m2-u3x1q9",
+   "cena_pln": 790000.0,
+   "powierzchnia_m2": 190.0,
+   "cena_za_m2": 4158.0,
+   "dzialka_m2": null,
+   "pokoje": 8.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_2136276",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     820000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Centrum ul. 1 Maja Dom na sprzedaż",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-1-maja-o0g4g7",
+   "cena_pln": 820000.0,
+   "powierzchnia_m2": 241.0,
+   "cena_za_m2": 3402.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "adresowo_1895410",
+   "first_seen": "2026-12-24",
+   "prices": [
+    [
+     "2026-12-25",
+     980000.0
+    ]
+   ],
+   "zrodlo": "Adresowo",
+   "tytul": "Wyszków Rybienko Leśne ul. Wolności Dom na sprzedaż",
+   "miejscowosc": "Rybienko Leśne",
+   "gmina": "Wyszków",
+   "url": "https://adresowo.pl/o/dom-wyszkow-ul-wolnosci-f7f3i4",
+   "cena_pln": 980000.0,
+   "powierzchnia_m2": 260.0,
+   "cena_za_m2": 3769.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": null,
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68758718",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-25",
+     899999.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 166 m² | Działka 1253 m² | Somianka |",
+   "miejscowosc": "Somianka",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dom-166-m-dzialka-1253-m-somianka-ID4EwhA",
+   "cena_pln": 899999.0,
+   "powierzchnia_m2": 166.0,
+   "cena_za_m2": 5421.68,
+   "dzialka_m2": 1253.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-12-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68757877",
+   "first_seen": "2026-12-23",
+   "prices": [
+    [
+     "2026-12-25",
+     320000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Piękna zielona działka | Ślubów | 2 domy |",
+   "miejscowosc": "Ślubów",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/piekna-zielona-dzialka-slubow-2-domy-ID4Ew41",
+   "cena_pln": 320000.0,
+   "powierzchnia_m2": 85.93,
+   "cena_za_m2": 3723.96,
+   "dzialka_m2": 1258.0,
+   "pokoje": 2.0,
+   "data_dodania": "2026-12-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68755325",
+   "first_seen": "2026-12-22",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy dom k. Zabrodzia. Oaza ciszy blisko S8!",
+   "miejscowosc": "Mostówka",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-k-zabrodzia-oaza-ciszy-blisko-s8-ID4EuoR",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 120.0,
+   "cena_za_m2": 5416.67,
+   "dzialka_m2": 500.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-12-22",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68752932",
+   "first_seen": "2026-12-21",
+   "prices": [
+    [
+     "2026-12-25",
+     1550000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Przestronny dom 188 m2 z antresolą i dużym tarasem - Zabrodzie",
+   "miejscowosc": "Zabrodzie",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/przestronny-dom-188-m2-z-antresola-i-duzym-tarasem-zabrodzie-ID4EtMg",
+   "cena_pln": 1550000.0,
+   "powierzchnia_m2": 188.0,
+   "cena_za_m2": 8244.68,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-12-21",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68749105",
+   "first_seen": "2026-12-19",
+   "prices": [
+    [
+     "2026-12-25",
+     2999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Bśniowa Willa Z Piękną, Dużą Działką",
+   "miejscowosc": "Nowy Jadów",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/bsniowa-willa-z-piekna-duza-dzialka-ID4EsMx",
+   "cena_pln": 2999000.0,
+   "powierzchnia_m2": 237.0,
+   "cena_za_m2": 12654.01,
+   "dzialka_m2": 3600.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-12-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68744951",
+   "first_seen": "2026-12-17",
+   "prices": [
+    [
+     "2026-12-25",
+     1190000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowoczesny dom 270 m² przy lesie | 3 garaże | Świniotop",
+   "miejscowosc": "Świniotop",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-270-m-przy-lesie-3-garaze-swiniotop-ID4ErHx",
+   "cena_pln": 1190000.0,
+   "powierzchnia_m2": 270.0,
+   "cena_za_m2": 4407.41,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-12-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68742174",
+   "first_seen": "2026-12-16",
+   "prices": [
+    [
+     "2026-12-25",
+     980000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Siedlisko idealne | Budynek mieszkalny + 3 gospodarcze i rekreacyjny",
+   "miejscowosc": "Poręba Średnia",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/siedlisko-idealne-budynek-mieszkalny-3-gospodarcze-i-rekreacyjny-ID4EqYK",
+   "cena_pln": 980000.0,
+   "powierzchnia_m2": 190.0,
+   "cena_za_m2": 5157.89,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-12-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68739538",
+   "first_seen": "2026-12-15",
+   "prices": [
+    [
+     "2026-12-25",
+     2250000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z basenem i salonem otwartym po dach | Popowo-Parcele",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-basenem-i-salonem-otwartym-po-dach-popowo-parcele-ID4Eqie",
+   "cena_pln": 2250000.0,
+   "powierzchnia_m2": 169.5,
+   "cena_za_m2": 13274.34,
+   "dzialka_m2": 1500.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-12-15",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68738106",
+   "first_seen": "2026-12-15",
+   "prices": [
+    [
+     "2026-12-25",
+     1200000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom na sprzedaż, Wyszków, 4 pokoje",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-na-sprzedaz-wyszkow-4-pokoje-ID4EpW8",
+   "cena_pln": 1200000.0,
+   "powierzchnia_m2": 444.94,
+   "cena_za_m2": 2696.99,
+   "dzialka_m2": 2829.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-12-15",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_50011681",
+   "first_seen": "2026-12-10",
+   "prices": [
+    [
+     "2026-12-25",
+     450000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "/Dom nad Bugiem / Na skarpie / Działka marzenie",
+   "miejscowosc": "Deskurów",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/50011681",
+   "cena_pln": 450000.0,
+   "powierzchnia_m2": 70.0,
+   "cena_za_m2": 6429.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-12-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68721966",
+   "first_seen": "2026-12-09",
+   "prices": [
+    [
+     "2026-12-25",
+     550000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z lokalem usługowym i budynkami gospodarczymi przy Dk62",
+   "miejscowosc": "Skuszew",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-lokalem-uslugowym-i-budynkami-gospodarczymi-przy-dk62-ID4ElIO",
+   "cena_pln": 550000.0,
+   "powierzchnia_m2": 208.4,
+   "cena_za_m2": 2639.16,
+   "dzialka_m2": 2014.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-12-09",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68713051",
+   "first_seen": "2026-12-07",
+   "prices": [
+    [
+     "2026-12-25",
+     355000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Na Sprzedaż Dom Parterowy 80 m² — Myszadła, gmina Jadów",
+   "miejscowosc": "Myszadła",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/na-sprzedaz-dom-parterowy-80-m-myszadla-gmina-jadow-ID4Ejp1",
+   "cena_pln": 355000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 4437.5,
+   "dzialka_m2": 1628.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-12-07",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68706664",
+   "first_seen": "2026-12-04",
+   "prices": [
+    [
+     "2026-12-25",
+     2999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom gotowy do zamieszkania | Sauna | 4 sypialnie | Działka 3600 m²",
+   "miejscowosc": "Nowy Jadów",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-gotowy-do-zamieszkania-sauna-4-sypialnie-dzialka-3600-m-ID4EhK0",
+   "cena_pln": 2999000.0,
+   "powierzchnia_m2": 237.34,
+   "cena_za_m2": 12635.88,
+   "dzialka_m2": 3600.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-12-04",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68695700",
+   "first_seen": "2026-12-01",
+   "prices": [
+    [
+     "2026-12-25",
+     2500000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "LUKSUSOWY DOM 220 m² | 1843 m² DZIAŁKI | LAS | 35 MIN OD WARSZAWY",
+   "miejscowosc": "Świniotop",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/luksusowy-dom-220-m-1843-m-dzialki-las-35-min-od-warszawy-ID4EeTa",
+   "cena_pln": 2500000.0,
+   "powierzchnia_m2": 220.0,
+   "cena_za_m2": 11363.64,
+   "dzialka_m2": 1843.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-12-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68688658",
+   "first_seen": "2026-11-30",
+   "prices": [
+    [
+     "2026-12-25",
+     749000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Bez prowizji! Okazja! Dom z dużą działką przy stacji PKP",
+   "miejscowosc": "Barchów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/bez-prowizji-okazja-dom-z-duza-dzialka-przy-stacji-pkp-ID4Ed3A",
+   "cena_pln": 749000.0,
+   "powierzchnia_m2": 170.0,
+   "cena_za_m2": 4405.88,
+   "dzialka_m2": 2300.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-11-30",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1115387305",
+   "first_seen": "2026-11-28",
+   "prices": [
+    [
+     "2026-12-25",
+     915000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Nowoczesny dom w zabudowie bliźniaczej z poddaszem użytkowym na sprzedaż – Leszczydół Nowiny, ul. klonowa",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/nowoczesny-dom-w-zabudowie-blizniaczej-z-poddaszem-uzytkowym-na-sprzedaz-leszczydol-nowiny-ul-klonowa-CID3-ID1du3bP.html",
+   "cena_pln": 915000.0,
+   "powierzchnia_m2": 198.82,
+   "cena_za_m2": 4602.0,
+   "dzialka_m2": 494.0,
+   "pokoje": null,
+   "data_dodania": "2026-11-28",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_49843879",
+   "first_seen": "2026-11-28",
+   "prices": [
+    [
+     "2026-12-25",
+     1200000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Przy lesie/S8/Dla seniorów/Dla rodziny z dziećmi",
+   "miejscowosc": "Stare Budy",
+   "gmina": "Brańszczyk",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-branszczyk/ob/49843879",
+   "cena_pln": 1200000.0,
+   "powierzchnia_m2": 91.0,
+   "cena_za_m2": 13187.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-28",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68682354",
+   "first_seen": "2026-11-27",
+   "prices": [
+    [
+     "2026-12-25",
+     749000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "NOWOCZESNY DOM 181 m2/DZIAŁKA 2176 m²/5 SYPIALNI/KRĘGI/WYSZKÓW",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-181-m2-dzialka-2176-m-5-sypialni-kregi-wyszkow-ID4EbpU",
+   "cena_pln": 749000.0,
+   "powierzchnia_m2": 232.29,
+   "cena_za_m2": 3224.42,
+   "dzialka_m2": 2176.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-11-27",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68674891",
+   "first_seen": "2026-11-25",
+   "prices": [
+    [
+     "2026-12-25",
+     260000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom letniskowy w otoczeniu lasu i rzeki Bug",
+   "miejscowosc": "Deskurów",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-letniskowy-w-otoczeniu-lasu-i-rzeki-bug-ID4E9tx",
+   "cena_pln": 260000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 3250.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-11-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68665345",
+   "first_seen": "2026-11-23",
+   "prices": [
+    [
+     "2026-12-25",
+     850000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom, 198,82 m², Leszczydół-Nowiny",
+   "miejscowosc": "Trzcianka",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/dom-198-82-m-leszczydol-nowiny-ID4E6Zz",
+   "cena_pln": 850000.0,
+   "powierzchnia_m2": 198.82,
+   "cena_za_m2": 4275.22,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68665000",
+   "first_seen": "2026-11-23",
+   "prices": [
+    [
+     "2026-12-25",
+     230000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom letniskowy z zalesioną działką na zamkniętym osiedlu",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-letniskowy-z-zalesiona-dzialka-na-zamknietym-osiedlu-ID4E6U0",
+   "cena_pln": 230000.0,
+   "powierzchnia_m2": 58.0,
+   "cena_za_m2": 3965.52,
+   "dzialka_m2": 862.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-11-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68655347",
+   "first_seen": "2026-11-20",
+   "prices": [
+    [
+     "2026-12-25",
+     1199999.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z bala | 146 m² | 5 pokoi | Działka 775 m² | Garaż | Lucynów Duży",
+   "miejscowosc": "Lucynów Duży",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-bala-146-m-5-pokoi-dzialka-775-m-garaz-lucynow-duzy-ID4E4oj",
+   "cena_pln": 1199999.0,
+   "powierzchnia_m2": 125.0,
+   "cena_za_m2": 9599.99,
+   "dzialka_m2": 775.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-11-20",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68653047",
+   "first_seen": "2026-11-19",
+   "prices": [
+    [
+     "2026-12-25",
+     1090000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy Dom Blisko Natury | 1133 m² Działki | Kamieńczyk",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-blisko-natury-1133-m-dzialki-kamienczyk-ID4E3Nd",
+   "cena_pln": 1090000.0,
+   "powierzchnia_m2": 169.0,
+   "cena_za_m2": 6449.7,
+   "dzialka_m2": 1133.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68650970",
+   "first_seen": "2026-11-19",
+   "prices": [
+    [
+     "2026-12-25",
+     690000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Twój dom w naturze blisko Warszawy!",
+   "miejscowosc": "Głuchy",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/twoj-dom-w-naturze-blisko-warszawy-ID4E3fI",
+   "cena_pln": 690000.0,
+   "powierzchnia_m2": 140.0,
+   "cena_za_m2": 4928.57,
+   "dzialka_m2": 2400.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-11-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68650720",
+   "first_seen": "2026-11-19",
+   "prices": [
+    [
+     "2026-12-25",
+     1290000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy Brańszczyk, Piękny dom, działka 4390 m2,, własny las",
+   "miejscowosc": "Nowy Brańszczyk",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-branszczyk-piekny-dom-dzialka-4390-m2-wlasny-las-ID4E3bG",
+   "cena_pln": 1290000.0,
+   "powierzchnia_m2": 205.0,
+   "cena_za_m2": 6292.68,
+   "dzialka_m2": 4390.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-11-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68641950",
+   "first_seen": "2026-11-17",
+   "prices": [
+    [
+     "2026-12-25",
+     630000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Twój nowy dom | Wyszków | Fotowoltaika",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/twoj-nowy-dom-wyszkow-fotowoltaika-ID4E0Ue",
+   "cena_pln": 630000.0,
+   "powierzchnia_m2": 216.58,
+   "cena_za_m2": 2908.86,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2026-11-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1112576107",
+   "first_seen": "2026-11-16",
+   "prices": [
+    [
+     "2026-12-25",
+     899000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom wolnostojący z garażem – 2 km od centrum Wyszkowa - Skuszew",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-wolnostojacy-z-garazem-2-km-od-centrum-wyszkowa-skuszew-CID3-ID1difRW.html",
+   "cena_pln": 899000.0,
+   "powierzchnia_m2": 142.0,
+   "cena_za_m2": 6331.0,
+   "dzialka_m2": 900.0,
+   "pokoje": null,
+   "data_dodania": "2026-11-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68640495",
+   "first_seen": "2026-11-16",
+   "prices": [
+    [
+     "2026-12-25",
+     299000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy dom letniskowy na ładnej zalesionej działce",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-letniskowy-na-ladnej-zalesionej-dzialce-ID4E0vL",
+   "cena_pln": 299000.0,
+   "powierzchnia_m2": 30.0,
+   "cena_za_m2": 9966.67,
+   "dzialka_m2": 1209.0,
+   "pokoje": 1.0,
+   "data_dodania": "2026-11-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68638281",
+   "first_seen": "2026-11-16",
+   "prices": [
+    [
+     "2026-12-25",
+     399000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Całoroczny dom z fotowoltaiką i centralnym ogrzewaniem",
+   "miejscowosc": "Barchów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/caloroczny-dom-z-fotowoltaika-i-centralnym-ogrzewaniem-ID4DZX3",
+   "cena_pln": 399000.0,
+   "powierzchnia_m2": 105.0,
+   "cena_za_m2": 3800.0,
+   "dzialka_m2": 565.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-11-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68637498",
+   "first_seen": "2026-11-16",
+   "prices": [
+    [
+     "2026-12-25",
+     1199000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 140 m² | Działka 1000 m² | Przy lesie",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-140-m-dzialka-1000-m-przy-lesie-ID4DZKq",
+   "cena_pln": 1199000.0,
+   "powierzchnia_m2": 194.9,
+   "cena_za_m2": 6151.87,
+   "dzialka_m2": 1000.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-11-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68635777",
+   "first_seen": "2026-11-15",
+   "prices": [
+    [
+     "2026-12-25",
+     2099000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom w stylu polskiego dworku  nad Bugiem + domek gościnny",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-w-stylu-polskiego-dworku-nad-bugiem-domek-goscinny-ID4DZiF",
+   "cena_pln": 2099000.0,
+   "powierzchnia_m2": 123.0,
+   "cena_za_m2": 17065.04,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2026-11-15",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68617847",
+   "first_seen": "2026-11-09",
+   "prices": [
+    [
+     "2026-12-25",
+     386000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "działka budowlana z ładnym domkiem letniskowym , położona nad rzeką",
+   "miejscowosc": "Popowo-Parcele",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dzialka-budowlana-z-ladnym-domkiem-letniskowym-polozona-nad-rzeka-ID4DUDt",
+   "cena_pln": 386000.0,
+   "powierzchnia_m2": 40.0,
+   "cena_za_m2": 9650.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": "2026-11-09",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_49592103",
+   "first_seen": "2026-11-07",
+   "prices": [
+    [
+     "2026-12-25",
+     850000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom na sprzedaż, 198 m², 5 pokoi Wyszków Leszczydół-Nowiny",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/49592103",
+   "cena_pln": 850000.0,
+   "powierzchnia_m2": 198.0,
+   "cena_za_m2": 4293.0,
+   "dzialka_m2": 457.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-07",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_49559467",
+   "first_seen": "2026-11-05",
+   "prices": [
+    [
+     "2026-12-25",
+     850000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Bliźniak powiat wyszkowski Kameralne Osiedle",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/49559467",
+   "cena_pln": 850000.0,
+   "powierzchnia_m2": 198.0,
+   "cena_za_m2": 4293.0,
+   "dzialka_m2": 457.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68594325",
+   "first_seen": "2026-11-03",
+   "prices": [
+    [
+     "2026-12-25",
+     1300000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Wyjątkowy dom w otoczeniu natury | Działka 2300 m²",
+   "miejscowosc": "Wólka Sulejowska",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/wyjatkowy-dom-w-otoczeniu-natury-dzialka-2300-m-ID4DOv5",
+   "cena_pln": 1300000.0,
+   "powierzchnia_m2": 140.0,
+   "cena_za_m2": 9285.71,
+   "dzialka_m2": 2300.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_49511713",
+   "first_seen": "2026-11-02",
+   "prices": [
+    [
+     "2026-12-25",
+     800000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Mały domek z dużym ogrodem, Wyszków",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/49511713",
+   "cena_pln": 800000.0,
+   "powierzchnia_m2": 87.0,
+   "cena_za_m2": 9195.0,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2026-11-02",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68592637",
+   "first_seen": "2026-11-02",
+   "prices": [
+    [
+     "2026-12-25",
+     750000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Turzyn na skarpie | funkcjonalny dom |",
+   "miejscowosc": "Turzyn",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/turzyn-na-skarpie-funkcjonalny-dom-ID4DO4R",
+   "cena_pln": 750000.0,
+   "powierzchnia_m2": 100.0,
+   "cena_za_m2": 7500.0,
+   "dzialka_m2": 1800.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-02",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1109196733",
+   "first_seen": "2026-11-01",
+   "prices": [
+    [
+     "2026-12-25",
+     689000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "REZERWACJA Całoroczny drewniany dom w Kamieńczyku",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/rezerwacja-caloroczny-drewniany-dom-w-kamienczyku-CID3-ID1d44JT.html",
+   "cena_pln": 689000.0,
+   "powierzchnia_m2": 63.0,
+   "cena_za_m2": 10937.0,
+   "dzialka_m2": 1062.0,
+   "pokoje": null,
+   "data_dodania": "2026-11-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_49503607",
+   "first_seen": "2026-11-01",
+   "prices": [
+    [
+     "2026-12-25",
+     799000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Nowy, parterowy dom z garażem - 10 minut od Wyszkowa",
+   "miejscowosc": "Białebłoto-Kobyla",
+   "gmina": "Brańszczyk",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-branszczyk/ob/49503607",
+   "cena_pln": 799000.0,
+   "powierzchnia_m2": 89.0,
+   "cena_za_m2": 8978.0,
+   "dzialka_m2": 1000.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-11-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68584821",
+   "first_seen": "2026-10-31",
+   "prices": [
+    [
+     "2026-12-25",
+     585000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom drewniany 129,40 m² | Działka ok. 1300 m² | Łosiewice",
+   "miejscowosc": "Łosiewice",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-drewniany-129-40-m-dzialka-ok-1300-m-losiewice-ID4DM2N",
+   "cena_pln": 585000.0,
+   "powierzchnia_m2": 129.0,
+   "cena_za_m2": 4534.88,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-31",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68559129",
+   "first_seen": "2026-10-23",
+   "prices": [
+    [
+     "2026-12-25",
+     620000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Klimatyczne siedlisko, 2 działki, mozliwość budowy drugiego domu",
+   "miejscowosc": "Knurowiec",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/klimatyczne-siedlisko-2-dzialki-mozliwosc-budowy-drugiego-domu-ID4DFmp",
+   "cena_pln": 620000.0,
+   "powierzchnia_m2": 64.0,
+   "cena_za_m2": 9687.5,
+   "dzialka_m2": 2625.0,
+   "pokoje": 2.0,
+   "data_dodania": "2026-10-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68547508",
+   "first_seen": "2026-10-20",
+   "prices": [
+    [
+     "2026-12-25",
+     1790000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom w sercu Puszczy Białej, Popowo-Letnisko",
+   "miejscowosc": "Popowo-Letnisko",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dom-w-sercu-puszczy-bialej-popowo-letnisko-ID4DCkY",
+   "cena_pln": 1790000.0,
+   "powierzchnia_m2": 96.73,
+   "cena_za_m2": 18505.12,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-20",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1105431224",
+   "first_seen": "2026-10-16",
+   "prices": [
+    [
+     "2026-12-25",
+     919000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom wolnostojący lub gotowy funkcjonujący biznes",
+   "miejscowosc": "Lucynów",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-wolnostojacy-lub-gotowy-funkcjonujacy-biznes-CID3-ID1cOh9S.html",
+   "cena_pln": 919000.0,
+   "powierzchnia_m2": 160.0,
+   "cena_za_m2": 5744.0,
+   "dzialka_m2": 517.0,
+   "pokoje": null,
+   "data_dodania": "2026-10-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68536207",
+   "first_seen": "2026-10-16",
+   "prices": [
+    [
+     "2026-12-25",
+     450000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom Z Bala I Poddaszem DO Adaptacji | Stodoła",
+   "miejscowosc": "Poręba Średnia",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-bala-i-poddaszem-do-adaptacji-stodola-ID4DzoH",
+   "cena_pln": 450000.0,
+   "powierzchnia_m2": 97.0,
+   "cena_za_m2": 4639.18,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68530582",
+   "first_seen": "2026-10-15",
+   "prices": [
+    [
+     "2026-12-25",
+     899000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Wykończony | Duży dom z garażem w bryle budynku",
+   "miejscowosc": "Barchów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/wykonczony-duzy-dom-z-garazem-w-bryle-budynku-ID4DxWY",
+   "cena_pln": 899000.0,
+   "powierzchnia_m2": 201.0,
+   "cena_za_m2": 4472.64,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-10-15",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68513190",
+   "first_seen": "2026-10-10",
+   "prices": [
+    [
+     "2026-12-25",
+     550000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Drewniany dom z kominkiem, tarasem i balią",
+   "miejscowosc": "Nowy Lubiel",
+   "gmina": "Rząśnik",
+   "url": "https://www.otodom.pl/pl/oferta/drewniany-dom-z-kominkiem-tarasem-i-balia-ID4Dtps",
+   "cena_pln": 550000.0,
+   "powierzchnia_m2": 62.04,
+   "cena_za_m2": 8865.25,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68511752",
+   "first_seen": "2026-10-09",
+   "prices": [
+    [
+     "2026-12-25",
+     899000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy dom z garażem | 140 m² | 880 m²",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-z-garazem-140-m-880-m-ID4Dt2g",
+   "cena_pln": 899000.0,
+   "powierzchnia_m2": 140.0,
+   "cena_za_m2": 6421.43,
+   "dzialka_m2": 880.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-09",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68511748",
+   "first_seen": "2026-10-09",
+   "prices": [
+    [
+     "2026-12-25",
+     490000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 135 m² w otoczeniu pól i lasów | 1000 m²",
+   "miejscowosc": "Somianka",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dom-135-m-w-otoczeniu-pol-i-lasow-1000-m-ID4Dt2c",
+   "cena_pln": 490000.0,
+   "powierzchnia_m2": 135.0,
+   "cena_za_m2": 3629.63,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-09",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68499025",
+   "first_seen": "2026-10-06",
+   "prices": [
+    [
+     "2026-12-25",
+     699000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Kamieńczyk | Dom z kominkiem, tarasem i ogrodem",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/kamienczyk-dom-z-kominkiem-tarasem-i-ogrodem-ID4DpIZ",
+   "cena_pln": 699000.0,
+   "powierzchnia_m2": 214.4,
+   "cena_za_m2": 3260.26,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-06",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68496029",
+   "first_seen": "2026-10-06",
+   "prices": [
+    [
+     "2026-12-25",
+     999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom wolnostojący 2 km od PKP Szewnica",
+   "miejscowosc": "Sitne",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-2-km-od-pkp-szewnica-ID4DoVF",
+   "cena_pln": 999000.0,
+   "powierzchnia_m2": 142.9,
+   "cena_za_m2": 6990.9,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-06",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68485724",
+   "first_seen": "2026-10-02",
+   "prices": [
+    [
+     "2026-12-25",
+     1080000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Piękne parterowe domy PREMIUM! Super dojazd do Warszawy. Cisza i las.",
+   "miejscowosc": "Głuchy",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/piekne-parterowe-domy-premium-super-dojazd-do-warszawy-cisza-i-las-ID4Dmgs",
+   "cena_pln": 1080000.0,
+   "powierzchnia_m2": 165.71,
+   "cena_za_m2": 6517.41,
+   "dzialka_m2": 1010.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-10-02",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1101469466",
+   "first_seen": "2026-09-29",
+   "prices": [
+    [
+     "2026-12-25",
+     1700000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Sprzedam Piękny Nowoczesny Dom Parterowy z poddaszem użytkowym MIRIAM V  Duża działka, Super Lokalizacja, Dom budowany dla siebie",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.olx.pl/d/oferta/sprzedam-piekny-nowoczesny-dom-parterowy-z-poddaszem-uzytkowym-miriam-v-duza-dzialka-super-lokalizacja-dom-budowany-dla-siebie-CID3-ID1cxEvy.html",
+   "cena_pln": 1700000.0,
+   "powierzchnia_m2": 300.0,
+   "cena_za_m2": 5667.0,
+   "dzialka_m2": 1150.0,
+   "pokoje": null,
+   "data_dodania": "2026-09-29",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68470805",
+   "first_seen": "2026-09-29",
+   "prices": [
+    [
+     "2026-12-25",
+     3750000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowoczesny dom z całorocznym basenem, domkiem dla gości i siłownią.",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-z-calorocznym-basenem-domkiem-dla-gosci-i-silownia-ID4DinP",
+   "cena_pln": 3750000.0,
+   "powierzchnia_m2": 186.56,
+   "cena_za_m2": 20100.77,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-09-29",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68468250",
+   "first_seen": "2026-09-28",
+   "prices": [
+    [
+     "2026-12-25",
+     950000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Młynarze 2 Domy Działka 2760",
+   "miejscowosc": "Młynarze",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/mlynarze-2-domy-dzialka-2760-ID4DhIC",
+   "cena_pln": 950000.0,
+   "powierzchnia_m2": 123.35,
+   "cena_za_m2": 7701.66,
+   "dzialka_m2": 2750.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-09-28",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68466424",
+   "first_seen": "2026-09-28",
+   "prices": [
+    [
+     "2026-12-25",
+     459000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom na dużej działce blisko rzeki i stacji Pkp",
+   "miejscowosc": "Barchów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-na-duzej-dzialce-blisko-rzeki-i-stacji-pkp-ID4Dhfa",
+   "cena_pln": 459000.0,
+   "powierzchnia_m2": 130.0,
+   "cena_za_m2": 3530.77,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-09-28",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68455316",
+   "first_seen": "2026-09-24",
+   "prices": [
+    [
+     "2026-12-25",
+     555000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Uroczy, letni domek na wsi",
+   "miejscowosc": "Podgać",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/uroczy-letni-domek-na-wsi-ID4Dem0",
+   "cena_pln": 555000.0,
+   "powierzchnia_m2": 72.0,
+   "cena_za_m2": 7708.33,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2026-09-24",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68455075",
+   "first_seen": "2026-09-24",
+   "prices": [
+    [
+     "2026-12-25",
+     2350000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 350 m² | 6 sypialni | Wyszków - Rybienko Leśne",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-350-m-6-sypialni-wyszkow-rybienko-lesne-ID4Dei7",
+   "cena_pln": 2350000.0,
+   "powierzchnia_m2": 350.0,
+   "cena_za_m2": 6714.29,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-09-24",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1100046801",
+   "first_seen": "2026-09-22",
+   "prices": [
+    [
+     "2026-12-25",
+     830000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom jednorodzinny",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-jednorodzinny-CID3-ID1crGql.html",
+   "cena_pln": 830000.0,
+   "powierzchnia_m2": 175.0,
+   "cena_za_m2": 4743.0,
+   "dzialka_m2": 1250.0,
+   "pokoje": null,
+   "data_dodania": "2026-09-22",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68438529",
+   "first_seen": "2026-09-19",
+   "prices": [
+    [
+     "2026-12-25",
+     8900000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Urokliwy dom z działką 32 m² w dobrej cenie",
+   "miejscowosc": "Fidest",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/urokliwy-dom-z-dzialka-32-m-w-dobrej-cenie-ID4D9Zf",
+   "cena_pln": 8900000.0,
+   "powierzchnia_m2": 32.0,
+   "cena_za_m2": 278125.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": "2026-09-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68432236",
+   "first_seen": "2026-09-17",
+   "prices": [
+    [
+     "2026-12-25",
+     999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "WYJĄTKOWY DOM POD WARSZAWĄ! 220m²/NIEZALEŻNE MIESZKANIE/4 GARAŻE!",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/wyjatkowy-dom-pod-warszawa-220m-niezalezne-mieszkanie-4-garaze-ID4D8lK",
+   "cena_pln": 999000.0,
+   "powierzchnia_m2": 220.0,
+   "cena_za_m2": 4540.91,
+   "dzialka_m2": 1000.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-09-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1098614737",
+   "first_seen": "2026-09-16",
+   "prices": [
+    [
+     "2026-12-25",
+     990000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom w centrum Wyszkowa",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-w-centrum-wyszkowa-CID3-ID1clFSx.html",
+   "cena_pln": 990000.0,
+   "powierzchnia_m2": 200.0,
+   "cena_za_m2": 4950.0,
+   "dzialka_m2": 330.0,
+   "pokoje": null,
+   "data_dodania": "2026-09-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68425544",
+   "first_seen": "2026-09-16",
+   "prices": [
+    [
+     "2026-12-25",
+     1380000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Przestronny dom wolnostojący w Łochowie | 305 m² |",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/przestronny-dom-wolnostojacy-w-lochowie-305-m-ID4D6BO",
+   "cena_pln": 1380000.0,
+   "powierzchnia_m2": 305.0,
+   "cena_za_m2": 4524.59,
+   "dzialka_m2": 462.0,
+   "pokoje": 7.0,
+   "data_dodania": "2026-09-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68425217",
+   "first_seen": "2026-09-16",
+   "prices": [
+    [
+     "2026-12-25",
+     2790000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Wyjątkowy,całoroczny dom w otoczeniu lasu",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/wyjatkowy-caloroczny-dom-w-otoczeniu-lasu-ID4D6vx",
+   "cena_pln": 2790000.0,
+   "powierzchnia_m2": 188.0,
+   "cena_za_m2": 14840.43,
+   "dzialka_m2": 1400.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-09-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68403057",
+   "first_seen": "2026-09-10",
+   "prices": [
+    [
+     "2026-12-25",
+     500000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z bala w otulinie lasu Łochów-Laski",
+   "miejscowosc": "Laski",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-bala-w-otulinie-lasu-lochow-laski-ID4D0L7",
+   "cena_pln": 500000.0,
+   "powierzchnia_m2": 70.0,
+   "cena_za_m2": 7142.86,
+   "dzialka_m2": 868.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-09-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68402683",
+   "first_seen": "2026-09-10",
+   "prices": [
+    [
+     "2026-12-25",
+     2599000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Rezydencja 288 m² | 4 850 m² działki | blisko S8",
+   "miejscowosc": "Brańszczyk",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/rezydencja-288-m-4-850-m-dzialki-blisko-s8-ID4D0F5",
+   "cena_pln": 2599000.0,
+   "powierzchnia_m2": 350.0,
+   "cena_za_m2": 7425.71,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-09-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1096337772",
+   "first_seen": "2026-09-05",
+   "prices": [
+    [
+     "2026-12-25",
+     890000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "DOM WOLNOSTOJĄCY | WYSZKÓW | 150 m² | 5 Pokoi | 3 Garaże | DZIAŁKA 700 m²",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-wolnostojacy-wyszkow-150-m-5-pokoi-3-garaze-dzialka-700-m-CID3-ID1cc7xi.html",
+   "cena_pln": 890000.0,
+   "powierzchnia_m2": 150.0,
+   "cena_za_m2": 5933.0,
+   "dzialka_m2": 700.0,
+   "pokoje": null,
+   "data_dodania": "2026-09-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68386861",
+   "first_seen": "2026-09-05",
+   "prices": [
+    [
+     "2026-12-25",
+     1149000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Sprzedam Bezpośrednio - Dom Łochów - ul. Polna",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/sprzedam-bezposrednio-dom-lochow-ul-polna-ID4CVxT",
+   "cena_pln": 1149000.0,
+   "powierzchnia_m2": 250.0,
+   "cena_za_m2": 4596.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-09-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68380105",
+   "first_seen": "2026-09-03",
+   "prices": [
+    [
+     "2026-12-25",
+     190000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Działka Rod 500 m² z domkiem 36 m² | Kamieńczyk",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dzialka-rod-500-m-z-domkiem-36-m-kamienczyk-ID4CUMW",
+   "cena_pln": 190000.0,
+   "powierzchnia_m2": 36.0,
+   "cena_za_m2": 5277.78,
+   "dzialka_m2": 500.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-09-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68371299",
+   "first_seen": "2026-09-01",
+   "prices": [
+    [
+     "2026-12-25",
+     985000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z garażem na malowniczej skarpie Udrzyn",
+   "miejscowosc": "Udrzyn",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-garazem-na-malowniczej-skarpie-udrzyn-ID4CSuT",
+   "cena_pln": 985000.0,
+   "powierzchnia_m2": 71.75,
+   "cena_za_m2": 13728.22,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2026-09-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68368143",
+   "first_seen": "2026-08-31",
+   "prices": [
+    [
+     "2026-12-25",
+     910000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "NOWY DOM PARTEROWY 143 m²|DZIAŁKA 1088 m²",
+   "miejscowosc": "Nowy Jadów",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-parterowy-143-mdzialka-1088-m-ID4CRFZ",
+   "cena_pln": 910000.0,
+   "powierzchnia_m2": 142.76,
+   "cena_za_m2": 6374.33,
+   "dzialka_m2": 1088.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-08-31",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68361398",
+   "first_seen": "2026-08-29",
+   "prices": [
+    [
+     "2026-12-25",
+     499900.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Jednorodzinny murowany dom w mieście Łochów",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/jednorodzinny-murowany-dom-w-miescie-lochow-ID4CPWc",
+   "cena_pln": 499900.0,
+   "powierzchnia_m2": 110.0,
+   "cena_za_m2": 4544.55,
+   "dzialka_m2": 1222.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-08-29",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68353146",
+   "first_seen": "2026-08-26",
+   "prices": [
+    [
+     "2026-12-25",
+     555000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z bala w otulinie Nadbużańskiego Parku Krajobrazowego",
+   "miejscowosc": "Gwizdały",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-bala-w-otulinie-nadbuzanskiego-parku-krajobrazowego-ID4CNM6",
+   "cena_pln": 555000.0,
+   "powierzchnia_m2": 60.02,
+   "cena_za_m2": 9246.92,
+   "dzialka_m2": 880.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-08-26",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1093712626",
+   "first_seen": "2026-08-25",
+   "prices": [
+    [
+     "2026-12-25",
+     480000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom w zabudowie szeregowej z ogrodem",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.olx.pl/d/oferta/dom-w-zabudowie-szeregowej-z-ogrodem-CID3-ID1c16Ce.html",
+   "cena_pln": 480000.0,
+   "powierzchnia_m2": 60.91,
+   "cena_za_m2": 7880.0,
+   "dzialka_m2": 109.0,
+   "pokoje": null,
+   "data_dodania": "2026-08-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68349652",
+   "first_seen": "2026-08-25",
+   "prices": [
+    [
+     "2026-12-25",
+     1099000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 160 m² | działka 2500 m² | blisko Wyszkowa",
+   "miejscowosc": "Trzcianka",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/dom-160-m-dzialka-2500-m-blisko-wyszkowa-ID4CMRK",
+   "cena_pln": 1099000.0,
+   "powierzchnia_m2": 160.0,
+   "cena_za_m2": 6868.75,
+   "dzialka_m2": 2500.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-08-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68345930",
+   "first_seen": "2026-08-24",
+   "prices": [
+    [
+     "2026-12-25",
+     2190000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Przestronny dom 315 m² Zabrodzie 35 km od Warszawy",
+   "miejscowosc": "Zabrodzie",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/przestronny-dom-315-m-zabrodzie-35-km-od-warszawy-ID4CLTI",
+   "cena_pln": 2190000.0,
+   "powierzchnia_m2": 315.0,
+   "cena_za_m2": 6952.38,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-08-24",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68340808",
+   "first_seen": "2026-08-23",
+   "prices": [
+    [
+     "2026-12-25",
+     365000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "W pobliżu Liwca",
+   "miejscowosc": "Jadów",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/w-poblizu-liwca-ID4CKz6",
+   "cena_pln": 365000.0,
+   "powierzchnia_m2": 64.0,
+   "cena_za_m2": 5703.13,
+   "dzialka_m2": 800.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-08-23",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68334411",
+   "first_seen": "2026-08-20",
+   "prices": [
+    [
+     "2026-12-25",
+     585000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dwa domy na działce 1291 m² | Leszczydół Nowiny",
+   "miejscowosc": "Leszczydół-Nowiny",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dwa-domy-na-dzialce-1291-m-leszczydol-nowiny-ID4CITW",
+   "cena_pln": 585000.0,
+   "powierzchnia_m2": 175.39,
+   "cena_za_m2": 3335.42,
+   "dzialka_m2": 1291.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-08-20",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68321854",
+   "first_seen": "2026-08-17",
+   "prices": [
+    [
+     "2026-12-25",
+     275000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z bala na działce 1800 m2 | Kamieńczyk centrum",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-bala-na-dzialce-1800-m2-kamienczyk-centrum-ID4CFDo",
+   "cena_pln": 275000.0,
+   "powierzchnia_m2": 39.0,
+   "cena_za_m2": 7051.28,
+   "dzialka_m2": 1800.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-08-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_48582525",
+   "first_seen": "2026-08-11",
+   "prices": [
+    [
+     "2026-12-25",
+     1150000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Piękny dom z bala - Okolice Narwii",
+   "miejscowosc": "Wólka Lubielska",
+   "gmina": "Rząśnik",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-rzasnik/ob/48582525",
+   "cena_pln": 1150000.0,
+   "powierzchnia_m2": 166.0,
+   "cena_za_m2": 6928.0,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-08-11",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_48510365",
+   "first_seen": "2026-08-05",
+   "prices": [
+    [
+     "2026-12-25",
+     1280000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Sprzedam funkcjonalny dom nad Narwią!",
+   "miejscowosc": "Wólka-Wojciechówek",
+   "gmina": "Rząśnik",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-rzasnik-wrzosowa/ob/48510365",
+   "cena_pln": 1280000.0,
+   "powierzchnia_m2": 195.0,
+   "cena_za_m2": 6564.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-08-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68285949",
+   "first_seen": "2026-08-05",
+   "prices": [
+    [
+     "2026-12-25",
+     780000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Rezerwacja",
+   "miejscowosc": "Zabrodzie",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/rezerwacja-ID4Cvih",
+   "cena_pln": 780000.0,
+   "powierzchnia_m2": 107.0,
+   "cena_za_m2": 7289.72,
+   "dzialka_m2": 1000.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-08-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68284905",
+   "first_seen": "2026-08-05",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom wolnostojący \"DOM W ŻYWOKOSTACH\" z dużą działką blisko lasu,rzeki.",
+   "miejscowosc": "Gulczewo",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-dom-w-zywokostach-z-duza-dzialka-blisko-lasu-rzeki-ID4Cv1r",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 89.64,
+   "cena_za_m2": 7251.23,
+   "dzialka_m2": 1095.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-08-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68278090",
+   "first_seen": "2026-08-03",
+   "prices": [
+    [
+     "2026-12-25",
+     890000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Duży przestronny dom z garażem",
+   "miejscowosc": "Lucynów",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/duzy-przestronny-dom-z-garazem-ID4Cufv",
+   "cena_pln": 890000.0,
+   "powierzchnia_m2": 265.0,
+   "cena_za_m2": 3358.49,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-08-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68277891",
+   "first_seen": "2026-08-03",
+   "prices": [
+    [
+     "2026-12-25",
+     1340000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Klimatyczny, duży dom Kamieńczyk",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/klimatyczny-duzy-dom-kamienczyk-ID4Cucj",
+   "cena_pln": 1340000.0,
+   "powierzchnia_m2": 200.0,
+   "cena_za_m2": 6700.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-08-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68274368",
+   "first_seen": "2026-08-03",
+   "prices": [
+    [
+     "2026-12-25",
+     530000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Okazja!! Siedlisko w gm. Zabrodzie",
+   "miejscowosc": "Zabrodzie",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/okazja-siedlisko-w-gm-zabrodzie-ID4Cthu",
+   "cena_pln": 530000.0,
+   "powierzchnia_m2": 123.0,
+   "cena_za_m2": 4308.94,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-08-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68262263",
+   "first_seen": "2026-07-29",
+   "prices": [
+    [
+     "2026-12-25",
+     1290000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom, 290,30 m², Wyszków",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-290-30-m-wyszkow-ID4Cq8f",
+   "cena_pln": 1290000.0,
+   "powierzchnia_m2": 290.3,
+   "cena_za_m2": 4443.68,
+   "dzialka_m2": null,
+   "pokoje": 9.0,
+   "data_dodania": "2026-07-29",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68247330",
+   "first_seen": "2026-07-24",
+   "prices": [
+    [
+     "2026-12-25",
+     3900000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Luksusowa willa | 7 apartamentów | Prywatna plaża",
+   "miejscowosc": "Porządzie",
+   "gmina": "Rząśnik",
+   "url": "https://www.otodom.pl/pl/oferta/luksusowa-willa-7-apartamentow-prywatna-plaza-ID4Cmfo",
+   "cena_pln": 3900000.0,
+   "powierzchnia_m2": 272.0,
+   "cena_za_m2": 14338.24,
+   "dzialka_m2": null,
+   "pokoje": 8.0,
+   "data_dodania": "2026-07-24",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68236797",
+   "first_seen": "2026-07-21",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowoczesny dom w zasięgu Twojej ręki !!!",
+   "miejscowosc": "Zabrodzie",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-w-zasiegu-twojej-reki-ID4Cjww",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 110.0,
+   "cena_za_m2": 5909.09,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-07-21",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68219419",
+   "first_seen": "2026-07-16",
+   "prices": [
+    [
+     "2026-12-25",
+     747000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "INWESTYCYJNIE WYSZKÓW CENTRUM OGROMNY POTENCJAŁ !!!",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/inwestycyjnie-wyszkow-centrum-ogromny-potencjal-ID4CeZd",
+   "cena_pln": 747000.0,
+   "powierzchnia_m2": 200.0,
+   "cena_za_m2": 3735.0,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-07-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68204642",
+   "first_seen": "2026-07-13",
+   "prices": [
+    [
+     "2026-12-25",
+     1950000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom otoczony lasem, nad rzeką Bug",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-otoczony-lasem-nad-rzeka-bug-ID4Cb8S",
+   "cena_pln": 1950000.0,
+   "powierzchnia_m2": 250.0,
+   "cena_za_m2": 7800.0,
+   "dzialka_m2": 953.0,
+   "pokoje": 7.0,
+   "data_dodania": "2026-07-13",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68145688",
+   "first_seen": "2026-06-25",
+   "prices": [
+    [
+     "2026-12-25",
+     940000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Przestronny dom piętrowy dom z poddaszem użytkowym",
+   "miejscowosc": "Nowy Lubiel",
+   "gmina": "Rząśnik",
+   "url": "https://www.otodom.pl/pl/oferta/przestronny-dom-pietrowy-dom-z-poddaszem-uzytkowym-ID4BWO0",
+   "cena_pln": 940000.0,
+   "powierzchnia_m2": 265.0,
+   "cena_za_m2": 3547.17,
+   "dzialka_m2": 1440.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-06-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68142987",
+   "first_seen": "2026-06-25",
+   "prices": [],
+   "zrodlo": "Otodom",
+   "tytul": "Osiedle Royal Park Łochów",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/osiedle-royal-park-lochow-ID4BW6r",
+   "cena_pln": null,
+   "powierzchnia_m2": null,
+   "cena_za_m2": null,
+   "dzialka_m2": null,
+   "pokoje": null,
+   "data_dodania": "2026-06-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68120362",
+   "first_seen": "2026-06-18",
+   "prices": [
+    [
+     "2026-12-25",
+     399000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "✨Dom blisko Narwi ✨ na działce 2464 m2✨",
+   "miejscowosc": "Wólka-Wojciechówek",
+   "gmina": "Rząśnik",
+   "url": "https://www.otodom.pl/pl/oferta/sparklesdom-blisko-narwi-sparkles-na-dzialce-2464-m2sparkles-ID4BPdv",
+   "cena_pln": 399000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 4987.5,
+   "dzialka_m2": 2464.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-06-18",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68114453",
+   "first_seen": "2026-06-16",
+   "prices": [
+    [
+     "2026-12-25",
+     635000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowoczesny dom parterowy | Dobra lokalizacja",
+   "miejscowosc": "Tumanek",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowoczesny-dom-parterowy-dobra-lokalizacja-ID4BNGd",
+   "cena_pln": 635000.0,
+   "powierzchnia_m2": 94.23,
+   "cena_za_m2": 6738.83,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-06-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "olx_1078510684",
+   "first_seen": "2026-06-08",
+   "prices": [
+    [
+     "2026-12-25",
+     779600.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Dom szeregowy z garażem i ogrodem | Wyszków, Na Skarpie | 155,92 m²",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/dom-szeregowy-z-garazem-i-ogrodem-wyszkow-na-skarpie-155-92-m-CID3-ID1aZjTC.html",
+   "cena_pln": 779600.0,
+   "powierzchnia_m2": 155.92,
+   "cena_za_m2": 5000.0,
+   "dzialka_m2": 254.0,
+   "pokoje": null,
+   "data_dodania": "2026-06-08",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_47658915",
+   "first_seen": "2026-06-03",
+   "prices": [
+    [
+     "2026-12-25",
+     1150000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom z lokalem usługowym Al Łochowska",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://gratka.pl/nieruchomosci/dom-wegrowski-lochow-aleja-lochowska/ob/47658915",
+   "cena_pln": 1150000.0,
+   "powierzchnia_m2": 200.0,
+   "cena_za_m2": 5750.0,
+   "dzialka_m2": 500.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-06-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68075550",
+   "first_seen": "2026-06-03",
+   "prices": [
+    [
+     "2026-12-25",
+     399000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom w stylu Boho na Rafie w Kamieńczyku |",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-w-stylu-boho-na-rafie-w-kamienczyku-ID4BDyK",
+   "cena_pln": 399000.0,
+   "powierzchnia_m2": 64.0,
+   "cena_za_m2": 6234.38,
+   "dzialka_m2": 828.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-06-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68065498",
+   "first_seen": "2026-06-01",
+   "prices": [
+    [
+     "2026-12-25",
+     699000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom ok. 180 m² | garaż | Wyszków ul. Miła",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-ok-180-m-garaz-wyszkow-ul-mila-ID4BAVC",
+   "cena_pln": 699000.0,
+   "powierzchnia_m2": 180.0,
+   "cena_za_m2": 3883.33,
+   "dzialka_m2": 180.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-06-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68057919",
+   "first_seen": "2026-05-29",
+   "prices": [
+    [
+     "2026-12-25",
+     695000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z lat 40/50 | centrum Kamieńczyka | pow.2600m2",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-lat-40-50-centrum-kamienczyka-pow-2600m2-ID4ByYn",
+   "cena_pln": 695000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 8687.5,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-05-29",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68043836",
+   "first_seen": "2026-05-25",
+   "prices": [
+    [
+     "2026-12-25",
+     249000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom na sprzedaż, Udrzyn",
+   "miejscowosc": "Udrzyn",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/dom-na-sprzedaz-udrzyn-ID4Bwje",
+   "cena_pln": 249000.0,
+   "powierzchnia_m2": 30.0,
+   "cena_za_m2": 8300.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": "2026-05-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "68024732",
+   "first_seen": "2026-05-19",
+   "prices": [
+    [
+     "2026-12-25",
+     615000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Do zamieszkania lub inwestycja",
+   "miejscowosc": "Słopsk",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/do-zamieszkania-lub-inwestycja-ID4Bql6",
+   "cena_pln": 615000.0,
+   "powierzchnia_m2": 50.0,
+   "cena_za_m2": 12300.0,
+   "dzialka_m2": 1000.0,
+   "pokoje": 3.0,
+   "data_dodania": "2026-05-19",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67999541",
+   "first_seen": "2026-05-13",
+   "prices": [
+    [
+     "2026-12-25",
+     1164760.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "DOM PRZY POLNEJ w Łochowie",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-przy-polnej-w-lochowie-ID4BjMN",
+   "cena_pln": 1164760.0,
+   "powierzchnia_m2": 157.4,
+   "cena_za_m2": 7400.0,
+   "dzialka_m2": 420.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-05-13",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67998531",
+   "first_seen": "2026-05-12",
+   "prices": [
+    [
+     "2026-12-25",
+     400000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Siedlisko z dwoma domami i budynkami gosp.",
+   "miejscowosc": "Ostrówek",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/siedlisko-z-dwoma-domami-i-budynkami-gosp-ID4Bjvw",
+   "cena_pln": 400000.0,
+   "powierzchnia_m2": 143.0,
+   "cena_za_m2": 2797.2,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-05-12",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_47318737",
+   "first_seen": "2026-05-11",
+   "prices": [
+    [
+     "2026-12-25",
+     12600000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom pod pensjonat/SPA na dużej działce",
+   "miejscowosc": "Starowola",
+   "gmina": "Jadów",
+   "url": "https://gratka.pl/nieruchomosci/dom-wolominski-jadow/ob/47318737",
+   "cena_pln": 12600000.0,
+   "powierzchnia_m2": 800.0,
+   "cena_za_m2": 15750.0,
+   "dzialka_m2": 8300.0,
+   "pokoje": null,
+   "data_dodania": "2026-05-11",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67947772",
+   "first_seen": "2026-04-27",
+   "prices": [
+    [
+     "2026-12-25",
+     650000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom wolnostojący z dwoma garażami i piwnicą",
+   "miejscowosc": "Młynarze",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-z-dwoma-garazami-i-piwnica-ID4B6jO",
+   "cena_pln": 650000.0,
+   "powierzchnia_m2": 75.0,
+   "cena_za_m2": 8666.67,
+   "dzialka_m2": 2600.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-04-27",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67943814",
+   "first_seen": "2026-04-25",
+   "prices": [
+    [
+     "2026-12-25",
+     755000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom parterowy z poddaszem użytkowym 250m2 . Łochów.",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-parterowy-z-poddaszem-uzytkowym-250m2-lochow-ID4B5hY",
+   "cena_pln": 755000.0,
+   "powierzchnia_m2": 142.66,
+   "cena_za_m2": 5292.3,
+   "dzialka_m2": 1000.0,
+   "pokoje": null,
+   "data_dodania": "2026-04-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67905689",
+   "first_seen": "2026-04-14",
+   "prices": [
+    [
+     "2026-12-25",
+     549000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Osiedle nowoczesnych domów jednorodzinnych w zielonej okolicy",
+   "miejscowosc": "Gulczewo",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/osiedle-nowoczesnych-domow-jednorodzinnych-w-zielonej-okolicy-ID4AWn3",
+   "cena_pln": 549000.0,
+   "powierzchnia_m2": 106.89,
+   "cena_za_m2": 5136.12,
+   "dzialka_m2": 1200.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-04-14",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67905588",
+   "first_seen": "2026-04-14",
+   "prices": [
+    [
+     "2026-12-25",
+     899000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom wolnostojący z garażem w spokojnej wsi",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-wolnostojacy-z-garazem-w-spokojnej-wsi-ID4AWlq",
+   "cena_pln": 899000.0,
+   "powierzchnia_m2": 155.1,
+   "cena_za_m2": 5796.26,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": "2026-04-14",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_47110695",
+   "first_seen": "2026-04-13",
+   "prices": [
+    [
+     "2026-12-25",
+     450000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom na sprzedaż, Jasieniec, 66.90 m2",
+   "miejscowosc": "Somianka",
+   "gmina": "Somianka",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-somianka-jasieniec/ob/47110695",
+   "cena_pln": 450000.0,
+   "powierzchnia_m2": 66.0,
+   "cena_za_m2": 6818.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-04-13",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67877407",
+   "first_seen": "2026-04-05",
+   "prices": [
+    [
+     "2026-12-25",
+     600000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom jednorodzinny na nowo powstałym osiedlu zamkniętym",
+   "miejscowosc": "Leszczydół-Pustki",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-jednorodzinny-na-nowo-powstalym-osiedlu-zamknietym-ID4AO0T",
+   "cena_pln": 600000.0,
+   "powierzchnia_m2": 140.0,
+   "cena_za_m2": 4285.71,
+   "dzialka_m2": 810.0,
+   "pokoje": 6.0,
+   "data_dodania": "2026-04-05",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67870819",
+   "first_seen": "2026-04-02",
+   "prices": [
+    [
+     "2026-12-25",
+     1090000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom na Osiedlu Bajkowym | Do wprowadzenia",
+   "miejscowosc": "Rybienko Nowe",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-na-osiedlu-bajkowym-do-wprowadzenia-ID4AMiD",
+   "cena_pln": 1090000.0,
+   "powierzchnia_m2": 221.63,
+   "cena_za_m2": 4918.11,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-04-02",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_46419745",
+   "first_seen": "2026-03-27",
+   "prices": [
+    [
+     "2026-12-25",
+     748000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dwa budynki mieszkalne, wiele możliwości",
+   "miejscowosc": "Łochów",
+   "gmina": "Łochów",
+   "url": "https://gratka.pl/nieruchomosci/dom-wegrowski-lochow/ob/46419745",
+   "cena_pln": 748000.0,
+   "powierzchnia_m2": 250.0,
+   "cena_za_m2": 2992.0,
+   "dzialka_m2": null,
+   "pokoje": 7.0,
+   "data_dodania": "2026-03-27",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67831198",
+   "first_seen": "2026-03-21",
+   "prices": [
+    [
+     "2026-12-25",
+     479000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Kamieńczyk nad Bugiem, całoroczny, murowany",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/kamienczyk-nad-bugiem-caloroczny-murowany-ID4ABZA",
+   "cena_pln": 479000.0,
+   "powierzchnia_m2": 184.6,
+   "cena_za_m2": 2594.8,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-03-21",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67817634",
+   "first_seen": "2026-03-17",
+   "prices": [
+    [
+     "2026-12-25",
+     999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dwa domy z ogrodem w Wyszkowie - Starodrzew",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dwa-domy-z-ogrodem-w-wyszkowie-starodrzew-ID4AysO",
+   "cena_pln": 999000.0,
+   "powierzchnia_m2": 219.5,
+   "cena_za_m2": 4551.25,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2026-03-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_46314135",
+   "first_seen": "2026-03-16",
+   "prices": [
+    [
+     "2026-12-25",
+     760000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom nad Liwcem",
+   "miejscowosc": "Świniotop",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/46314135",
+   "cena_pln": 760000.0,
+   "powierzchnia_m2": 158.0,
+   "cena_za_m2": 4810.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2026-03-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67793018",
+   "first_seen": "2026-03-10",
+   "prices": [
+    [
+     "2026-12-25",
+     2495000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom z dużym zapleczem magazynowym i mieszkaniem. Opłaty 3000 zł/rok",
+   "miejscowosc": "Łazy",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-z-duzym-zapleczem-magazynowym-i-mieszkaniem-oplaty-3000-zl-rok-ID4As3M",
+   "cena_pln": 2495000.0,
+   "powierzchnia_m2": 300.0,
+   "cena_za_m2": 8316.67,
+   "dzialka_m2": 1300.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-03-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67733302",
+   "first_seen": "2026-02-20",
+   "prices": [
+    [
+     "2026-12-25",
+     899000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy dom - Wyszków - Leszczydół Nowiny, ul. Klonowa",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-wyszkow-leszczydol-nowiny-ul-klonowa-ID4AcvC",
+   "cena_pln": 899000.0,
+   "powierzchnia_m2": 137.0,
+   "cena_za_m2": 6562.04,
+   "dzialka_m2": 290.0,
+   "pokoje": 5.0,
+   "data_dodania": "2026-02-20",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67718247",
+   "first_seen": "2026-02-16",
+   "prices": [
+    [
+     "2026-12-25",
+     700000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "półbliźniaka, w stanie deweloperskim",
+   "miejscowosc": "Lucynów",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/polblizniaka-w-stanie-deweloperskim-ID4A8BN",
+   "cena_pln": 700000.0,
+   "powierzchnia_m2": 179.0,
+   "cena_za_m2": 3910.61,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2026-02-16",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67525292",
+   "first_seen": "2025-12-10",
+   "prices": [
+    [
+     "2026-12-25",
+     230000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom letniskowy z kominkiem | Zaraz obok Narwi",
+   "miejscowosc": "Nowy Lubiel",
+   "gmina": "Rząśnik",
+   "url": "https://www.otodom.pl/pl/oferta/dom-letniskowy-z-kominkiem-zaraz-obok-narwi-ID4zkpC",
+   "cena_pln": 230000.0,
+   "powierzchnia_m2": 66.56,
+   "cena_za_m2": 3455.53,
+   "dzialka_m2": null,
+   "pokoje": 3.0,
+   "data_dodania": "2025-12-10",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_45297119",
+   "first_seen": "2025-12-06",
+   "prices": [
+    [
+     "2026-12-25",
+     1380000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Zeroenergetyczny dom PV i pompa ciepła przy lesie",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/ob/45297119",
+   "cena_pln": 1380000.0,
+   "powierzchnia_m2": 123.0,
+   "cena_za_m2": 11220.0,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": "2025-12-06",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67514988",
+   "first_seen": "2025-12-06",
+   "prices": [
+    [
+     "2026-12-25",
+     330000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom w lesie dla 2 rodzin/ przyjaciół",
+   "miejscowosc": "Huta Podgórna",
+   "gmina": "Somianka",
+   "url": "https://www.otodom.pl/pl/oferta/dom-w-lesie-dla-2-rodzin-przyjaciol-ID4zhJq",
+   "cena_pln": 330000.0,
+   "powierzchnia_m2": 75.0,
+   "cena_za_m2": 4400.0,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2025-12-06",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67252056",
+   "first_seen": "2025-09-17",
+   "prices": [
+    [
+     "2026-12-25",
+     2999000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Elegancki dworek w powiecie wołomińskim z sauną",
+   "miejscowosc": "Borki",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/elegancki-dworek-w-powiecie-wolominskim-z-sauna-ID4ybkA",
+   "cena_pln": 2999000.0,
+   "powierzchnia_m2": 171.6,
+   "cena_za_m2": 17476.69,
+   "dzialka_m2": null,
+   "pokoje": 9.0,
+   "data_dodania": "2025-09-17",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67202520",
+   "first_seen": "2025-09-04",
+   "prices": [
+    [
+     "2026-12-25",
+     489000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Piękny dom z bala w Jerzyskach",
+   "miejscowosc": "Jerzyska",
+   "gmina": "Łochów",
+   "url": "https://www.otodom.pl/pl/oferta/piekny-dom-z-bala-w-jerzyskach-ID4xYrC",
+   "cena_pln": 489000.0,
+   "powierzchnia_m2": 67.81,
+   "cena_za_m2": 7211.33,
+   "dzialka_m2": 1000.0,
+   "pokoje": 4.0,
+   "data_dodania": "2025-09-04",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67190163",
+   "first_seen": "2025-09-01",
+   "prices": [
+    [
+     "2026-12-25",
+     2290000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Duży, rodzinny dom | Sauna | Kino domowe",
+   "miejscowosc": "Rybienko Nowe",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/duzy-rodzinny-dom-sauna-kino-domowe-ID4xWej",
+   "cena_pln": 2290000.0,
+   "powierzchnia_m2": 327.6,
+   "cena_za_m2": 6990.23,
+   "dzialka_m2": null,
+   "pokoje": 8.0,
+   "data_dodania": "2025-09-01",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "67114027",
+   "first_seen": "2025-08-07",
+   "prices": [
+    [
+     "2026-12-25",
+     990000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Budynek mieszkalno-usługowy z warsztatem",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/budynek-mieszkalno-uslugowy-z-warsztatem-ID4xBqj",
+   "cena_pln": 990000.0,
+   "powierzchnia_m2": 370.0,
+   "cena_za_m2": 2675.68,
+   "dzialka_m2": null,
+   "pokoje": 6.0,
+   "data_dodania": "2025-08-07",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "66951231",
+   "first_seen": "2025-06-18",
+   "prices": [
+    [
+     "2026-12-25",
+     649000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom, zabudowa szeregowa, Wyszków, zadbany.",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-zabudowa-szeregowa-wyszkow-zadbany-ID4vW4z",
+   "cena_pln": 649000.0,
+   "powierzchnia_m2": 128.0,
+   "cena_za_m2": 5070.31,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2025-06-18",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "66910480",
+   "first_seen": "2025-06-06",
+   "prices": [
+    [
+     "2026-12-25",
+     1050000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Okazja! Wygodny dom z pięknym ogrodem k/Wyszkowa",
+   "miejscowosc": "Przyjmy",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/okazja-wygodny-dom-z-pieknym-ogrodem-k-wyszkowa-ID4vKti",
+   "cena_pln": 1050000.0,
+   "powierzchnia_m2": 179.0,
+   "cena_za_m2": 5865.92,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2025-06-06",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "66848298",
+   "first_seen": "2025-05-21",
+   "prices": [
+    [
+     "2026-12-25",
+     699000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Wolnostojący parterowy dom na osiedlu Zaciszna",
+   "miejscowosc": "Zazdrość",
+   "gmina": "Zabrodzie",
+   "url": "https://www.otodom.pl/pl/oferta/wolnostojacy-parterowy-dom-na-osiedlu-zaciszna-ID4vuim",
+   "cena_pln": 699000.0,
+   "powierzchnia_m2": 109.0,
+   "cena_za_m2": 6412.84,
+   "dzialka_m2": null,
+   "pokoje": 4.0,
+   "data_dodania": "2025-05-21",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "66804144",
+   "first_seen": "2025-05-09",
+   "prices": [
+    [
+     "2026-12-25",
+     780000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom, 155,92 m², Wyszków",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/dom-155-92-m-wyszkow-ID4viOc",
+   "cena_pln": 780000.0,
+   "powierzchnia_m2": 155.92,
+   "cena_za_m2": 5002.57,
+   "dzialka_m2": 233.0,
+   "pokoje": 4.0,
+   "data_dodania": "2025-05-09",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "66175616",
+   "first_seen": "2024-11-27",
+   "prices": [
+    [
+     "2026-12-25",
+     885000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Nowy dom wolnostojący do wykończenia",
+   "miejscowosc": "Turzyn",
+   "gmina": "Brańszczyk",
+   "url": "https://www.otodom.pl/pl/oferta/nowy-dom-wolnostojacy-do-wykonczenia-ID4tFiE",
+   "cena_pln": 885000.0,
+   "powierzchnia_m2": 197.13,
+   "cena_za_m2": 4489.42,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2024-11-27",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_36838669",
+   "first_seen": "2024-09-03",
+   "prices": [
+    [
+     "2026-12-25",
+     340000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Działka z domem",
+   "miejscowosc": "Świniotop",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow/oi/36838669",
+   "cena_pln": 340000.0,
+   "powierzchnia_m2": 80.0,
+   "cena_za_m2": 4250.0,
+   "dzialka_m2": null,
+   "pokoje": 5.0,
+   "data_dodania": "2024-09-03",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "65832037",
+   "first_seen": "2024-08-28",
+   "prices": [
+    [
+     "2026-12-25",
+     350000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Dom 57 km od W-wy obok rzeka i las",
+   "miejscowosc": "Nowy Jadów",
+   "gmina": "Jadów",
+   "url": "https://www.otodom.pl/pl/oferta/dom-57-km-od-w-wy-obok-rzeka-i-las-ID4sdW3",
+   "cena_pln": 350000.0,
+   "powierzchnia_m2": 50.0,
+   "cena_za_m2": 7000.0,
+   "dzialka_m2": null,
+   "pokoje": 1.0,
+   "data_dodania": "2024-08-28",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "64378575",
+   "first_seen": "2023-07-02",
+   "prices": [
+    [
+     "2026-12-25",
+     2599000.0
+    ]
+   ],
+   "zrodlo": "Otodom",
+   "tytul": "Rezydencja 288 m² z ogrodem 4850 m² + budynek 100 m² | 2,5 km od S8",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.otodom.pl/pl/oferta/rezydencja-288-m-z-ogrodem-4850-m-budynek-100-m-2-5-km-od-s8-ID4m7O7",
+   "cena_pln": 2599000.0,
+   "powierzchnia_m2": 288.0,
+   "cena_za_m2": 9024.31,
+   "dzialka_m2": 4850.0,
+   "pokoje": 6.0,
+   "data_dodania": "2023-07-02",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "gratka_48996935",
+   "first_seen": "2023-05-12",
+   "prices": [
+    [
+     "2026-12-25",
+     315000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Do sprzedaży domek letniskowy w Kamieńczyku z działką 1168m2",
+   "miejscowosc": "Kamieńczyk",
+   "gmina": "Wyszków",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-wyszkow-dziennikarska/ob/48996935",
+   "cena_pln": 315000.0,
+   "powierzchnia_m2": 84.0,
+   "cena_za_m2": 3750.0,
+   "dzialka_m2": 1168.0,
+   "pokoje": 2.0,
+   "data_dodania": "2023-05-12",
+   "last_seen": "2026-12-25",
+   "active": true
+  }
+ ]
+}

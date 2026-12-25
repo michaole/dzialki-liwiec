@@ -35,7 +35,7 @@ jobs:
         run: |
           mkdir _site
           cp -R site/. _site/
-          cp data/listings.json _site/listings.json
+          cp data/listings.json data/houses.json _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:

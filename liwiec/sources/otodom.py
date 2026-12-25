@@ -9,7 +9,7 @@ from liwiec.http import fetch
 from liwiec.listings import to_dataframe, to_float
 
 NAME = "Otodom"
-BASE_URL = "https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka"
+BASE_URL = "https://www.otodom.pl/pl/wyniki/sprzedaz"
 
 # Gminy on Otodom covering the places in miejscowosci_liwiec.csv
 # (dolny bieg + ujście). Upper-course gminy were dropped with the places list.
@@ -22,8 +22,11 @@ SEARCH_PATHS = [
 SUBTYPES = ["building-plot", "recreational"]
 MAX_PAGES = 5   # 36 listings/page
 
+_ROOMS = {name: n for n, name in enumerate(
+    ["ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVEN", "EIGHT", "NINE", "TEN"], start=1)}
 
-def parse_page(html: str | None) -> tuple[list[dict], int]:
+
+def parse_page(html: str | None, parse_item=None) -> tuple[list[dict], int]:
     """Return (rows, total_pages) from one Otodom results page."""
     if not html:
         return [], 0
@@ -39,7 +42,7 @@ def parse_page(html: str | None) -> tuple[list[dict], int]:
     rows = []
     for item in ads.get("items", []):
         try:
-            rows.append(_parse_item(item))
+            rows.append((parse_item or _parse_item)(item))
         except Exception:
             continue
     return rows, total_pages
@@ -69,24 +72,45 @@ def _parse_item(item: dict) -> dict:
     }
 
 
-def scrape(progress_callback=None) -> pd.DataFrame:
-    rows = []
-    for i, path in enumerate(SEARCH_PATHS):
-        if progress_callback:
-            progress_callback(f"📥 Otodom: gmina {path.split('/')[-1]}…", i / len(SEARCH_PATHS))
+def parse_house(item: dict) -> dict:
+    location = (item.get("location") or {}).get("reverseGeocoding") or {}
+    gmina = next((loc.get("name") for loc in location.get("locations") or []
+                  if loc.get("locationLevel") == "commune"), "")
+    return _parse_item(item) | {
+        "gmina": gmina,
+        "dzialka_m2": to_float(item.get("terrainAreaInSquareMeters")),
+        "pokoje": _ROOMS.get(item.get("roomsNumber")),
+    }
 
-        url = f"{BASE_URL}/{path}"
+
+def search(estate: str, paths: list[str], *, subtypes: list[str] | None = None,
+           parse_item=None, progress_callback=None) -> list[dict]:
+    """Listings of one kind ("dzialka", "dom") for sale in the given gminy."""
+    rows = []
+    for i, path in enumerate(paths):
+        if progress_callback:
+            progress_callback(f"📥 Otodom: gmina {path.split('/')[-1]}…", i / len(paths))
+
+        url = f"{BASE_URL}/{estate}/{path}"
         params = {
-            "subType": ",".join(SUBTYPES), "limit": 36, "page": 1,
-            "by": "DEFAULT", "direction": "DESC", "viewType": "listing",
+            "limit": 36, "page": 1, "by": "DEFAULT", "direction": "DESC", "viewType": "listing",
         }
-        page_rows, total_pages = parse_page(fetch(url, params=params, referer="https://www.otodom.pl/"))
+        if subtypes:
+            params["subType"] = ",".join(subtypes)
+        page_rows, total_pages = parse_page(
+            fetch(url, params=params, referer="https://www.otodom.pl/"), parse_item)
         rows.extend(page_rows)
 
         for page in range(2, min(MAX_PAGES, total_pages) + 1):
             time.sleep(0.8)
             params["page"] = page
-            page_rows, _ = parse_page(fetch(url, params=params, referer="https://www.otodom.pl/"))
+            page_rows, _ = parse_page(
+                fetch(url, params=params, referer="https://www.otodom.pl/"), parse_item)
             rows.extend(page_rows)
 
+    return rows
+
+
+def scrape(progress_callback=None) -> pd.DataFrame:
+    rows = search("dzialka", SEARCH_PATHS, subtypes=SUBTYPES, progress_callback=progress_callback)
     return to_dataframe(rows, NAME)

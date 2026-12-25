@@ -114,6 +114,17 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 .tag--row { font-size: .8rem; padding: 2px 6px 1px; }
 .tag__was { font-size: .9em; font-weight: 700; text-decoration: line-through; text-decoration-thickness: 1px; margin-left: 5px; }
 
+/* ── tabs: the open one is the edge of the kraft filter board ───────── */
+.tabs { display: flex; gap: var(--s1); padding: 0 var(--s5); background: var(--ink); }
+.tabs a {
+  padding: 9px var(--s4) 8px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  font-size: .875rem; font-weight: 600; color: #b7bdb6; text-decoration: none;
+}
+.tabs a:hover { color: #f1f3ee; }
+.tabs a[aria-current] { background: var(--kraft-board); color: var(--ink); }
+.tabs a:focus-visible { outline-color: var(--lime); outline-offset: -3px; box-shadow: none; }
+
 /* ── filters ────────────────────────────────────────────────────────── */
 .filters {
   display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s3) var(--s5);
@@ -221,6 +232,7 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 }
 .price small, .num small { font: 600 .8rem var(--face-ui); color: var(--ink-3); margin-left: 3px; }
 .num { font: 800 1.05rem/1 var(--face-price); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.rooms { display: block; margin-top: 3px; font-size: .78rem; color: var(--ink-3); }
 .missing { color: var(--ink-3); font: 400 .85rem var(--face-ui); }
 
 /* deal rating: ink weight, not colour — fluorescent stays with changes */
@@ -294,6 +306,8 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
 /* ── narrow screens: rows become two-line blocks ────────────────────── */
 @media (max-width: 860px) {
   .bar { flex-direction: column; align-items: flex-start; gap: var(--s3); padding: var(--s3) var(--s4); }
+  .tabs { padding: 0 var(--s4); }
+  .tabs a { padding-left: var(--s3); padding-right: var(--s3); }
   .filters, .list { padding-left: var(--s4); padding-right: var(--s4); }
   .foot { padding-left: var(--s4); padding-right: var(--s4); }
   .field--search { max-width: none; flex-basis: 100%; }
@@ -321,6 +335,9 @@ button.tag:disabled { opacity: .45; cursor: default; transform: rotate(var(--til
   .plots tr.row td:nth-child(7) { grid-area: rating; }
   .plots tr.row .rating { flex-direction: row; align-items: baseline; gap: 6px; }
   .plots tr.row td:nth-child(8) { grid-area: area; align-self: center; }
+  /* no column heads here, so say which area is which */
+  [data-kind="houses"] tr.row td:nth-child(7)::before { content: "działka "; font-size: .78rem; color: var(--ink-3); }
+  [data-kind="houses"] tr.row td:nth-child(8)::before { content: "dom "; font-size: .78rem; color: var(--ink-3); }
   .plots tr.row td:nth-child(9) { grid-area: age; align-self: center; }
   .plots tr.row .age { max-width: 220px; }
   .plots tr.row td:nth-child(10) { grid-area: note; align-self: start; }
