@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-25T08:59:17+00:00",
+ "generated": "2026-12-25T23:45:38+00:00",
  "listings": [
+  {
+   "id": "gratka_47537161",
+   "first_seen": "2026-12-25",
+   "prices": [
+    [
+     "2026-12-25",
+     249000.0
+    ]
+   ],
+   "zrodlo": "Gratka",
+   "tytul": "Dom na sprzedaż, 30 m², 2 pokoje Brańszczyk Udrzyn",
+   "miejscowosc": "Udrzyn",
+   "gmina": "Brańszczyk",
+   "url": "https://gratka.pl/nieruchomosci/dom-wyszkowski-branszczyk/ob/47537161",
+   "cena_pln": 249000.0,
+   "powierzchnia_m2": 30.0,
+   "cena_za_m2": 8300.0,
+   "dzialka_m2": null,
+   "pokoje": 2.0,
+   "data_dodania": "2026-05-26",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
   {
    "id": "adresowo_501613",
    "first_seen": "2026-12-24",
@@ -3628,7 +3651,8 @@
    "pokoje": 2.0,
    "data_dodania": "2026-05-25",
    "last_seen": "2026-12-25",
-   "active": true
+   "active": true,
+   "missed": 1
   },
   {
    "id": "68024732",
