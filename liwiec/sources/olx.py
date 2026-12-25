@@ -10,7 +10,7 @@ from liwiec.listings import to_dataframe, to_float
 from liwiec.places import normalize, place_names
 
 NAME = "OLX"
-BASE_URL = "https://www.olx.pl/nieruchomosci/dzialki/sprzedaz"
+BASE_URL = "https://www.olx.pl/nieruchomosci"
 MAX_PAGES = 5
 
 # Bounding box of the Liwiec area (generous margin). Listings with GPS outside
@@ -32,7 +32,7 @@ def in_liwiec_bbox(lat, lon) -> bool:
     return _LAT_MIN <= lat <= _LAT_MAX and _LON_MIN <= lon <= _LON_MAX
 
 
-def parse_page(html: str | None) -> tuple[list[dict], int]:
+def parse_page(html: str | None, parse_ad=None) -> tuple[list[dict], int]:
     """Return (rows, total_pages) from one OLX results page."""
     if not html:
         return [], 0
@@ -49,7 +49,7 @@ def parse_page(html: str | None) -> tuple[list[dict], int]:
     rows = []
     for ad in listing.get("ads", []):
         try:
-            rows.append(_parse_ad(ad))
+            rows.append((parse_ad or _parse_ad)(ad))
         except Exception:
             continue
     return rows, total_pages
@@ -84,8 +84,29 @@ def _parse_ad(ad: dict) -> dict:
     }
 
 
-def _fetch_page(url: str, page: int) -> str | None:
-    return fetch(url, params={"page": page} if page > 1 else None, referer="https://www.olx.pl/")
+def parse_house(ad: dict) -> dict:
+    plot = next((p for p in ad.get("params") or [] if p.get("key") == "area"), {})
+    return _parse_ad(ad) | {
+        "opis": ad.get("description") or "",
+        "dzialka_m2": to_float(plot.get("normalizedValue") or plot.get("value")),
+    }
+
+
+def _fetch_page(url: str, page: int, params: dict | None = None) -> str | None:
+    params = (params or {}) | ({"page": page} if page > 1 else {})
+    return fetch(url, params=params, referer="https://www.olx.pl/")
+
+
+def search(category: str, slug: str, *, distance_km: int = 0, parse_ad=None) -> list[dict]:
+    """Listings of one category ("dzialki", "domy") for sale in a place and up to distance_km around it."""
+    url = f"{BASE_URL}/{category}/sprzedaz/{slug}/"
+    params = {"search[dist]": distance_km} if distance_km else None
+    rows, total_pages = parse_page(_fetch_page(url, 1, params), parse_ad)
+    for page in range(2, min(MAX_PAGES, total_pages) + 1):
+        time.sleep(0.8)
+        more, _ = parse_page(_fetch_page(url, page, params), parse_ad)
+        rows.extend(more)
+    return rows
 
 
 def scrape(progress_callback=None) -> pd.DataFrame:
@@ -95,14 +116,7 @@ def scrape(progress_callback=None) -> pd.DataFrame:
         if progress_callback:
             progress_callback(f"🔍 OLX: {city}…", i / len(cities))
 
-        url = f"{BASE_URL}/{city_slug(city)}/"
-        city_rows, total_pages = parse_page(_fetch_page(url, 1))
-        for page in range(2, min(MAX_PAGES, total_pages) + 1):
-            time.sleep(0.8)
-            more, _ = parse_page(_fetch_page(url, page))
-            city_rows.extend(more)
-
-        rows.extend(r for r in city_rows if in_liwiec_bbox(r["lat"], r["lon"]))
+        rows.extend(r for r in search("dzialki", city_slug(city)) if in_liwiec_bbox(r["lat"], r["lon"]))
         time.sleep(0.4)
 
     return to_dataframe(rows, NAME)

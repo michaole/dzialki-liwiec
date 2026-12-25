@@ -19,6 +19,11 @@ sale in a handful of villages on the lower Liwiec river (dolny bieg + ujście
 do Bugu), aggregated nightly from Otodom, OLX, Gratka and Adresowo and
 filtered to the places in `miejscowosci_liwiec.csv`.
 
+A second tab, `site/domy.html`, lists houses for sale in seven gminy around
+Wyszków and Łochów, for the owner's parents. It has its own data
+(`houses_job.py` → `data/houses.json`), no deal rating and no email. The area is
+set in `liwiec/houses.py`; `miejscowosci_domy.csv` maps OLX villages to gminy.
+
 ## User and situation
 
 One person (the owner), on a laptop, doing sit-down research while looking

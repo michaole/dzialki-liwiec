@@ -1,6 +1,30 @@
 import { rateListings } from "./rating.js";
 
-const DATA_URL = "listings.json";
+// Two tabs share this script: index.html (plots) and domy.html (houses).
+const KINDS = {
+  plots: {
+    dataUrl: "listings.json",
+    keySuffix: "",
+    groupField: "odcinek",
+    nouns: ["działka", "działki", "działek"],
+    ofNouns: ["działki", "działek", "działek"],
+    goneVerbs: ["zniknęła", "zniknęły", "zniknęło"],
+    goneAdjectives: ["zniknięta", "zniknięte", "zniknięte"],
+    notePlaceholder: "np. dzwoniłem, właściciel zejdzie do 180 tys.",
+  },
+  houses: {
+    dataUrl: "houses.json",
+    keySuffix: ".houses",
+    groupField: "gmina",
+    nouns: ["dom", "domy", "domów"],
+    ofNouns: ["domu", "domów", "domów"],
+    goneVerbs: ["zniknął", "zniknęły", "zniknęło"],
+    goneAdjectives: ["zniknięty", "zniknięte", "zniknięte"],
+    notePlaceholder: "np. dach do wymiany, blisko przystanek",
+  },
+};
+const isHouses = document.body.dataset.kind === "houses";
+const KIND = isHouses ? KINDS.houses : KINDS.plots;
 const PORTALS = ["Otodom", "OLX", "Gratka", "Adresowo"];
 const DAY = 86_400_000;
 
@@ -21,8 +45,15 @@ const store = {
   },
 };
 
-const stars = new Set(store.get("stars", []));
-const notes = store.get("notes", {});
+// Each tab keeps its own data, so one left open cannot overwrite the other's
+const STARS = `stars${KIND.keySuffix}`;
+const NOTES = `notes${KIND.keySuffix}`;
+const VISITS = `visits${KIND.keySuffix}`;
+const FILTERS = `filters${KIND.keySuffix}`;
+const SORT = `sort${KIND.keySuffix}`;
+
+const stars = new Set(store.get(STARS, []));
+const notes = store.get(NOTES, {});
 
 function plural(n, one, few, many) {
   if (n === 1) return one;
@@ -33,11 +64,11 @@ function plural(n, one, few, many) {
 // The baseline is the data snapshot the visitor saw on their previous visit;
 // anything first seen after it is "new since last visit".
 function visitBaseline(generated) {
-  const visits = store.get("visits", {});
+  const visits = store.get(VISITS, {});
   if (visits.current !== generated) {
     visits.previous = visits.current ?? null;
     visits.current = generated;
-    store.set("visits", visits);
+    store.set(VISITS, visits);
   }
   return visits.previous ? visits.previous.slice(0, 10) : null;
 }
@@ -63,7 +94,7 @@ function daysBetween(a, b) {
 function enrich(raw, generatedDay, baseline) {
   // Without a previous visit, "new" means first seen in the latest scrape
   const since = baseline ?? new Date(Date.parse(generatedDay) - DAY).toISOString().slice(0, 10);
-  const ratings = rateListings(raw, generatedDay);
+  const ratings = isHouses ? new Map() : rateListings(raw, generatedDay);
   return raw.map((r) => {
     const rating = ratings.get(r.id) ?? null;
     const prices = r.prices ?? [];
@@ -87,7 +118,7 @@ function enrich(raw, generatedDay, baseline) {
       // suspiciously cheap plots are not ranked among the deals
       ratingPct: rating && rating.level !== "check" ? rating.pct ?? null : null,
       title: displayTitle(r.tytul, r.miejscowosc),
-      search: `${r.miejscowosc} ${r.tytul} ${r.odcinek} ${r.zrodlo}`.toLocaleLowerCase("pl"),
+      search: `${r.miejscowosc} ${r.tytul} ${r[KIND.groupField]} ${r.zrodlo}`.toLocaleLowerCase("pl"),
     };
   });
 }
@@ -176,6 +207,20 @@ function money(value, unit) {
     : [fmt.format(value), el("small", {}, unit)];
 }
 
+function areaCell(p) {
+  const rooms = p.pokoje ? `${p.pokoje} ${plural(p.pokoje, "pokój", "pokoje", "pokoi")}` : null;
+  return el("td", { class: "c-num" },
+    el("span", { class: "num" }, ...[money(p.powierzchnia_m2, "m²")].flat()),
+    rooms && el("span", { class: "rooms" }, rooms));
+}
+
+// The seventh column: the deal rating of a plot, or the size of a house's plot
+function seventhCell(p) {
+  return isHouses
+    ? el("td", { class: "c-num" }, el("span", { class: "num" }, ...[money(p.dzialka_m2, "m²")].flat()))
+    : el("td", { class: "c-num c-rating" }, ratingCell(p.rating));
+}
+
 function row(p, i, openId) {
   const starBtn = el("button", {
     type: "button", class: "icon-btn star", "data-star": p.id,
@@ -184,20 +229,20 @@ function row(p, i, openId) {
   const noteBtn = el("button", {
     type: "button", class: "icon-btn note-btn", "data-note": p.id,
     "aria-expanded": String(openId === p.id), "aria-controls": `detail-${p.id}`,
-    "aria-label": `Notatka, ocena i historia ceny: ${p.miejscowosc}`,
+    "aria-label": `${isHouses ? "Notatka" : "Notatka, ocena"} i historia ceny: ${p.miejscowosc}`,
   }, icon("note"));
 
   const tr = el("tr", { class: `row${p.state === "gone" ? " is-gone" : ""}`, "data-id": p.id },
     el("td", { class: "c-star" }, starBtn),
     el("td", { class: "c-state" }, stateTag(p, i)),
-    el("td", { class: "c-place" }, el("span", { class: "place" }, p.miejscowosc), el("span", { class: "section" }, p.odcinek)),
+    el("td", { class: "c-place" }, el("span", { class: "place" }, p.miejscowosc), el("span", { class: "section" }, isHouses ? `gm. ${p.gmina}` : p.odcinek)),
     el("td", { class: "c-title" },
       el("span", { class: "title" }, el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.title, icon("out"))),
       el("span", { class: "source" }, p.zrodlo)),
     el("td", { class: "c-num c-price" }, el("span", { class: "price" }, ...[money(p.cena_pln, "zł")].flat())),
     el("td", { class: "c-num" }, el("span", { class: "num" }, ...[money(p.cena_za_m2, "zł")].flat())),
-    el("td", { class: "c-num c-rating" }, ratingCell(p.rating)),
-    el("td", { class: "c-num" }, el("span", { class: "num" }, ...[money(p.powierzchnia_m2, "m²")].flat())),
+    seventhCell(p),
+    areaCell(p),
     el("td", { class: "c-age" }, ageCell(p.days)),
     el("td", { class: "c-note" }, el("div", { class: "note-cell" }, el("span", { class: "note-text" }, notes[p.id] ?? ""), noteBtn)),
   );
@@ -205,7 +250,7 @@ function row(p, i, openId) {
 }
 
 function detailRow(p) {
-  const textarea = el("textarea", { id: `note-${p.id}`, "data-note-input": p.id, placeholder: "np. dzwoniłem, właściciel zejdzie do 180 tys." });
+  const textarea = el("textarea", { id: `note-${p.id}`, "data-note-input": p.id, placeholder: KIND.notePlaceholder });
   textarea.value = notes[p.id] ?? "";
   const history = el("ol", { class: "history" }, ...(p.prices ?? []).map(([d, price], idx, arr) => {
     const prev = idx ? arr[idx - 1][1] : null;
@@ -241,18 +286,20 @@ const SORTS = {
   ppm: (a, b) => a.cena_za_m2 - b.cena_za_m2,
   rating: (a, b) => a.ratingPct - b.ratingPct,
   area: (a, b) => a.powierzchnia_m2 - b.powierzchnia_m2,
+  land: (a, b) => a.dzialka_m2 - b.dzialka_m2,
   age: (a, b) => a.days - b.days,
 };
-const NUMERIC = new Set(["price", "ppm", "rating", "area"]);
+const NUMERIC = new Set(["price", "ppm", "rating", "area", "land"]);
 
 function readFilters(form) {
   const f = new FormData(form);
   return {
     q: (f.get("q") || "").trim().toLocaleLowerCase("pl"),
     sources: new Set(f.getAll("source")),
-    odcinek: f.get("odcinek") || "",
+    group: f.get(KIND.groupField) || "",
     maxPrice: Number(f.get("maxPrice")) || 0,
     minArea: Number(f.get("minArea")) || 0,
+    minLand: Number(f.get("minLand")) || 0,
     onlyStarred: f.has("onlyStarred"),
     onlyDeals: f.has("onlyDeals"),
     showGone: f.has("showGone"),
@@ -266,9 +313,10 @@ function applyFilters(plots, f, quick) {
     if (quick === "gone" && !p.goneRecently) return false;
     if (!quick && p.state === "gone" && !f.showGone) return false;
     if (!f.sources.has(p.zrodlo)) return false;
-    if (f.odcinek && p.odcinek !== f.odcinek) return false;
+    if (f.group && p[KIND.groupField] !== f.group) return false;
     if (f.maxPrice && p.cena_pln != null && p.cena_pln > f.maxPrice) return false;
     if (f.minArea && p.powierzchnia_m2 != null && p.powierzchnia_m2 < f.minArea) return false;
+    if (f.minLand && p.dzialka_m2 != null && p.dzialka_m2 < f.minLand) return false;
     if (f.onlyDeals && p.rating?.level !== "deal") return false;
     if (f.onlyStarred && !stars.has(p.id)) return false;
     if (f.q && !p.search.includes(f.q) && !(notes[p.id] ?? "").toLocaleLowerCase("pl").includes(f.q)) return false;
@@ -282,7 +330,7 @@ function sortPlots(plots, { key, dir }) {
   return [...plots].sort((a, b) => {
     // missing numbers always sink to the bottom, whatever the direction
     if (NUMERIC.has(key)) {
-      const field = { price: "cena_pln", ppm: "cena_za_m2", rating: "ratingPct", area: "powierzchnia_m2" }[key];
+      const field = { price: "cena_pln", ppm: "cena_za_m2", rating: "ratingPct", area: "powierzchnia_m2", land: "dzialka_m2" }[key];
       if (a[field] == null || b[field] == null) return (a[field] == null) - (b[field] == null);
     }
     return sign * cmp(a, b) || SORTS.state(a, b);
@@ -297,13 +345,13 @@ async function main() {
 
   let data;
   try {
-    const res = await fetch(DATA_URL, { cache: "no-cache" });
+    const res = await fetch(KIND.dataUrl, { cache: "no-cache" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch (err) {
     $("#meta").textContent = "Nie udało się wczytać danych.";
     tbody.replaceChildren(el("tr", {}, el("td", { colspan: "10", class: "status" },
-      `Nie udało się wczytać listy działek (${err.message}). Odśwież stronę za chwilę.`)));
+      `Nie udało się wczytać listy ${KIND.nouns[2]} (${err.message}). Odśwież stronę za chwilę.`)));
     return;
   }
 
@@ -316,8 +364,8 @@ async function main() {
   // header
   const goneCount = plots.length - active.length;
   $("#meta").textContent =
-    `Dane z ${dateFmt.format(generated)}, ${timeFmt.format(generated)} · ${active.length} ${plural(active.length, "działka", "działki", "działek")} na rynku` +
-    (goneCount ? ` · ${goneCount} ${plural(goneCount, "zniknęła", "zniknęły", "zniknęło")}` : "");
+    `Dane z ${dateFmt.format(generated)}, ${timeFmt.format(generated)} · ${active.length} ${plural(active.length, ...KIND.nouns)} na rynku` +
+    (goneCount ? ` · ${goneCount} ${plural(goneCount, ...KIND.goneVerbs)}` : "");
   $("#since-label").textContent = baseline ? `Od wizyty ${dateFmt.format(new Date(baseline))}` : "Z ostatniej nocy";
   const counts = {
     new: plots.filter((p) => p.state === "new").length,
@@ -337,11 +385,11 @@ async function main() {
   $("#sources").replaceChildren(...PORTALS.map((name) =>
     el("label", {}, el("input", { type: "checkbox", name: "source", value: name, checked: true }),
       name, el("span", { class: "chip__count" }, String(bySource[name]?.length ?? 0)))));
-  const sections = [...new Set(plots.map((p) => p.odcinek))].sort((a, b) => a.localeCompare(b, "pl"));
-  $("#odcinek").append(...sections.map((s) => el("option", { value: s }, s)));
+  const sections = [...new Set(plots.map((p) => p[KIND.groupField]))].sort((a, b) => a.localeCompare(b, "pl"));
+  $("#group").append(...sections.map((s) => el("option", { value: s }, s)));
 
   // restore personal filter state
-  const saved = store.get("filters", null);
+  const saved = store.get(FILTERS, null);
   if (saved) {
     for (const [name, value] of Object.entries(saved)) {
       const field = form.elements[name];
@@ -352,16 +400,16 @@ async function main() {
     }
   }
 
-  let sort = store.get("sort", { key: "state", dir: "asc" });
+  let sort = store.get(SORT, { key: "state", dir: "asc" });
   let quick = null;
   let openId = null;
   let firstRender = true;
 
   function persistFilters() {
     const f = new FormData(form);
-    store.set("filters", {
-      q: f.get("q"), source: f.getAll("source"), odcinek: f.get("odcinek"),
-      maxPrice: f.get("maxPrice"), minArea: f.get("minArea"),
+    store.set(FILTERS, {
+      q: f.get("q"), source: f.getAll("source"), [KIND.groupField]: f.get(KIND.groupField),
+      maxPrice: f.get("maxPrice"), minArea: f.get("minArea"), minLand: f.get("minLand"),
       onlyStarred: f.has("onlyStarred"), onlyDeals: f.has("onlyDeals"), showGone: f.has("showGone"),
     });
   }
@@ -382,8 +430,8 @@ async function main() {
     const shownActive = shown.length - shownGone;
     $("#summary").textContent = label
       ? `Pokazano tylko ${label}: ${shown.length}.`
-      : `Pokazano ${shownActive} z ${active.length} ${plural(active.length, "działki", "działek", "działek")} na rynku` +
-        (shownGone ? ` oraz ${shownGone} ${plural(shownGone, "zniknięta", "zniknięte", "zniknięte")}.` : ".");
+      : `Pokazano ${shownActive} z ${active.length} ${plural(active.length, ...KIND.ofNouns)} na rynku` +
+        (shownGone ? ` oraz ${shownGone} ${plural(shownGone, ...KIND.goneAdjectives)}.` : ".");
   }
 
   form.addEventListener("input", () => { persistFilters(); render(); });
@@ -411,7 +459,7 @@ async function main() {
     if (!btn) return;
     const key = btn.dataset.sort;
     sort = sort.key === key ? { key, dir: sort.dir === "asc" ? "desc" : "asc" } : { key, dir: "asc" };
-    store.set("sort", sort);
+    store.set(SORT, sort);
     render();
   });
 
@@ -420,7 +468,7 @@ async function main() {
     if (star) {
       const id = star.dataset.star;
       stars.has(id) ? stars.delete(id) : stars.add(id);
-      store.set("stars", [...stars]);
+      store.set(STARS, [...stars]);
       star.setAttribute("aria-pressed", String(stars.has(id)));
       if (readFilters(form).onlyStarred) render();
       return;
@@ -442,7 +490,7 @@ async function main() {
     text ? (notes[id] = text) : delete notes[id];
     clearTimeout(saveTimer);
     saveTimer = setTimeout(() => {
-      store.set("notes", notes);
+      store.set(NOTES, notes);
       const preview = tbody.querySelector(`tr[data-id="${CSS.escape(id)}"] .note-text`);
       if (preview) preview.textContent = notes[id] ?? "";
       const saved = tbody.querySelector(`[data-saved="${CSS.escape(id)}"]`);

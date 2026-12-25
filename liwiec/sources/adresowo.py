@@ -6,6 +6,7 @@ Each listing is a <div data-offer-card data-id=...>. Price and area are
 Selectors deliberately avoid colour/weight utility classes, which change
 with site redesigns.
 """
+import re
 import time
 
 import pandas as pd
@@ -79,13 +80,26 @@ def _parse_card(card) -> dict | None:
     }
 
 
-def parse_page(html: str | None) -> tuple[list[dict], bool]:
+def parse_house(card) -> dict | None:
+    row = _parse_card(card)
+    if row is None:
+        return None
+    text = card.get_text("|", strip=True)
+    rooms = re.search(r"\|(\d+)\|pok\.", text)
+    return row | {
+        "tytul": re.sub(r" (bez pośredników|przez agenta)$", "", row["tytul"]),
+        "opis": text,
+        "pokoje": int(rooms.group(1)) if rooms else None,
+    }
+
+
+def parse_page(html: str | None, parse_card=None) -> tuple[list[dict], bool]:
     """Return (rows, has_next_page) from one Adresowo results page."""
     if not html:
         return [], False
     soup = BeautifulSoup(html, "html.parser")
     rows = [r for card in soup.find_all("div", attrs={"data-offer-card": True})
-            if (r := _parse_card(card))]
+            if (r := (parse_card or _parse_card)(card))]
     return rows, bool(soup.find("link", rel="next"))
 
 
@@ -96,10 +110,11 @@ def _page_url(region_path: str, page: int) -> str:
     return f"{BASE_URL}{region_path.rstrip('/')}/_l{page}"
 
 
-def scrape(progress_callback=None) -> pd.DataFrame:
+def search(regions: list[str], *, parse_card=None, progress_callback=None) -> list[dict]:
+    """Listings from the given search paths, e.g. "/dzialki/powiat-wyszkowski/"."""
     rows = []
-    n = len(SEARCH_REGIONS)
-    for i, region in enumerate(SEARCH_REGIONS):
+    n = len(regions)
+    for i, region in enumerate(regions):
         for page in range(1, MAX_PAGES + 1):
             if progress_callback:
                 progress_callback(f"Adresowo: region {i + 1}/{n}, strona {page}…",
@@ -107,10 +122,14 @@ def scrape(progress_callback=None) -> pd.DataFrame:
             if page > 1:
                 time.sleep(0.5)
             page_rows, has_next = parse_page(
-                fetch(_page_url(region, page), referer="https://adresowo.pl/"))
+                fetch(_page_url(region, page), referer="https://adresowo.pl/"), parse_card)
             rows.extend(page_rows)
             if not has_next:
                 break
         time.sleep(1)
 
-    return to_dataframe(rows, NAME)
+    return rows
+
+
+def scrape(progress_callback=None) -> pd.DataFrame:
+    return to_dataframe(search(SEARCH_REGIONS, progress_callback=progress_callback), NAME)

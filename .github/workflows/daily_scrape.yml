@@ -46,18 +46,25 @@ jobs:
           NOTIFY_EMAIL:       ${{ secrets.NOTIFY_EMAIL }}
         run: python scraper_job.py
 
+      # Osobny krok: awaria domów nie zatrzymuje działek
+      - name: Domy (Wyszków, Łochów i okolice)
+        id: houses
+        if: ${{ !inputs.tylko_test_maila }}
+        continue-on-error: true
+        run: python houses_job.py
+
       - name: Commit updated data
         if: ${{ !inputs.tylko_test_maila }}
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "bot: aktualizacja seen_ids i listings [skip ci]"
-          file_pattern: data/seen_ids.json data/listings.json
+          file_pattern: data/seen_ids.json data/listings.json data/houses.json
 
       # Dane są już zapisane; czerwony przebieg sprawia, że GitHub wyśle powiadomienie
       - name: Zgłoś problemy
-        if: steps.scrape.outputs.problems != ''
+        if: steps.scrape.outputs.problems != '' || steps.houses.outputs.problems != '' || steps.houses.outcome == 'failure'
         env:
-          PROBLEMS: ${{ steps.scrape.outputs.problems }}
+          PROBLEMS: ${{ steps.scrape.outputs.problems }} ${{ steps.houses.outputs.problems }} ${{ steps.houses.outcome == 'failure' && 'Zbieranie domów przerwane błędem' || '' }}
         run: |
           echo "::error::$PROBLEMS"
           exit 1

@@ -14,7 +14,7 @@ from liwiec.http import fetch
 from liwiec.listings import to_dataframe, to_float
 
 NAME = "Gratka"
-BASE_URL = "https://gratka.pl/nieruchomosci/dzialki-grunty"
+BASE_URL = "https://gratka.pl/nieruchomosci"
 
 # Powiaty covering the places in miejscowosci_liwiec.csv — one search pass each
 SEARCH_REGIONS = [
@@ -52,7 +52,7 @@ def _parse_count(text) -> int | None:
     return int(re.sub(r"\D", "", m.group(1))) if m else None
 
 
-def parse_page(html: str | None) -> tuple[list[dict], int]:
+def parse_page(html: str | None, parse_item=None) -> tuple[list[dict], int]:
     """Return (rows, total_pages) from one Gratka results page."""
     if not html:
         return [], 1
@@ -77,7 +77,7 @@ def parse_page(html: str | None) -> tuple[list[dict], int]:
         if "idOnFrontend" not in raw:
             continue
         try:
-            row = _parse_item(_resolve(raw, data))
+            row = (parse_item or _parse_item)(_resolve(raw, data))
         except Exception:
             continue
         if row:
@@ -116,20 +116,34 @@ def _parse_item(item) -> dict | None:
     }
 
 
+def parse_house(item) -> dict | None:
+    row = _parse_item(item)
+    if row is None:
+        return None
+    levels = (item.get("location") or {}).get("location") or []
+    rooms = re.match(r"\d+", str(item.get("numberOfRooms") or ""))    # "4 pokoje"
+    return row | {
+        "gmina": levels[2] if len(levels) > 2 else "",
+        "opis": item.get("description") or "",
+        "pokoje": int(rooms.group()) if rooms else None,
+    }
+
+
 def _fetch_page(url: str, page: int) -> str | None:
     return fetch(url, params={"page": page} if page > 1 else None, referer="https://gratka.pl/")
 
 
-def scrape(progress_callback=None) -> pd.DataFrame:
+def search(category: str, regions: list[str], *, parse_item=None, progress_callback=None) -> list[dict]:
+    """Listings of one category ("dzialki-grunty", "domy") in the given powiaty."""
     rows = []
-    n = len(SEARCH_REGIONS)
-    for i, region in enumerate(SEARCH_REGIONS):
+    n = len(regions)
+    for i, region in enumerate(regions):
         label = region.split("/")[-1]
         if progress_callback:
             progress_callback(f"🔍 Gratka: powiat {label}…", i / n)
 
-        url = f"{BASE_URL}/{region}"
-        page_rows, total_pages = parse_page(_fetch_page(url, 1))
+        url = f"{BASE_URL}/{category}/{region}"
+        page_rows, total_pages = parse_page(_fetch_page(url, 1), parse_item)
         rows.extend(page_rows)
 
         pages = min(MAX_PAGES, total_pages)
@@ -137,9 +151,13 @@ def scrape(progress_callback=None) -> pd.DataFrame:
             time.sleep(0.7)
             if progress_callback:
                 progress_callback(f"🔍 Gratka: {label} str. {page}/{pages}…", (i + page / pages) / n)
-            more, _ = parse_page(_fetch_page(url, page))
+            more, _ = parse_page(_fetch_page(url, page), parse_item)
             rows.extend(more)
 
         time.sleep(0.5)
 
-    return to_dataframe(rows, NAME)
+    return rows
+
+
+def scrape(progress_callback=None) -> pd.DataFrame:
+    return to_dataframe(search("dzialki-grunty", SEARCH_REGIONS, progress_callback=progress_callback), NAME)
