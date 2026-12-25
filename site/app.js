@@ -1,4 +1,4 @@
-import { rateListings } from "./rating.js";
+import { RATING_MISSING, rateListings, ratingText } from "./rating.js";
 
 const DATA_URL = "listings.json";
 const PORTALS = ["Otodom", "OLX", "Gratka", "Adresowo"];
@@ -126,23 +126,15 @@ function ageCell(days) {
     el("span", { class: "age__days" }, daysLabel(days)));
 }
 
-const RATING_LABEL = { deal: "okazja", below: "taniej", typical: "typowo", above: "drożej", check: "sprawdź" };
-const RATING_MISSING = {
-  built: ["z domem", "Cena obejmuje dom, więc nie da się jej porównać z cenami samych działek."],
-  few: ["mało danych", "Za mało podobnych działek, żeby ocenić cenę."],
-  "no-data": ["brak", "W ogłoszeniu brakuje ceny albo powierzchni."],
-};
-const signed = (pct) => `${pct < 0 ? "−" : pct > 0 ? "+" : ""}${Math.abs(pct)}%`;
-
 function ratingCell(rating) {
   if (!rating) return null;     // gone listings are not rated
+  const { pct, label } = ratingText(rating);
   if (rating.level === "none") {
-    const [label, why] = RATING_MISSING[rating.reason];
-    return el("span", { class: "missing", title: why }, label);
+    return el("span", { class: "missing", title: RATING_MISSING[rating.reason] }, label);
   }
   return el("span", { class: `rating rating--${rating.level}`, title: "Cena za m² na tle podobnych działek" },
-    el("span", { class: "num" }, signed(rating.pct)),
-    el("span", { class: "rating__label" }, RATING_LABEL[rating.level]));
+    el("span", { class: "num" }, pct),
+    el("span", { class: "rating__label" }, label));
 }
 
 function ratingDetail(p) {
@@ -150,7 +142,7 @@ function ratingDetail(p) {
   if (!rating) return null;
   const box = el("div", {}, el("h3", { class: "detail__label" }, "Ocena ceny"));
   if (rating.level === "none") {
-    box.append(el("p", { class: "missing" }, RATING_MISSING[rating.reason][1]));
+    box.append(el("p", { class: "missing" }, RATING_MISSING[rating.reason]));
     return box;
   }
   const n = rating.similar.length;

@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 
 import scraper_job
-from liwiec import notifier, store
+from liwiec import notifier, rating, store
 
 
 def listing(id, zrodlo, na_liwcu=True):
@@ -16,11 +16,14 @@ def listing(id, zrodlo, na_liwcu=True):
 
 ALL_PORTALS = [listing(n, n) for n in scraper_job.SCRAPERS]
 
+mailed = {}      # what the last email was given
+
 
 @pytest.fixture
 def job(tmp_path, monkeypatch):
     """run(rows, mail_ok) → (seen ids, history, reported problems)"""
     history, output = {}, tmp_path / "output"
+    mailed.clear()
     monkeypatch.setattr(scraper_job, "SEEN_IDS_FILE", tmp_path / "seen.json")
     monkeypatch.setattr(scraper_job, "email_configured", lambda: True)
     monkeypatch.setattr(store, "load", lambda: history)
@@ -30,7 +33,8 @@ def job(tmp_path, monkeypatch):
     def run(rows, mail_ok=True):
         output.write_text("")
         monkeypatch.setattr(scraper_job, "scrape_portals", lambda **kw: pd.DataFrame(rows))
-        monkeypatch.setattr(scraper_job, "send_new_listings", lambda df: mail_ok)
+        monkeypatch.setattr(scraper_job, "send_new_listings",
+                            lambda df, ratings: mailed.update(ratings=ratings) or mail_ok)
         scraper_job.main()
         seen = scraper_job.SEEN_IDS_FILE
         return set(json.loads(seen.read_text())) if seen.exists() else set(), history, output.read_text()
@@ -59,6 +63,28 @@ def test_portal_that_stops_matching_is_reported_and_kept(job):
 
 def test_empty_scrape_is_a_problem(job):
     assert "Żaden portal" in job([])[2]
+
+
+def test_email_rates_new_plots_against_the_whole_history(job):
+    def plot(i, price):
+        return {**listing(f"p{i}", "OLX"), "cena_pln": price, "powierzchnia_m2": 1000.0 + i}
+
+    others = [r for r in ALL_PORTALS if r["zrodlo"] != "OLX"]
+    old = others + [plot(i, 100_000.0) for i in range(5)]
+    job(old)
+    job(old + [plot(9, 60_000.0)])
+    assert mailed["ratings"]["p9"] == {"level": "deal", "pct": "−40%", "label": "okazja"}
+
+    html = notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]), mailed["ratings"])
+    assert "−40%" in html and "okazja" in html
+    assert "Ocena" not in notifier._build_html(pd.DataFrame([plot(9, 60_000.0)]))
+
+
+def test_email_goes_out_without_ratings_when_rating_fails(job, monkeypatch, tmp_path):
+    monkeypatch.setattr(rating, "SCRIPT", tmp_path / "missing.mjs")
+    seen, _, problems = job(ALL_PORTALS)
+    assert mailed["ratings"] is None and seen == set(scraper_job.SCRAPERS)
+    assert "Nie udało się policzyć ocen" in problems
 
 
 class FakeSMTP:

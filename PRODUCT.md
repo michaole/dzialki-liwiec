@@ -30,7 +30,7 @@ they are reviewed and compared.
 1. **Freshness** — what is new since the last visit, how long a plot has
    been on the market, and which listings disappeared (possibly sold).
 2. **Price** — total price, price per m² (also against similar plots: the
-   deal rating in `site/rating.js`), and price drops over time.
+   deal rating in `site/rating.js`, also shown in the email), and price drops over time.
 
 Location (village, river section) and area are context, not the primary
 sort.
