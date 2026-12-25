@@ -18,6 +18,7 @@ from pathlib import Path
 from liwiec import store
 from liwiec.notifier import email_configured, send_new_listings
 from liwiec.pipeline import scrape_portals
+from liwiec.rating import rate_listings
 from liwiec.sources import SCRAPERS
 
 SEEN_IDS_FILE = Path(__file__).parent / "data" / "seen_ids.json"
@@ -79,22 +80,28 @@ def main():
     new_df = on_liwiec[on_liwiec["id"].astype(str).isin(current_ids - seen)]
     print(f"▶ Nowych: {len(new_df)}")
 
+    # before the email, which rates the new plots against the whole history
+    store.update(history, on_liwiec, set(SCRAPERS) - set(broken), known_ids=seen)
+
     announced = True
     if new_df.empty:
         print("✓ Brak nowych ogłoszeń – email nie wysłany.")
     elif not email_configured():
         print("⚠ Email nie skonfigurowany (brak GMAIL_USER/GMAIL_APP_PASSWORD/NOTIFY_EMAIL).")
-    elif send_new_listings(new_df):
-        print("✓ Email wysłany.")
     else:
-        announced = False
-        problems.append("Email nie wyszedł, nowe ogłoszenia zostaną wysłane następnym razem")
+        ratings = rate_listings(history)
+        if ratings is None:
+            problems.append("Nie udało się policzyć ocen, email jest bez nich")
+        if send_new_listings(new_df, ratings):
+            print("✓ Email wysłany.")
+        else:
+            announced = False
+            problems.append("Email nie wyszedł, nowe ogłoszenia zostaną wysłane następnym razem")
 
     if announced:       # otherwise they stay new and go into the next email
         _save_seen(seen | current_ids)
         print("✓ seen_ids.json zaktualizowany.")
 
-    store.update(history, on_liwiec, set(SCRAPERS) - set(broken), known_ids=seen)
     store.save(history)
     active = sum(r["active"] for r in history.values())
     print(f"✓ listings.json zaktualizowany ({active} aktywnych, {len(history) - active} zniknęło).")

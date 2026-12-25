@@ -63,7 +63,20 @@ def _with_gmail(cfg: dict, action=None) -> bool:
     return False
 
 
-def _build_html(new_df: pd.DataFrame) -> str:
+def _rating_html(rating: dict | None) -> str:
+    if not rating:
+        return "—"
+    label = escape(rating["label"])
+    if not rating["pct"]:
+        return f'<span style="font-size:12px;color:#666">{label}</span>'
+    if rating["level"] == "deal":
+        return (f'<b>{rating["pct"]}</b><br><span style="font-size:12px;font-weight:600;'
+                f'background:#222;color:#fff;padding:1px 6px">{label}</span>')
+    return f'{rating["pct"]}<br><span style="font-size:12px;color:#666">{label}</span>'
+
+
+def _build_html(new_df: pd.DataFrame, ratings: dict[str, dict] | None = None) -> str:
+    """`ratings` by listing id (see liwiec.rating); without them the column is left out."""
     rows_html = ""
     for _, r in new_df.iterrows():
         cena = (
@@ -74,6 +87,10 @@ def _build_html(new_df: pd.DataFrame) -> str:
             f"{int(r['powierzchnia_m2'])} m²"
             if pd.notna(r.get("powierzchnia_m2")) else "—"
         )
+        rating_cell = f"""
+          <td style="padding:8px;border-bottom:1px solid #eee;white-space:nowrap">
+            {_rating_html(ratings.get(str(r['id'])))}
+          </td>""" if ratings else ""
         rows_html += f"""
         <tr>
           <td style="padding:8px;border-bottom:1px solid #eee">
@@ -87,12 +104,18 @@ def _build_html(new_df: pd.DataFrame) -> str:
             </span>
           </td>
           <td style="padding:8px;border-bottom:1px solid #eee;white-space:nowrap">
-            <b>{cena}</b>
-          </td>
-          <td style="padding:8px;border-bottom:1px solid #eee;white-space:nowrap">
+            <b>{cena}</b><br>
             {pow_}
-          </td>
+          </td>{rating_cell}
         </tr>"""
+
+    rating_head = """
+            <th style="padding:8px;text-align:left">Ocena</th>""" if ratings else ""
+    rating_note = """
+      <p style="font-size:12px;color:#666">
+        Ocena porównuje cenę za m² z medianą podobnych działek. Okazja to co najmniej 25% taniej.
+        „Sprawdź” to cena podejrzanie niska, możliwy grunt rolny albo leśny bez prawa zabudowy.
+      </p>""" if ratings else ""
 
     return f"""
     <html><body style="font-family:sans-serif;color:#222;max-width:700px;margin:auto">
@@ -102,19 +125,18 @@ def _build_html(new_df: pd.DataFrame) -> str:
         <thead>
           <tr style="background:#e3f2fd">
             <th style="padding:8px;text-align:left">Ogłoszenie</th>
-            <th style="padding:8px;text-align:left">Cena</th>
-            <th style="padding:8px;text-align:left">Pow.</th>
+            <th style="padding:8px;text-align:left">Cena, pow.</th>{rating_head}
           </tr>
         </thead>
         <tbody>{rows_html}</tbody>
-      </table>
+      </table>{rating_note}
       <p style="font-size:12px;color:#999;margin-top:24px">
         Wygenerowano automatycznie przez aplikację Działki nad Liwcem.
       </p>
     </body></html>"""
 
 
-def send_new_listings(new_df: pd.DataFrame) -> bool:
+def send_new_listings(new_df: pd.DataFrame, ratings: dict[str, dict] | None = None) -> bool:
     """
     Send email digest of new listings.
     Returns True on success, False if config missing or send failed.
@@ -133,7 +155,7 @@ def send_new_listings(new_df: pd.DataFrame) -> bool:
     msg["Subject"] = f"🌊 {len(new_df)} nowych działek nad Liwcem"
     msg["From"]    = cfg["user"]
     msg["To"]      = ", ".join(recipients)
-    msg.attach(MIMEText(_build_html(new_df), "html", "utf-8"))
+    msg.attach(MIMEText(_build_html(new_df, ratings), "html", "utf-8"))
 
     return _with_gmail(cfg, lambda smtp: smtp.sendmail(cfg["user"], recipients, msg.as_string()))
 

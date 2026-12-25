@@ -1,5 +1,6 @@
 // Deal rating: a plot's price per m² against the median of similar plots.
-// Pure functions, no DOM, so they run in the browser and under `node --test`.
+// Pure functions, no DOM, so they run in the browser, in the
+// nightly job (liwiec/rate.mjs, for the email) and under `node --test`.
 //
 // Similar = same village, same kind of land, between half and twice the area.
 // With too few of those, the other villages on the list are added.
@@ -88,4 +89,20 @@ export function rateListings(listings, today) {
   const plotOf = new Map(plots.flatMap((p) => p.records.map((r) => [r.id, p])));
   return new Map(listings.filter((r) => r.active).map((r) => [r.id,
     plotOf.has(r.id) ? rate(r, plotOf.get(r.id), plots) : { level: "none", reason: "no-data" }]));
+}
+
+const LABEL = {
+  deal: "okazja", below: "taniej", typical: "typowo", above: "drożej", check: "sprawdź",
+  built: "z domem", few: "mało danych", "no-data": "brak",
+};
+export const RATING_MISSING = {
+  built: "Cena obejmuje dom, więc nie da się jej porównać z cenami samych działek.",
+  few: "Za mało podobnych działek, żeby ocenić cenę.",
+  "no-data": "W ogłoszeniu brakuje ceny albo powierzchni.",
+};
+
+/** The rating in words, the same on the site and in the email. */
+export function ratingText({ level, reason, pct }) {
+  if (level === "none") return { pct: null, label: LABEL[reason] };
+  return { pct: `${pct < 0 ? "−" : pct > 0 ? "+" : ""}${Math.abs(pct)}%`, label: LABEL[level] };
 }
