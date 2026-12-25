@@ -60,6 +60,15 @@ def test_olx_parses_double_encoded_state():
     assert rows[0]["gps_dokladny"] is True
 
 
+def test_olx_searches_our_villages_not_their_namesakes(monkeypatch):
+    searched = []
+    monkeypatch.setattr(olx, "search", lambda category, slug: searched.append(slug) or [])
+    monkeypatch.setattr(olx.time, "sleep", lambda s: None)
+    olx.scrape()
+    assert {"kamienczyk_46557", "pogorzelec_104351", "starowola_73431", "branszczyk"} <= set(searched)
+    assert not {"kamienczyk", "pogorzelec", "starowola"} & set(searched)
+
+
 def test_olx_city_slug_and_bbox():
     assert olx.city_slug("Brańszczyk-Nakieł") == "branszczyk-nakiel"
     assert olx.city_slug("Świniotop") == "swiniotop"

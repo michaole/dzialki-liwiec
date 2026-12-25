@@ -18,12 +18,25 @@ MAX_PAGES = 5
 _LAT_MIN, _LAT_MAX = 52.20, 52.70
 _LON_MIN, _LON_MAX = 21.40, 22.25
 
+# Several villages share these names and OLX gives the bare slug to another one,
+# so ours need the slug with OLX's city id
+_SLUGS = {
+    "Kamieńczyk": "kamienczyk_46557",      # gmina Wyszków
+    "Pogorzelec": "pogorzelec_104351",     # gmina Łochów
+    "Starowola": "starowola_73431",        # gmina Jadów
+}
+
 _STATE_RE = re.compile(r'window\.__PRERENDERED_STATE__= ("(?:[^"\\]|\\.)*")')
 
 
 def city_slug(name: str) -> str:
     """'Brańszczyk-Nakieł' → 'branszczyk-nakiel' (OLX URL slug)."""
     return re.sub(r"[^a-z0-9]+", "-", normalize(name)).strip("-")
+
+
+def place_slug(name: str) -> str:
+    """OLX URL slug of a place from miejscowosci_liwiec.csv."""
+    return _SLUGS.get(name, city_slug(name))
 
 
 def in_liwiec_bbox(lat, lon) -> bool:
@@ -116,7 +129,7 @@ def scrape(progress_callback=None) -> pd.DataFrame:
         if progress_callback:
             progress_callback(f"🔍 OLX: {city}…", i / len(cities))
 
-        rows.extend(r for r in search("dzialki", city_slug(city)) if in_liwiec_bbox(r["lat"], r["lon"]))
+        rows.extend(r for r in search("dzialki", place_slug(city)) if in_liwiec_bbox(r["lat"], r["lon"]))
         time.sleep(0.4)
 
     return to_dataframe(rows, NAME)
