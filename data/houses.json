@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-26T23:27:01+00:00",
+ "generated": "2026-12-27T23:31:21+00:00",
  "listings": [
+  {
+   "id": "olx_1114527853",
+   "first_seen": "2026-12-27",
+   "prices": [
+    [
+     "2026-12-27",
+     749000.0
+    ]
+   ],
+   "zrodlo": "OLX",
+   "tytul": "Nowoczesny Dom  181 m2/Działka 2176 m²/5 SYPIALNI/KRĘGI/WYSZKÓW",
+   "miejscowosc": "Wyszków",
+   "gmina": "Wyszków",
+   "url": "https://www.olx.pl/d/oferta/nowoczesny-dom-181-m2-dzialka-2176-m-5-sypialni-kregi-wyszkow-CID3-ID1dqrBH.html",
+   "cena_pln": 749000.0,
+   "powierzchnia_m2": 232.29,
+   "cena_za_m2": 3224.0,
+   "dzialka_m2": 2176.0,
+   "pokoje": null,
+   "data_dodania": "2026-11-24",
+   "last_seen": "2026-12-27",
+   "active": true
+  },
   {
    "id": "olx_1118377624",
    "first_seen": "2026-12-26",
@@ -21,7 +44,7 @@
    "dzialka_m2": 10500.0,
    "pokoje": null,
    "data_dodania": "2026-12-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -44,7 +67,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-12-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -67,7 +90,7 @@
    "dzialka_m2": null,
    "pokoje": 2.0,
    "data_dodania": "2026-05-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -90,7 +113,7 @@
    "dzialka_m2": 3500.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -113,7 +136,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -136,7 +159,7 @@
    "dzialka_m2": 1040.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -159,7 +182,7 @@
    "dzialka_m2": 3200.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -182,7 +205,7 @@
    "dzialka_m2": 767.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -205,7 +228,7 @@
    "dzialka_m2": 4850.0,
    "pokoje": 6.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -228,7 +251,7 @@
    "dzialka_m2": 906.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -251,7 +274,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -274,7 +297,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -297,7 +320,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -320,7 +343,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -343,7 +366,7 @@
    "dzialka_m2": null,
    "pokoje": 8.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -366,7 +389,7 @@
    "dzialka_m2": 3000.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -389,7 +412,7 @@
    "dzialka_m2": 500.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -412,7 +435,7 @@
    "dzialka_m2": 2100.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -435,7 +458,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -458,7 +481,7 @@
    "dzialka_m2": 7370.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -481,7 +504,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -504,7 +527,7 @@
    "dzialka_m2": null,
    "pokoje": 2.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -527,7 +550,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -550,7 +573,7 @@
    "dzialka_m2": 993.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -573,7 +596,7 @@
    "dzialka_m2": null,
    "pokoje": 15.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -596,7 +619,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -619,7 +642,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -642,7 +665,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -665,7 +688,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -688,7 +711,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -711,7 +734,7 @@
    "dzialka_m2": 475.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -734,7 +757,7 @@
    "dzialka_m2": 600.0,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -757,7 +780,7 @@
    "dzialka_m2": 723.0,
    "pokoje": 3.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -780,7 +803,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -803,7 +826,7 @@
    "dzialka_m2": 885.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -826,7 +849,7 @@
    "dzialka_m2": 522.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -849,7 +872,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -872,7 +895,7 @@
    "dzialka_m2": 100000.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -895,7 +918,7 @@
    "dzialka_m2": 996.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -918,7 +941,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -941,7 +964,7 @@
    "dzialka_m2": 388.0,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -964,7 +987,7 @@
    "dzialka_m2": null,
    "pokoje": 2.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -987,7 +1010,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1010,7 +1033,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1033,7 +1056,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1056,7 +1079,7 @@
    "dzialka_m2": 7600.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1079,7 +1102,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1102,7 +1125,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1125,7 +1148,7 @@
    "dzialka_m2": 10681.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1148,7 +1171,7 @@
    "dzialka_m2": 1800.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1171,7 +1194,7 @@
    "dzialka_m2": 1800.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1194,7 +1217,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1217,7 +1240,7 @@
    "dzialka_m2": 22000.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1240,7 +1263,7 @@
    "dzialka_m2": 10000.0,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1263,7 +1286,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1286,7 +1309,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1309,7 +1332,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1332,7 +1355,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1355,7 +1378,7 @@
    "dzialka_m2": null,
    "pokoje": 8.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1378,7 +1401,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1405,7 +1428,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": null,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1428,7 +1451,7 @@
    "dzialka_m2": 1253.0,
    "pokoje": 5.0,
    "data_dodania": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1451,7 +1474,7 @@
    "dzialka_m2": 1258.0,
    "pokoje": 2.0,
    "data_dodania": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1474,7 +1497,7 @@
    "dzialka_m2": 500.0,
    "pokoje": 5.0,
    "data_dodania": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1497,7 +1520,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-12-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1520,7 +1543,7 @@
    "dzialka_m2": 3600.0,
    "pokoje": 6.0,
    "data_dodania": "2026-12-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1543,7 +1566,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1566,7 +1589,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-12-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1589,7 +1612,7 @@
    "dzialka_m2": 1500.0,
    "pokoje": 6.0,
    "data_dodania": "2026-12-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1612,7 +1635,7 @@
    "dzialka_m2": 2829.0,
    "pokoje": 4.0,
    "data_dodania": "2026-12-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1635,7 +1658,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1658,7 +1681,7 @@
    "dzialka_m2": 2014.0,
    "pokoje": 3.0,
    "data_dodania": "2026-12-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1681,7 +1704,7 @@
    "dzialka_m2": 1628.0,
    "pokoje": 3.0,
    "data_dodania": "2026-12-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1704,7 +1727,7 @@
    "dzialka_m2": 3600.0,
    "pokoje": 6.0,
    "data_dodania": "2026-12-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1727,7 +1750,7 @@
    "dzialka_m2": 1843.0,
    "pokoje": 5.0,
    "data_dodania": "2026-12-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1750,7 +1773,7 @@
    "dzialka_m2": 2300.0,
    "pokoje": 4.0,
    "data_dodania": "2026-11-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1773,7 +1796,7 @@
    "dzialka_m2": 494.0,
    "pokoje": null,
    "data_dodania": "2026-11-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1796,7 +1819,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-11-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1820,7 +1843,8 @@
    "pokoje": 6.0,
    "data_dodania": "2026-11-27",
    "last_seen": "2026-12-26",
-   "active": true
+   "active": true,
+   "missed": 1
   },
   {
    "id": "68674891",
@@ -1842,7 +1866,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-11-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1865,7 +1889,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-11-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1888,7 +1912,7 @@
    "dzialka_m2": 862.0,
    "pokoje": 3.0,
    "data_dodania": "2026-11-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1911,7 +1935,7 @@
    "dzialka_m2": 775.0,
    "pokoje": 4.0,
    "data_dodania": "2026-11-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1934,7 +1958,7 @@
    "dzialka_m2": 1133.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1957,7 +1981,7 @@
    "dzialka_m2": 2400.0,
    "pokoje": 4.0,
    "data_dodania": "2026-11-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -1980,7 +2004,7 @@
    "dzialka_m2": 4390.0,
    "pokoje": 6.0,
    "data_dodania": "2026-11-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2003,7 +2027,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2026-11-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2026,7 +2050,7 @@
    "dzialka_m2": 900.0,
    "pokoje": null,
    "data_dodania": "2026-11-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2049,7 +2073,7 @@
    "dzialka_m2": 1209.0,
    "pokoje": 1.0,
    "data_dodania": "2026-11-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2072,7 +2096,7 @@
    "dzialka_m2": 565.0,
    "pokoje": 3.0,
    "data_dodania": "2026-11-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2095,7 +2119,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 6.0,
    "data_dodania": "2026-11-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2118,7 +2142,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2026-11-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2141,7 +2165,7 @@
    "dzialka_m2": null,
    "pokoje": 2.0,
    "data_dodania": "2026-11-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2164,7 +2188,7 @@
    "dzialka_m2": 457.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2187,7 +2211,7 @@
    "dzialka_m2": 457.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2210,7 +2234,7 @@
    "dzialka_m2": 2300.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2233,7 +2257,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2026-11-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2256,7 +2280,7 @@
    "dzialka_m2": 1800.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2279,7 +2303,7 @@
    "dzialka_m2": 1062.0,
    "pokoje": null,
    "data_dodania": "2026-11-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2302,7 +2326,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 5.0,
    "data_dodania": "2026-11-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2325,7 +2349,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2348,7 +2372,7 @@
    "dzialka_m2": 2625.0,
    "pokoje": 2.0,
    "data_dodania": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2371,7 +2395,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2394,7 +2418,7 @@
    "dzialka_m2": 517.0,
    "pokoje": null,
    "data_dodania": "2026-10-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2417,7 +2441,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-10-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2440,7 +2464,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-10-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2463,7 +2487,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-10-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2486,7 +2510,7 @@
    "dzialka_m2": 880.0,
    "pokoje": 4.0,
    "data_dodania": "2026-10-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2509,7 +2533,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": "2026-10-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2532,7 +2556,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-10-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2555,7 +2579,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": "2026-10-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2578,7 +2602,7 @@
    "dzialka_m2": 1010.0,
    "pokoje": 4.0,
    "data_dodania": "2026-10-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2601,7 +2625,7 @@
    "dzialka_m2": 1150.0,
    "pokoje": null,
    "data_dodania": "2026-09-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2624,7 +2648,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-09-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2647,7 +2671,7 @@
    "dzialka_m2": 2750.0,
    "pokoje": 3.0,
    "data_dodania": "2026-09-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2670,7 +2694,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-09-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2693,7 +2717,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2026-09-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2716,7 +2740,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-09-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2739,7 +2763,7 @@
    "dzialka_m2": 1250.0,
    "pokoje": null,
    "data_dodania": "2026-09-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2762,7 +2786,7 @@
    "dzialka_m2": null,
    "pokoje": 2.0,
    "data_dodania": "2026-09-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2785,7 +2809,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 6.0,
    "data_dodania": "2026-09-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2809,7 +2833,8 @@
    "pokoje": null,
    "data_dodania": "2026-09-16",
    "last_seen": "2026-12-26",
-   "active": true
+   "active": true,
+   "missed": 1
   },
   {
    "id": "68425544",
@@ -2831,7 +2856,7 @@
    "dzialka_m2": 462.0,
    "pokoje": 7.0,
    "data_dodania": "2026-09-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2854,7 +2879,7 @@
    "dzialka_m2": 1400.0,
    "pokoje": 6.0,
    "data_dodania": "2026-09-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2877,7 +2902,7 @@
    "dzialka_m2": 868.0,
    "pokoje": 3.0,
    "data_dodania": "2026-09-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2900,7 +2925,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-09-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2923,7 +2948,7 @@
    "dzialka_m2": 700.0,
    "pokoje": null,
    "data_dodania": "2026-09-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2946,7 +2971,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-09-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2969,7 +2994,7 @@
    "dzialka_m2": 500.0,
    "pokoje": 3.0,
    "data_dodania": "2026-09-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -2992,7 +3017,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2026-09-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3015,7 +3040,7 @@
    "dzialka_m2": 1088.0,
    "pokoje": 4.0,
    "data_dodania": "2026-08-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3038,7 +3063,7 @@
    "dzialka_m2": 1222.0,
    "pokoje": 3.0,
    "data_dodania": "2026-08-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3061,7 +3086,7 @@
    "dzialka_m2": 880.0,
    "pokoje": 3.0,
    "data_dodania": "2026-08-26",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3084,7 +3109,7 @@
    "dzialka_m2": 109.0,
    "pokoje": null,
    "data_dodania": "2026-08-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3107,7 +3132,7 @@
    "dzialka_m2": 2500.0,
    "pokoje": 5.0,
    "data_dodania": "2026-08-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3130,7 +3155,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-08-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3153,7 +3178,7 @@
    "dzialka_m2": 800.0,
    "pokoje": 3.0,
    "data_dodania": "2026-08-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3176,7 +3201,7 @@
    "dzialka_m2": 1291.0,
    "pokoje": 5.0,
    "data_dodania": "2026-08-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3199,7 +3224,7 @@
    "dzialka_m2": 1800.0,
    "pokoje": 3.0,
    "data_dodania": "2026-08-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3222,7 +3247,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-08-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3245,7 +3270,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-08-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3268,7 +3293,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 3.0,
    "data_dodania": "2026-08-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3291,7 +3316,7 @@
    "dzialka_m2": 1095.0,
    "pokoje": 4.0,
    "data_dodania": "2026-08-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3314,7 +3339,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-08-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3337,7 +3362,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-08-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3360,7 +3385,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-08-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3383,7 +3408,7 @@
    "dzialka_m2": null,
    "pokoje": 9.0,
    "data_dodania": "2026-07-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3406,7 +3431,7 @@
    "dzialka_m2": null,
    "pokoje": 8.0,
    "data_dodania": "2026-07-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3429,7 +3454,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-07-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3452,7 +3477,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-07-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3475,7 +3500,7 @@
    "dzialka_m2": 953.0,
    "pokoje": 7.0,
    "data_dodania": "2026-07-13",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3498,7 +3523,7 @@
    "dzialka_m2": 1440.0,
    "pokoje": 6.0,
    "data_dodania": "2026-06-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3516,7 +3541,7 @@
    "dzialka_m2": null,
    "pokoje": null,
    "data_dodania": "2026-06-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3539,7 +3564,7 @@
    "dzialka_m2": 2464.0,
    "pokoje": 5.0,
    "data_dodania": "2026-06-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3562,7 +3587,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-06-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3585,7 +3610,7 @@
    "dzialka_m2": 254.0,
    "pokoje": null,
    "data_dodania": "2026-06-08",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3608,7 +3633,7 @@
    "dzialka_m2": 500.0,
    "pokoje": 5.0,
    "data_dodania": "2026-06-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3631,7 +3656,7 @@
    "dzialka_m2": 828.0,
    "pokoje": 3.0,
    "data_dodania": "2026-06-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3654,7 +3679,7 @@
    "dzialka_m2": 180.0,
    "pokoje": 6.0,
    "data_dodania": "2026-06-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3677,7 +3702,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-05-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3724,7 +3749,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 3.0,
    "data_dodania": "2026-05-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3747,7 +3772,7 @@
    "dzialka_m2": 420.0,
    "pokoje": 5.0,
    "data_dodania": "2026-05-13",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3770,7 +3795,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-05-12",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3793,7 +3818,7 @@
    "dzialka_m2": 8300.0,
    "pokoje": null,
    "data_dodania": "2026-05-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3816,7 +3841,7 @@
    "dzialka_m2": 2600.0,
    "pokoje": 4.0,
    "data_dodania": "2026-04-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3839,7 +3864,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": null,
    "data_dodania": "2026-04-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3862,7 +3887,7 @@
    "dzialka_m2": 1200.0,
    "pokoje": 5.0,
    "data_dodania": "2026-04-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3885,7 +3910,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": "2026-04-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3908,7 +3933,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-04-13",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3931,7 +3956,7 @@
    "dzialka_m2": 810.0,
    "pokoje": 6.0,
    "data_dodania": "2026-04-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3954,7 +3979,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-04-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -3977,7 +4002,7 @@
    "dzialka_m2": null,
    "pokoje": 7.0,
    "data_dodania": "2026-03-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4000,7 +4025,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-03-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4023,7 +4048,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2026-03-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4046,7 +4071,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2026-03-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4069,7 +4094,7 @@
    "dzialka_m2": 1300.0,
    "pokoje": 5.0,
    "data_dodania": "2026-03-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4092,7 +4117,7 @@
    "dzialka_m2": 290.0,
    "pokoje": 5.0,
    "data_dodania": "2026-02-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4115,7 +4140,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2026-02-16",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4138,7 +4163,7 @@
    "dzialka_m2": null,
    "pokoje": 3.0,
    "data_dodania": "2025-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4161,7 +4186,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": "2025-12-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4184,7 +4209,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2025-12-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4207,7 +4232,7 @@
    "dzialka_m2": null,
    "pokoje": 9.0,
    "data_dodania": "2025-09-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4230,7 +4255,7 @@
    "dzialka_m2": 1000.0,
    "pokoje": 4.0,
    "data_dodania": "2025-09-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4253,7 +4278,7 @@
    "dzialka_m2": null,
    "pokoje": 8.0,
    "data_dodania": "2025-09-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4276,7 +4301,7 @@
    "dzialka_m2": null,
    "pokoje": 6.0,
    "data_dodania": "2025-08-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4299,7 +4324,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2025-06-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4322,7 +4347,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2025-06-06",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4345,7 +4370,7 @@
    "dzialka_m2": null,
    "pokoje": 4.0,
    "data_dodania": "2025-05-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4368,7 +4393,7 @@
    "dzialka_m2": 233.0,
    "pokoje": 4.0,
    "data_dodania": "2025-05-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4391,7 +4416,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2024-11-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4414,7 +4439,7 @@
    "dzialka_m2": null,
    "pokoje": 5.0,
    "data_dodania": "2024-09-03",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4437,7 +4462,7 @@
    "dzialka_m2": null,
    "pokoje": 1.0,
    "data_dodania": "2024-08-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4460,7 +4485,7 @@
    "dzialka_m2": 4850.0,
    "pokoje": 6.0,
    "data_dodania": "2023-07-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   },
   {
@@ -4483,7 +4508,7 @@
    "dzialka_m2": 1168.0,
    "pokoje": 2.0,
    "data_dodania": "2023-05-12",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "active": true
   }
  ]
